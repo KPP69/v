@@ -1,0 +1,116 @@
+# 在「其他设置」里「GeoLite2」的「来源」使用下面链接，并开启「自动更新」
+# https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/Country.mmdb
+# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
+# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+# 图标合集
+# https://raw.githubusercontent.com/KPP69/CF/refs/heads/main/icon/CFicon.json
+
+[general]
+# 网络测试
+server_check_url = http://cp.cloudflare.com/generate_204
+server_check_timeout = 3000
+
+# 地理数据
+geo_location_checker = http://ip-api.com/json/?lang=zh-CN, https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js
+
+# 自定义解析器
+resource_parser_url = https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js
+
+# 流量排除
+excluded_routes = 192.168.0.0/16, 172.16.0.0/12, 10.0.0.0/8, 100.64.0.0/10, 239.255.255.250/32, 24.105.30.129/32, 185.60.112.157/32, 185.60.112.158/32, 182.162.132.1/32
+dns_exclusion_list = *.10099.com.cn, *.cmpassport.com, *.jegotrip.com.cn, *.icitymobile.mobi, id6.me, *.pingan.com.cn, *.cmbchina.com, *.msftconnecttest.com, *.msftncsi.com, captive.apple.com
+
+# UDP设置
+fallback_udp_policy = reject
+udp_drop_list = STUN, QUIC
+
+[dns]
+# 禁用系统 DNS/IPv6
+prefer-doh3
+no-system
+no-ipv6
+
+# 常规 DNS 服务器
+server = 223.5.5.5
+server = 119.29.29.29
+# 加密 DNS 服务器
+doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
+
+# 代理策略
+[policy]
+static = 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Quantumult_X.png
+url-latency-benchmark = 优选模式, server-tag-regex=香港|港|🇭🇰|HK|(?i)Hong|新加坡|新|🇸🇬|SG|(?i)Singapore|日本|日|🇯🇵|JP|(?i)Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
+
+static = 苹果服务, 直连模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_2.png
+static = 谷歌服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png
+static = 推特服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png
+static = 飞机服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+static = 加密服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/OKX.png
+static = 抖音服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok_1.png
+static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png
+static = Ins Ins, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Instagram.png
+static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png
+
+static = 直连模式, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Direct.png
+static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Reject.png
+
+url-latency-benchmark = 香港, server-tag-regex=香港|港|🇭🇰|HK|(?i)Hong, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+url-latency-benchmark = 狮城, server-tag-regex=新加坡|新|🇸🇬|SG|(?i)Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
+url-latency-benchmark = 日本, server-tag-regex=日本|日|🇯🇵|JP|(?i)Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+url-latency-benchmark = 台湾, server-tag-regex=台湾|台|🇼🇸|TW|taipei|(?i)Taiwan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png
+url-latency-benchmark = 美国, server-tag-regex=美国|美|🇺🇸|US|(?i)States, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+
+# 远程订阅
+[server_remote]
+
+# 远程规则
+[filter_remote]
+https://raw.githubusercontent.com/KPP69/CF/refs/heads/main/QuanX/Rule/APNs.list, tag=苹果推送, force-policy=优选模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Direct/Direct.list, tag=规则修正, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
+
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/AdvertisingLite/AdvertisingLite.list, tag=禁止广告, force-policy=禁止模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Advertising/Advertising.list, tag=禁止广告, force-policy=禁止模式, update-interval=86400, opt-parser=true, enabled=false
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Hijacking/Hijacking.list, tag=反劫服务, force-policy=禁止模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Privacy/Privacy.list, tag=隐私保护, force-policy=禁止模式, update-interval=86400, opt-parser=true, enabled=true
+
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Apple/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Google/Google.list, tag=谷歌服务, force-policy=谷歌服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/KPP69/CF/refs/heads/main/QuanX/Rule/Ai.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Twitter/Twitter.list, tag=推特服务, force-policy=推特服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Telegram/Telegram.list, tag=飞机服务, force-policy=飞机服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/KPP69/CF/refs/heads/main/QuanX/Rule/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/TikTok/TikTok.list, tag=抖音服务, force-policy=抖音服务, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Spotify/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Instagram/Instagram.list, tag=Ins Ins, force-policy=Ins Ins, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Microsoft/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=true, enabled=true
+
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Proxy/Proxy.list, tag=国际服务, force-policy=策略模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/China/China.list, tag=国内服务, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/ChinaMax/ChinaMax.list, tag=国内服务, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=false
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/QuantumultX/Lan/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
+
+# 远程重写
+[rewrite_remote]
+
+# 订阅
+[server_local]
+
+# 规则
+[filter_local]
+final, 策略模式
+
+# 重写
+[rewrite_local]
+
+# 脚本
+[task_local]
+
+# HTTPBackend
+[http_backend]
+
+[mitm]
+passphrase = 
+p12 = 
+skip_validating_cert = false
+hostname =
