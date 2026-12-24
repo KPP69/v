@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list
-and regenerate icon/icon.json using GITHUB_REPOSITORY for 1:1 repo portability.
+Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list,
+regenerate icon/icon.json, and rewrite self-repo URLs in c/* for 1:1 repo portability.
 Zero third-party dependencies (Python 3.9+ stdlib only).
 """
 
@@ -11,6 +11,8 @@ import ipaddress
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -23,6 +25,7 @@ CLASH_DIR = ROOT / "r" / "clash"
 LOON_DIR = ROOT / "r" / "loon"
 QUANX_DIR = ROOT / "r" / "quanx"
 ICON_DIR = ROOT / "icon"
+CONFIG_DIR = ROOT / "c"
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
@@ -67,6 +70,7 @@ QUANX_MAP = {
 }
 
 DOMAIN_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$")
+UNSPECIFIED_V4 = ipaddress.ip_network("0.0.0.0/8")
 
 
 def to_raw_url(url: str) -> str:
@@ -78,7 +82,6 @@ def to_raw_url(url: str) -> str:
 
 
 def fetch_url(url: str) -> str:
-    import shutil, subprocess
     raw = to_raw_url(url)
     if shutil.which("curl"):
         res = subprocess.run(
@@ -112,7 +115,6 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
     if s in ("payload:", "rules:"):
         return None
 
-    # Strip YAML list prefix and surrounding quotes
     if s.startswith("- "):
         s = s[2:].strip()
     if (s.startswith("'") and s.endswith("'")) or (s.startswith('"') and s.endswith('"')):
@@ -120,11 +122,9 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
     if not s or s.startswith("#"):
         return None
 
-    # Remove trailing inline comments
     if " #" in s:
         s = s.split(" #", 1)[0].strip()
 
-    # Case 1: Typed rule (TYPE,VALUE[,EXTRA...])
     if "," in s:
         parts = [p.strip() for p in s.split(",")]
         rtype = TYPE_NORMALIZE.get(parts[0].upper())
@@ -150,7 +150,6 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
             return (rtype, val, "no-resolve")
         return (rtype, val, "")
 
-    # Case 2: Raw CIDR line (e.g. core.telegram.org/resources/cidr.txt, geoip/*.list)
     if "/" in s and " " not in s:
         try:
             net = ipaddress.ip_network(s, strict=False)
@@ -159,7 +158,6 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         except ValueError:
             pass
 
-    # Case 3: Domain-set line (+.example.com, .example.com, example.com)
     cand = s.lower()
     if cand.startswith("+."):
         dom = cand[2:]
@@ -191,31 +189,41 @@ def parse_document(text: str, is_sgmodule: bool = False) -> set[tuple[str, str, 
     return rules
 
 
+def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[str, str, str]]:
+    """Strip unspecified 0.0.0.0/8 IP ranges from non-Lan rule sets."""
+    if name.lower() == "lan":
+        return rules
+    cleaned: set[tuple[str, str, str]] = set()
+    for t, v, extra in rules:
+        if t == "IP-CIDR":
+            net = ipaddress.ip_network(v, strict=False)
+            if net.subnet_of(UNSPECIFIED_V4):
+                continue
+        cleaned.add((t, v, extra))
+    return cleaned
+
+
 def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str, str]]:
-    """Drop DOMAIN / DOMAIN-SUFFIX entries already covered by a broader DOMAIN-SUFFIX."""
     suffixes = {v for t, v, _ in rules if t == "DOMAIN-SUFFIX"}
     result: set[tuple[str, str, str]] = set()
     for t, v, extra in rules:
         if t == "DOMAIN":
-            # Covered if v itself or any parent domain is in suffixes
             parts = v.split(".")
-            covered = any(".".join(parts[i:]) in suffixes for i in range(len(parts) - 1))
-            if covered:
+            if any(".".join(parts[i:]) in suffixes for i in range(len(parts) - 1)):
                 continue
         elif t == "DOMAIN-SUFFIX":
-            # Covered if any strict parent domain is in suffixes
             parts = v.split(".")
-            covered = any(".".join(parts[i:]) in suffixes for i in range(1, len(parts) - 1))
-            if covered:
+            if any(".".join(parts[i:]) in suffixes for i in range(1, len(parts) - 1)):
                 continue
         result.add((t, v, extra))
     return result
 
 
-def format_rule(t: str, v: str, extra: str, target: str) -> str:
+def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str:
     if target == "quanx":
+        # Standard 3-field Quantumult X filter syntax: TYPE,VALUE,POLICY (no 'no-resolve')
         qt = QUANX_MAP[t]
-        return f"{qt}, {v}, {extra}" if extra else f"{qt}, {v}"
+        return f"{qt},{v},{name}"
     return f"{t},{v},{extra}" if extra else f"{t},{v}"
 
 
@@ -242,37 +250,39 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
 
     merged: set[tuple[str, str, str]] = set(manual_includes)
     for u in urls:
-        text = url_cache[u]
-        merged |= parse_document(text, is_sgmodule=u.lower().endswith(".sgmodule"))
+        merged |= parse_document(url_cache[u], is_sgmodule=u.lower().endswith(".sgmodule"))
 
     if not merged:
         raise RuntimeError(f"{name}: parsed 0 rules (aborting to prevent empty overwrite)")
 
     merged -= manual_excludes
+    merged = filter_dirty_ips(merged, name)
     merged = converge_subdomains(merged)
 
     ordered = sorted(merged, key=lambda x: (TYPE_ORDER[x[0]], x[1]))
 
-    clash_lines = [f"  - {format_rule(t, v, e, 'clash')}" for t, v, e in ordered if t in CLASH_TYPES]
-    loon_lines = [format_rule(t, v, e, "loon") for t, v, e in ordered if t in LOON_TYPES]
-    quanx_lines = [format_rule(t, v, e, "quanx") for t, v, e in ordered if t in QUANX_TYPES]
+    clash_lines = [f"  - {format_rule(t, v, e, 'clash', name)}" for t, v, e in ordered if t in CLASH_TYPES]
+    loon_lines = [format_rule(t, v, e, "loon", name) for t, v, e in ordered if t in LOON_TYPES]
+    quanx_lines = [format_rule(t, v, e, "quanx", name) for t, v, e in ordered if t in QUANX_TYPES]
 
     CLASH_DIR.mkdir(parents=True, exist_ok=True)
     LOON_DIR.mkdir(parents=True, exist_ok=True)
     QUANX_DIR.mkdir(parents=True, exist_ok=True)
 
-    (CLASH_DIR / f"{name}.yaml").write_text("payload:\n" + "\n".join(clash_lines) + "\n", encoding="utf-8")
-    (LOON_DIR / f"{name}.list").write_text("\n".join(loon_lines) + "\n", encoding="utf-8")
-    (QUANX_DIR / f"{name}.list").write_text("\n".join(quanx_lines) + "\n", encoding="utf-8")
+    clash_header = f"# NAME: {name}\n# TOTAL: {len(clash_lines)}\n\npayload:\n"
+    loon_header = f"# NAME: {name}\n# TOTAL: {len(loon_lines)}\n\n"
+    quanx_header = f"# NAME: {name}\n# TOTAL: {len(quanx_lines)}\n\n"
+
+    (CLASH_DIR / f"{name}.yaml").write_text(clash_header + "\n".join(clash_lines) + "\n", encoding="utf-8")
+    (LOON_DIR / f"{name}.list").write_text(loon_header + "\n".join(loon_lines) + "\n", encoding="utf-8")
+    (QUANX_DIR / f"{name}.list").write_text(quanx_header + "\n".join(quanx_lines) + "\n", encoding="utf-8")
 
     return name, {"clash": len(clash_lines), "loon": len(loon_lines), "quanx": len(quanx_lines)}
 
 
-def sync_icons() -> int:
+def sync_icons(repo: str, branch: str) -> int:
     if not ICON_DIR.is_dir():
         return 0
-    repo = os.environ.get("GITHUB_REPOSITORY", "KPP69/v")
-    branch = os.environ.get("GITHUB_REF_NAME", "main")
     repo_name = repo.split("/")[-1]
     base = f"https://raw.githubusercontent.com/{repo}/{branch}/icon/"
     files = sorted(f for f in os.listdir(ICON_DIR) if f.lower().endswith(".png"))
@@ -285,7 +295,31 @@ def sync_icons() -> int:
     return len(files)
 
 
+def sync_configs(repo: str, branch: str) -> int:
+    """Rewrite self-repo raw/tree URLs inside c/* to match current GITHUB_REPOSITORY/GITHUB_REF_NAME."""
+    if not CONFIG_DIR.is_dir():
+        return 0
+    raw_pat = re.compile(
+        r"https://raw\.githubusercontent\.com/[^/\s]+/[^/\s]+/(?:refs/heads/)?[^/\s]+/(r/(?:clash|loon|quanx)/|icon/)"
+    )
+    tree_pat = re.compile(r"https://github\.com/[^/\s]+/[^/\s]+/tree/[^/\s]+/r\b")
+    changed = 0
+    for p in sorted(CONFIG_DIR.iterdir()):
+        if not p.is_file() or p.name.startswith("."):
+            continue
+        old = p.read_text(encoding="utf-8")
+        new = raw_pat.sub(rf"https://raw.githubusercontent.com/{repo}/{branch}/\1", old)
+        new = tree_pat.sub(f"https://github.com/{repo}/tree/{branch}/r", new)
+        if new != old:
+            p.write_text(new, encoding="utf-8")
+            changed += 1
+    return changed
+
+
 def main() -> int:
+    repo = os.environ.get("GITHUB_REPOSITORY", "KPP69/v")
+    branch = os.environ.get("GITHUB_REF_NAME", "main")
+
     source_files = sorted(
         p for p in SOURCE_DIR.iterdir()
         if p.is_file() and not p.name.startswith(".") and p.name.lower() != "readme.md"
@@ -294,7 +328,6 @@ def main() -> int:
         print("No files in r/source/", file=sys.stderr)
         return 1
 
-    # Collect all unique URLs and fetch concurrently
     all_urls: list[str] = []
     seen: set[str] = set()
     for sf in source_files:
@@ -330,8 +363,9 @@ def main() -> int:
         name, counts = sync_one(sf, url_cache)
         print(f"  {name:16s} -> clash={counts['clash']:6d} | loon={counts['loon']:6d} | quanx={counts['quanx']:6d}")
 
-    icon_count = sync_icons()
-    print(f"Icons synced: {icon_count} -> icon/icon.json")
+    icon_count = sync_icons(repo, branch)
+    cfg_changed = sync_configs(repo, branch)
+    print(f"Icons synced: {icon_count} -> icon/icon.json | Configs rewritten: {cfg_changed}")
     return 0
 
 
