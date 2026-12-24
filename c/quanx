@@ -2,8 +2,10 @@
 # https://raw.githubusercontent.com/Hackl0us/GeoIP2-CN/release/Country.mmdb
 # https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
 # https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+# 规则库
+# https://github.com/KPP69/v/tree/main/r
 # 图标合集
-# https://raw.githubusercontent.com/KPP69/v/main/icon/CFicon.json
+# https://raw.githubusercontent.com/KPP69/v/main/icon/icon.json
 
 [general]
 # 网络测试
