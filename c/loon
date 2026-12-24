@@ -102,7 +102,7 @@ FINAL,策略模式
 
 # 远程规则
 [Remote Rule]
-https://raw.githubusercontent.com/KPP69/CF/main/Loon/Rule/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Direct/Direct.list, policy=直连模式, tag=规则修正, enabled=true
 
 
@@ -120,11 +120,11 @@ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple_Domain.list, policy=苹果服务, tag=苹果服务, enabled=true
 
-https://raw.githubusercontent.com/KPP69/CF/main/Loon/Rule/Ai.list, policy=智能服务, tag=智能服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/AI.list, policy=智能服务, tag=智能服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Google/Google.list, policy=谷歌服务, tag=谷歌服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=推特服务, tag=推特服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=飞机服务, tag=飞机服务, enabled=true
-https://raw.githubusercontent.com/KPP69/CF/main/Loon/Rule/Crypto.list, policy=加密服务, tag=加密服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Crypto.list, policy=加密服务, tag=加密服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TikTok/TikTok.list, policy=抖音服务, tag=抖音服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list, policy=微软服务, tag=微软服务, enabled=true
 https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=Ins Ins, tag=Ins Ins, enabled=true
