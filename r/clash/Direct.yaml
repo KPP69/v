@@ -258,7 +258,7 @@ payload:
   - PROCESS-NAME,parsecd
   - PROCESS-NAME,privoxy
   - PROCESS-NAME,qBittorrent
-  - PROCESS-NAME,qbittorrent*
+  - 'PROCESS-NAME,qbittorrent*'
   - PROCESS-NAME,qbittorrent-nox
   - PROCESS-NAME,ss-local
   - PROCESS-NAME,tailscaled
