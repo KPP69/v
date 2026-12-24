@@ -104,11 +104,10 @@ FINAL,策略模式
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Direct.list, policy=直连模式, tag=规则修正, enabled=true
 
-
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止广告-全, enabled=false
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, policy=禁止模式, tag=禁止广告-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/BlockHttpDNS.list, policy=禁止模式, tag=屏蔽服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Hijacking.list, policy=禁止模式, tag=反劫服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止广告-全, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, policy=禁止模式, tag=禁止广告-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Privacy.list, policy=禁止模式, tag=隐私保护, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
