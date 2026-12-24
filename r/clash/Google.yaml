@@ -1,3 +1,6 @@
+# NAME: Google
+# TOTAL: 978
+
 payload:
   - DOMAIN,voice.telephony.goog
   - DOMAIN-SUFFIX,0emm.com

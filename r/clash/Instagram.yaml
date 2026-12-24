@@ -1,3 +1,6 @@
+# NAME: Instagram
+# TOTAL: 4
+
 payload:
   - DOMAIN-SUFFIX,cdninstagram.com
   - DOMAIN-SUFFIX,instagr.am

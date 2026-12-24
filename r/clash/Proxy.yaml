@@ -1,3 +1,6 @@
+# NAME: Proxy
+# TOTAL: 7725
+
 payload:
   - DOMAIN,api.groq.com
   - DOMAIN,api.together.xyz

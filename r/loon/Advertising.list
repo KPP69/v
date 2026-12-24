@@ -1,3 +1,6 @@
+# NAME: Advertising
+# TOTAL: 335308
+
 DOMAIN,0.code.cotsta.ru
 DOMAIN,00-gov.cn
 DOMAIN,0026645142c89aeb1.com
@@ -334794,8 +334797,6 @@ DOMAIN-KEYWORD,ynuf.alipay.com
 DOMAIN-KEYWORD,zjtoolbar
 DOMAIN-KEYWORD,zooplus.
 DOMAIN-KEYWORD,zymerget
-IP-CIDR,0.0.0.0/24,no-resolve
-IP-CIDR,0.0.0.1/32,no-resolve
 IP-CIDR,1.3.0.10/32,no-resolve
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,101.124.19.122/32,no-resolve

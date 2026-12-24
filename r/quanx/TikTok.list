@@ -1,55 +1,58 @@
-HOST, lf16-effectcdn.byteeffecttos-g.com
-HOST, lf16-pkgcdn.pitaya-clientai.com
-HOST, p16-tiktokcdn-com.akamaized.net
-HOST, trae-api-sg.mchost.guru
-HOST-SUFFIX, bytedapm.com
-HOST-SUFFIX, bytegecko-i18n.com
-HOST-SUFFIX, byteintlapi.com
-HOST-SUFFIX, byteoversea.com
-HOST-SUFFIX, capcut.com
-HOST-SUFFIX, capcutapi.com
-HOST-SUFFIX, capcutapi.us
-HOST-SUFFIX, capcutcdn-us.com
-HOST-SUFFIX, capcutstatic.com
-HOST-SUFFIX, ibytedtos.com
-HOST-SUFFIX, ibyteimg.com
-HOST-SUFFIX, ipstatp.com
-HOST-SUFFIX, isnssdk.com
-HOST-SUFFIX, marscode.com
-HOST-SUFFIX, muscdn.com
-HOST-SUFFIX, musical.ly
-HOST-SUFFIX, sgpstatp.com
-HOST-SUFFIX, snssdk.com
-HOST-SUFFIX, tik-tokapi.com
-HOST-SUFFIX, tiktok-minis.com
-HOST-SUFFIX, tiktok-row.net
-HOST-SUFFIX, tiktok.com
-HOST-SUFFIX, tiktokcdn-eu.com
-HOST-SUFFIX, tiktokcdn-us.com
-HOST-SUFFIX, tiktokcdn.com
-HOST-SUFFIX, tiktokd.net
-HOST-SUFFIX, tiktokd.org
-HOST-SUFFIX, tiktokeu-cdn.com
-HOST-SUFFIX, tiktokglobalshopv.com
-HOST-SUFFIX, tiktokminis.us
-HOST-SUFFIX, tiktokmusic.app
-HOST-SUFFIX, tiktokrow-cdn.com
-HOST-SUFFIX, tiktokshop.com
-HOST-SUFFIX, tiktokstaticb.com
-HOST-SUFFIX, tiktokv.com
-HOST-SUFFIX, tiktokv.eu
-HOST-SUFFIX, tiktokv.us
-HOST-SUFFIX, tiktokvapp.com
-HOST-SUFFIX, tiktokw.eu
-HOST-SUFFIX, tiktokw.us
-HOST-SUFFIX, trae.ai
-HOST-SUFFIX, ttcdn-us.com
-HOST-SUFFIX, ttlivecdn.com
-HOST-SUFFIX, ttoverseaus.net
-HOST-SUFFIX, ttwebview.com
-HOST-SUFFIX, ttwstatic.com
-HOST-KEYWORD, -tiktokcdn-com
-HOST-KEYWORD, musical.ly
-HOST-KEYWORD, tiktok
-HOST-KEYWORD, tiktokcdn
-USER-AGENT, TikTok*
+# NAME: TikTok
+# TOTAL: 55
+
+HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
+HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
+HOST,p16-tiktokcdn-com.akamaized.net,TikTok
+HOST,trae-api-sg.mchost.guru,TikTok
+HOST-SUFFIX,bytedapm.com,TikTok
+HOST-SUFFIX,bytegecko-i18n.com,TikTok
+HOST-SUFFIX,byteintlapi.com,TikTok
+HOST-SUFFIX,byteoversea.com,TikTok
+HOST-SUFFIX,capcut.com,TikTok
+HOST-SUFFIX,capcutapi.com,TikTok
+HOST-SUFFIX,capcutapi.us,TikTok
+HOST-SUFFIX,capcutcdn-us.com,TikTok
+HOST-SUFFIX,capcutstatic.com,TikTok
+HOST-SUFFIX,ibytedtos.com,TikTok
+HOST-SUFFIX,ibyteimg.com,TikTok
+HOST-SUFFIX,ipstatp.com,TikTok
+HOST-SUFFIX,isnssdk.com,TikTok
+HOST-SUFFIX,marscode.com,TikTok
+HOST-SUFFIX,muscdn.com,TikTok
+HOST-SUFFIX,musical.ly,TikTok
+HOST-SUFFIX,sgpstatp.com,TikTok
+HOST-SUFFIX,snssdk.com,TikTok
+HOST-SUFFIX,tik-tokapi.com,TikTok
+HOST-SUFFIX,tiktok-minis.com,TikTok
+HOST-SUFFIX,tiktok-row.net,TikTok
+HOST-SUFFIX,tiktok.com,TikTok
+HOST-SUFFIX,tiktokcdn-eu.com,TikTok
+HOST-SUFFIX,tiktokcdn-us.com,TikTok
+HOST-SUFFIX,tiktokcdn.com,TikTok
+HOST-SUFFIX,tiktokd.net,TikTok
+HOST-SUFFIX,tiktokd.org,TikTok
+HOST-SUFFIX,tiktokeu-cdn.com,TikTok
+HOST-SUFFIX,tiktokglobalshopv.com,TikTok
+HOST-SUFFIX,tiktokminis.us,TikTok
+HOST-SUFFIX,tiktokmusic.app,TikTok
+HOST-SUFFIX,tiktokrow-cdn.com,TikTok
+HOST-SUFFIX,tiktokshop.com,TikTok
+HOST-SUFFIX,tiktokstaticb.com,TikTok
+HOST-SUFFIX,tiktokv.com,TikTok
+HOST-SUFFIX,tiktokv.eu,TikTok
+HOST-SUFFIX,tiktokv.us,TikTok
+HOST-SUFFIX,tiktokvapp.com,TikTok
+HOST-SUFFIX,tiktokw.eu,TikTok
+HOST-SUFFIX,tiktokw.us,TikTok
+HOST-SUFFIX,trae.ai,TikTok
+HOST-SUFFIX,ttcdn-us.com,TikTok
+HOST-SUFFIX,ttlivecdn.com,TikTok
+HOST-SUFFIX,ttoverseaus.net,TikTok
+HOST-SUFFIX,ttwebview.com,TikTok
+HOST-SUFFIX,ttwstatic.com,TikTok
+HOST-KEYWORD,-tiktokcdn-com,TikTok
+HOST-KEYWORD,musical.ly,TikTok
+HOST-KEYWORD,tiktok,TikTok
+HOST-KEYWORD,tiktokcdn,TikTok
+USER-AGENT,TikTok*,TikTok

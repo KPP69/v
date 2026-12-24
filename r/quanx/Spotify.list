@@ -1,36 +1,39 @@
-HOST, audio4-ak-spotify-com.akamaized.net
-HOST, cdn-spotify-experiments.conductrics.com
-HOST, heads-ak-spotify-com.akamaized.net
-HOST, spotify.com.edgesuite.net
-HOST, spotify.map.fastly.net
-HOST, spotify.map.fastlylb.net
-HOST-SUFFIX, audio-ak-spotify-com.akamaized.net
-HOST-SUFFIX, byspotify.com
-HOST-SUFFIX, heads4-ak-spotify-com.akamaized.net
-HOST-SUFFIX, lifeatspotify.com
-HOST-SUFFIX, pscdn.co
-HOST-SUFFIX, scdn.co
-HOST-SUFFIX, spoti.fi
-HOST-SUFFIX, spotify-com.akamaized.net
-HOST-SUFFIX, spotify-everywhere.com
-HOST-SUFFIX, spotify.app.link
-HOST-SUFFIX, spotify.com
-HOST-SUFFIX, spotify.design
-HOST-SUFFIX, spotify.link
-HOST-SUFFIX, spotifycdn.com
-HOST-SUFFIX, spotifycdn.net
-HOST-SUFFIX, spotifycharts.com
-HOST-SUFFIX, spotifycodes.com
-HOST-SUFFIX, spotifyforbrands.com
-HOST-SUFFIX, spotifyforvendors.com
-HOST-SUFFIX, spotifyjobs.com
-HOST-SUFFIX, spotifynewsroom.jp
-HOST-SUFFIX, spotilocal.com
-HOST-SUFFIX, tospotify.com
-HOST-KEYWORD, -spotify-
-HOST-KEYWORD, -spotify-com
-HOST-KEYWORD, spotify
-HOST-KEYWORD, spotify.com
-IP-CIDR, 104.154.127.126/32, no-resolve
-IP-CIDR, 35.186.224.47/32, no-resolve
-USER-AGENT, Spotify*
+# NAME: Spotify
+# TOTAL: 36
+
+HOST,audio4-ak-spotify-com.akamaized.net,Spotify
+HOST,cdn-spotify-experiments.conductrics.com,Spotify
+HOST,heads-ak-spotify-com.akamaized.net,Spotify
+HOST,spotify.com.edgesuite.net,Spotify
+HOST,spotify.map.fastly.net,Spotify
+HOST,spotify.map.fastlylb.net,Spotify
+HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,byspotify.com,Spotify
+HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,lifeatspotify.com,Spotify
+HOST-SUFFIX,pscdn.co,Spotify
+HOST-SUFFIX,scdn.co,Spotify
+HOST-SUFFIX,spoti.fi,Spotify
+HOST-SUFFIX,spotify-com.akamaized.net,Spotify
+HOST-SUFFIX,spotify-everywhere.com,Spotify
+HOST-SUFFIX,spotify.app.link,Spotify
+HOST-SUFFIX,spotify.com,Spotify
+HOST-SUFFIX,spotify.design,Spotify
+HOST-SUFFIX,spotify.link,Spotify
+HOST-SUFFIX,spotifycdn.com,Spotify
+HOST-SUFFIX,spotifycdn.net,Spotify
+HOST-SUFFIX,spotifycharts.com,Spotify
+HOST-SUFFIX,spotifycodes.com,Spotify
+HOST-SUFFIX,spotifyforbrands.com,Spotify
+HOST-SUFFIX,spotifyforvendors.com,Spotify
+HOST-SUFFIX,spotifyjobs.com,Spotify
+HOST-SUFFIX,spotifynewsroom.jp,Spotify
+HOST-SUFFIX,spotilocal.com,Spotify
+HOST-SUFFIX,tospotify.com,Spotify
+HOST-KEYWORD,-spotify-,Spotify
+HOST-KEYWORD,-spotify-com,Spotify
+HOST-KEYWORD,spotify,Spotify
+HOST-KEYWORD,spotify.com,Spotify
+IP-CIDR,104.154.127.126/32,Spotify
+IP-CIDR,35.186.224.47/32,Spotify
+USER-AGENT,Spotify*,Spotify

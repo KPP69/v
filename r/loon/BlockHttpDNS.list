@@ -1,3 +1,6 @@
+# NAME: BlockHttpDNS
+# TOTAL: 103
+
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,dnspod.meituan.httpdns.qcloud.com
 DOMAIN,dnspod.meituan.httpdns.start.qcloud.com

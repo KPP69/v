@@ -1,3 +1,6 @@
+# NAME: Hijacking
+# TOTAL: 230
+
 payload:
   - DOMAIN,geo2.adobe.com
   - DOMAIN-SUFFIX,17gouwuba.com
