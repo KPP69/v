@@ -3,7 +3,8 @@
 Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list,
 and regenerate icon/icon.json for 1:1 repo portability.
 Supports the complete Clash (Mihomo, 33 types), Loon (17 types), and Quantumult X (9 types)
-rule-set matrices, including nested logic rules (AND/OR/NOT) and client-specific port syntax.
+rule-set matrices, including nested logic rules (AND/OR/NOT), comma-safe regex/quoted values,
+RFC-1123 domain validation, private-IP filtering, and orphan output pruning.
 Zero third-party dependencies (Python 3.9+ stdlib only).
 """
 
@@ -124,7 +125,6 @@ TYPE_ORDER = {
 }
 
 # Full per-client supported rule-type matrices
-# Clash (Mihomo behavior: classical) — all 33 supported types
 CLASH_MAP = {
     "DOMAIN": "DOMAIN",
     "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
@@ -161,7 +161,6 @@ CLASH_MAP = {
     "NOT": "NOT",
 }
 
-# Loon ([Remote Rule] / [Rule]) — all 17 supported types (PROCESS-PATH maps to Loon's PROCESS-NAME)
 LOON_MAP = {
     "DOMAIN": "DOMAIN",
     "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
@@ -183,7 +182,6 @@ LOON_MAP = {
     "NOT": "NOT",
 }
 
-# Quantumult X ([filter_remote] / [filter_local]) — all 9 supported types
 QUANX_MAP = {
     "DOMAIN": "HOST",
     "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -197,11 +195,29 @@ QUANX_MAP = {
 }
 
 LOGIC_TYPES = frozenset(("AND", "OR", "NOT"))
+REGEX_TYPES = frozenset(("DOMAIN-REGEX", "URL-REGEX", "PROCESS-NAME-REGEX", "PROCESS-PATH-REGEX"))
+QUOTED_CSV_TYPES = frozenset(("PROCESS-NAME", "PROCESS-PATH", "PROCESS-NAME-WILDCARD", "PROCESS-PATH-WILDCARD", "IN-USER", "IN-NAME"))
+
+LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$")
 DOMAIN_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$")
-PORT_SIMPLE_RE = re.compile(r"^\d+(?:-\d+)?$")
+PORT_SIMPLE_RE = re.compile(r"^(\d+)(?:-(\d+))?$")
 PORT_SLASH_RE = re.compile(r"^\d+(?:-\d+)?(?:/\d+(?:-\d+)?)+$")
-PORT_CMP_RE = re.compile(r"^(?:>=|<=|>|<|=)\s*\d+$")
-UNSPECIFIED_V4 = ipaddress.ip_network("0.0.0.0/8")
+PORT_CMP_RE = re.compile(r"^(>=|<=|>|<|=)\s*(\d+)$")
+TRAILING_POLICY_RE = re.compile(r"^(.+),\s*([A-Za-z][A-Za-z0-9_-]*)$")
+
+NON_ROUTABLE_NETS = (
+    ipaddress.ip_network("0.0.0.0/8"),
+    ipaddress.ip_network("10.0.0.0/8"),
+    ipaddress.ip_network("100.64.0.0/10"),
+    ipaddress.ip_network("127.0.0.0/8"),
+    ipaddress.ip_network("169.254.0.0/16"),
+    ipaddress.ip_network("172.16.0.0/12"),
+    ipaddress.ip_network("192.168.0.0/16"),
+    ipaddress.ip_network("::/128"),
+    ipaddress.ip_network("::1/128"),
+    ipaddress.ip_network("fc00::/7"),
+    ipaddress.ip_network("fe80::/10"),
+)
 
 
 def to_raw_url(url: str) -> str:
@@ -241,8 +257,46 @@ def fetch_url(url: str) -> str:
     raise RuntimeError(f"Failed after 3 retries: {last_err}")
 
 
+def _strip_unquoted_comment(s: str) -> str:
+    """Strip inline ' #' comment only when outside single/double quotes."""
+    in_quote: str | None = None
+    for i, ch in enumerate(s):
+        if in_quote:
+            if ch == in_quote:
+                in_quote = None
+            continue
+        if ch in ("'", '"'):
+            in_quote = ch
+        elif ch == "#" and i > 0 and s[i - 1].isspace():
+            return s[:i].rstrip()
+    return s
+
+
+def _split_csv_respecting_quotes(s: str) -> list[str]:
+    """Split s by commas outside quotes/braces."""
+    parts: list[str] = []
+    in_quote: str | None = None
+    brace_depth = 0
+    start = 0
+    for i, ch in enumerate(s):
+        if in_quote:
+            if ch == in_quote:
+                in_quote = None
+            continue
+        if ch in ("'", '"'):
+            in_quote = ch
+        elif ch == "{":
+            brace_depth += 1
+        elif ch == "}" and brace_depth > 0:
+            brace_depth -= 1
+        elif ch == "," and brace_depth == 0:
+            parts.append(s[start:i].strip())
+            start = i + 1
+    parts.append(s[start:].strip())
+    return parts
+
+
 def _extract_balanced_parens(s: str) -> str | None:
-    """Extract the leading balanced '(...)' group from s, or None if malformed."""
     s = s.strip()
     if not s.startswith("("):
         return None
@@ -265,7 +319,6 @@ def _extract_balanced_parens(s: str) -> str | None:
 
 
 def _split_top_level_commas(s: str) -> list[str]:
-    """Split s by commas at parenthesis depth 0."""
     items: list[str] = []
     depth = 0
     in_quote: str | None = None
@@ -290,8 +343,60 @@ def _split_top_level_commas(s: str) -> list[str]:
     return items
 
 
+def _valid_port_part(part: str) -> bool:
+    m = PORT_SIMPLE_RE.match(part)
+    if not m:
+        return False
+    p1 = int(m.group(1))
+    if not (0 <= p1 <= 65535):
+        return False
+    if m.group(2) is not None:
+        p2 = int(m.group(2))
+        if not (0 <= p2 <= 65535) or p1 > p2:
+            return False
+    return True
+
+
+def _valid_port_value(val: str, allow_cmp: bool = True) -> str | None:
+    if _valid_port_part(val):
+        return val
+    if PORT_SLASH_RE.match(val):
+        if all(_valid_port_part(seg) for seg in val.split("/")):
+            return val
+        return None
+    if allow_cmp:
+        m = PORT_CMP_RE.match(val)
+        if m and 0 <= int(m.group(2)) <= 65535:
+            return f"{m.group(1)}{m.group(2)}"
+    return None
+
+
+def _valid_domain(val: str, allow_single_label: bool = False) -> bool:
+    if not val or len(val) > 253:
+        return False
+    labels = val.split(".")
+    if not allow_single_label and len(labels) < 2:
+        return False
+    return all(LABEL_RE.match(lbl) for lbl in labels)
+
+
+def _parse_regex_value(rest: str) -> str | None:
+    """Parse regex payload without splitting inside {m,n} quantifiers; validate with re.compile."""
+    val = rest.strip()
+    if not val:
+        return None
+    # Strip trailing policy token ONLY if outside braces/parens/brackets and looks like a policy
+    parts = _split_csv_respecting_quotes(val)
+    if len(parts) >= 2 and re.match(r"^(?:DIRECT|REJECT(?:-[A-Za-z0-9]+)?|PROXY)$", parts[-1], re.I):
+        val = ",".join(parts[:-1]).strip()
+    try:
+        re.compile(val)
+    except re.error:
+        return None
+    return val if val else None
+
+
 def _parse_logic_rule(rtype: str, rest: str) -> tuple[str, str, str] | None:
-    """Parse AND/OR/NOT logic rule into canonical form."""
     outer = _extract_balanced_parens(rest)
     if not outer or len(outer) < 4:
         return None
@@ -316,7 +421,6 @@ def _parse_logic_rule(rtype: str, rest: str) -> tuple[str, str, str] | None:
 
 
 def _format_logic_expr(expr: str, target: str) -> str | None:
-    """Recursively render canonical logic expression for target client, or None if any sub-rule is unsupported."""
     if not (expr.startswith("(") and expr.endswith(")")):
         return None
     raw_subs = _split_top_level_commas(expr[1:-1].strip())
@@ -340,6 +444,8 @@ def _format_logic_expr(expr: str, target: str) -> str | None:
 
 
 def parse_rule_line(line: str) -> tuple[str, str, str] | None:
+    if "\n" in line or "\r" in line:
+        return None
     s = line.strip()
     if not s or s.startswith("#") or s.startswith("//") or s.startswith(";"):
         return None
@@ -348,13 +454,11 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
 
     if s.startswith("- "):
         s = s[2:].strip()
+    s = _strip_unquoted_comment(s)
     if (s.startswith("'") and s.endswith("'")) or (s.startswith('"') and s.endswith('"')):
         s = s[1:-1].strip()
     if not s or s.startswith("#"):
         return None
-
-    if " #" in s:
-        s = s.split(" #", 1)[0].strip()
 
     if "," in s:
         head, rest = s.split(",", 1)
@@ -365,14 +469,39 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         if rtype in LOGIC_TYPES:
             return _parse_logic_rule(rtype, rest)
 
-        parts = [p.strip() for p in s.split(",")]
-        if len(parts) < 2 or not parts[1]:
-            return None
-        val = parts[1]
-        has_no_resolve = any(p.lower() == "no-resolve" for p in parts[2:])
+        if rtype in REGEX_TYPES:
+            val = _parse_regex_value(rest)
+            return (rtype, val, "") if val else None
 
-        if rtype in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
+        if rtype in QUOTED_CSV_TYPES:
+            parts = _split_csv_respecting_quotes(rest)
+            val = parts[0] if parts else ""
+            return (rtype, val, "") if val else None
+
+        if rtype == "USER-AGENT":
+            parts = _split_csv_respecting_quotes(rest)
+            if not parts or not parts[0]:
+                return None
+            if len(parts) >= 2 and re.match(r"^[A-Za-z0-9_-]+$", parts[-1]):
+                val = ",".join(parts[:-1]).strip()
+            else:
+                val = rest.strip()
+            return (rtype, val, "") if val else None
+
+        parts = _split_csv_respecting_quotes(rest)
+        if not parts or not parts[0]:
+            return None
+        val = parts[0]
+        has_no_resolve = any(p.lower() == "no-resolve" for p in parts[1:])
+
+        if rtype == "DOMAIN":
             val = val.lower().lstrip(".")
+            return (rtype, val, "") if _valid_domain(val, allow_single_label=True) else None
+        if rtype == "DOMAIN-SUFFIX":
+            val = val.lower().lstrip(".")
+            return (rtype, val, "") if _valid_domain(val, allow_single_label=True) else None
+        if rtype == "DOMAIN-KEYWORD":
+            val = val.lower()
             return (rtype, val, "") if val else None
         if rtype == "DOMAIN-WILDCARD":
             return (rtype, val.lower(), "")
@@ -399,13 +528,11 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
                 return None
             return (rtype, val, "no-resolve" if rtype == "IP-ASN" else "")
         if rtype in ("DST-PORT", "SRC-PORT"):
-            if PORT_SIMPLE_RE.match(val) or PORT_SLASH_RE.match(val):
-                return (rtype, val, "")
-            if PORT_CMP_RE.match(val):
-                return (rtype, re.sub(r"\s+", "", val), "")
-            return None
+            pv = _valid_port_value(val, allow_cmp=True)
+            return (rtype, pv, "") if pv else None
         if rtype == "IN-PORT":
-            return (rtype, val, "") if (PORT_SIMPLE_RE.match(val) or PORT_SLASH_RE.match(val)) else None
+            pv = _valid_port_value(val, allow_cmp=False)
+            return (rtype, pv, "") if pv else None
         if rtype in ("UID", "DSCP"):
             return (rtype, val, "") if val.isdigit() else None
         return (rtype, val, "")
@@ -421,13 +548,13 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
     cand = s.lower()
     if cand.startswith("+."):
         dom = cand[2:]
-        if DOMAIN_RE.match(dom):
+        if _valid_domain(dom, allow_single_label=True):
             return ("DOMAIN-SUFFIX", dom, "")
     elif cand.startswith("."):
         dom = cand[1:]
-        if DOMAIN_RE.match(dom):
+        if _valid_domain(dom, allow_single_label=True):
             return ("DOMAIN-SUFFIX", dom, "")
-    elif DOMAIN_RE.match(cand):
+    elif _valid_domain(cand, allow_single_label=False):
         return ("DOMAIN", cand, "")
 
     return None
@@ -454,9 +581,11 @@ def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[s
         return rules
     cleaned: set[tuple[str, str, str]] = set()
     for t, v, extra in rules:
-        if t == "IP-CIDR":
+        if t in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR"):
             net = ipaddress.ip_network(v, strict=False)
-            if net.subnet_of(UNSPECIFIED_V4):
+            if net.prefixlen == 0:
+                continue
+            if any(net.version == bad.version and net.subnet_of(bad) for bad in NON_ROUTABLE_NETS):
                 continue
         cleaned.add((t, v, extra))
     return cleaned
@@ -465,26 +594,34 @@ def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[s
 def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str, str]]:
     suffixes = {v for t, v, _ in rules if t == "DOMAIN-SUFFIX"}
     result: set[tuple[str, str, str]] = set()
-    for t, v, extra in rules:
+    seen_proc_lower: set[tuple[str, str]] = set()
+
+    for t, v, extra in sorted(rules, key=lambda x: (TYPE_ORDER[x[0]], x[1])):
         if t == "DOMAIN":
             parts = v.split(".")
-            if any(".".join(parts[i:]) in suffixes for i in range(len(parts) - 1)):
+            if any(".".join(parts[i:]) in suffixes for i in range(len(parts))):
                 continue
         elif t == "DOMAIN-SUFFIX":
             parts = v.split(".")
-            if any(".".join(parts[i:]) in suffixes for i in range(1, len(parts) - 1)):
+            if any(".".join(parts[i:]) in suffixes for i in range(1, len(parts))):
                 continue
+        elif t in ("PROCESS-NAME", "PROCESS-PATH"):
+            key = (t, v.lower())
+            if key in seen_proc_lower:
+                continue
+            seen_proc_lower.add(key)
         result.add((t, v, extra))
     return result
 
 
 def format_yaml_item(rule: str) -> str:
-    if any(ch in rule for ch in (": ", " #", "'", '"', "*", "?", "[", "]", "{", "}", "(", ")")) or rule[0] in (
-        "&",
-        "!",
-        "%",
-        "@",
-        "`",
+    if "\t" in rule:
+        escaped = rule.replace("\\", "\\\\").replace('"', '\\"').replace("\t", "\\t")
+        return f'  - "{escaped}"'
+    if (
+        rule.endswith(":")
+        or any(ch in rule for ch in (": ", " #", "'", '"', "*", "?", "[", "]", "{", "}", "(", ")"))
+        or rule[0] in ("&", "!", "%", "@", "`")
     ):
         escaped = rule.replace("'", "''")
         return f"  - '{escaped}'"
@@ -524,7 +661,7 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
     name = source_file.stem
     urls: list[str] = []
     manual_includes: set[tuple[str, str, str]] = set()
-    manual_excludes: set[tuple[str, str, str]] = set()
+    manual_excludes: set[tuple[str, str]] = set()
 
     for raw_line in source_file.read_text(encoding="utf-8").splitlines():
         line = raw_line.strip()
@@ -535,7 +672,7 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
         elif line.startswith("!"):
             p = parse_rule_line(line[1:])
             if p:
-                manual_excludes.add(p)
+                manual_excludes.add((p[0], p[1]))
         else:
             p = parse_rule_line(line)
             if p:
@@ -548,7 +685,8 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
     if not merged:
         raise RuntimeError(f"{name}: parsed 0 rules (aborting to prevent empty overwrite)")
 
-    merged -= manual_excludes
+    if manual_excludes:
+        merged = {r for r in merged if (r[0], r[1]) not in manual_excludes}
     merged = filter_dirty_ips(merged, name)
     merged = converge_subdomains(merged)
 
