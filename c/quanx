@@ -57,8 +57,8 @@ static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台�
 static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
 static = Ins Ins, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
 
-static = 直连模式, direct, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Direct.png
-static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Reject.png
+static = 直连模式, direct, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
+static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
 
 url-latency-benchmark = 香港, server-tag-regex=香港|港|🇭🇰|HK|(?i)Hong, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
 url-latency-benchmark = 狮城, server-tag-regex=新加坡|新|🇸🇬|SG|(?i)Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
@@ -73,25 +73,25 @@ url-latency-benchmark = 美国, server-tag-regex=美国|美|🇺🇸|US|(?i)Stat
 
 # 远程规则
 [filter_remote]
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/APNs.list, tag=苹果推送, force-policy=优选模式, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Direct.list, tag=规则修正, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务, force-policy=禁止模式, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/APNs.list, tag=苹果推送, force-policy=优选模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Direct.list, tag=规则修正, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
 
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Ai.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Google.list, tag=谷歌服务, force-policy=谷歌服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Twitter.list, tag=推特服务, force-policy=推特服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Telegram.list, tag=飞机服务, force-policy=飞机服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/TikTok.list, tag=抖音服务, force-policy=抖音服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Instagram.list, tag=Ins Ins, force-policy=Ins Ins, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=true, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Ai.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Google.list, tag=谷歌服务, force-policy=谷歌服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Twitter.list, tag=推特服务, force-policy=推特服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Telegram.list, tag=飞机服务, force-policy=飞机服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/TikTok.list, tag=抖音服务, force-policy=抖音服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Instagram.list, tag=Ins Ins, force-policy=Ins Ins, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
 
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=策略模式, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/China.list, tag=国内服务-简, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list, tag=国内服务-全, force-policy=直连模式, update-interval=86400, opt-parser=true, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=策略模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/China.list, tag=国内服务-简, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list, tag=国内服务-全, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=false
 
 
 # 远程重写
