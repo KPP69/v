@@ -1,5 +1,5 @@
 # NAME: Direct
-# TOTAL: 271
+# TOTAL: 269
 
 DOMAIN,app.adjust.com
 DOMAIN,bdtj.tagtic.cn
@@ -231,8 +231,6 @@ PROCESS-NAME,ss-local
 PROCESS-NAME,ss-local.exe
 PROCESS-NAME,sslocal
 PROCESS-NAME,sslocal.exe
-PROCESS-NAME,tailscale
-PROCESS-NAME,tailscale.exe
 PROCESS-NAME,tailscaled
 PROCESS-NAME,tailscaled.exe
 PROCESS-NAME,tinyvpn

@@ -1,5 +1,5 @@
 # NAME: Advertising
-# TOTAL: 231161
+# TOTAL: 231160
 
 payload:
   - DOMAIN,ad-channel.diwodiwo.xyz
@@ -62839,7 +62839,6 @@ payload:
   - DOMAIN-SUFFIX,fbyzcd.smartbuyglasses.se
   - DOMAIN-SUFFIX,fbzejskmlkqln.site
   - DOMAIN-SUFFIX,fbznfpsgoyztx.space
-  - DOMAIN-SUFFIX,fc-.cdn.bcebos.com
   - DOMAIN-SUFFIX,fc-feed.cdn.bcebos.com
   - DOMAIN-SUFFIX,fc-sst.ticket-onlineshop.com
   - DOMAIN-SUFFIX,fc.3dmgame.com
@@ -231050,7 +231049,7 @@ payload:
   - DOMAIN-KEYWORD,supersonicads
   - DOMAIN-KEYWORD,wlmonitor
   - DOMAIN-KEYWORD,zjtoolbar
-  - 'DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2'
+  - 'DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$'
   - IP-CIDR,101.124.19.122/32,no-resolve
   - IP-CIDR,101.227.200.0/24,no-resolve
   - IP-CIDR,101.227.200.11/32,no-resolve

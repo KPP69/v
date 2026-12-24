@@ -1,5 +1,5 @@
 # NAME: Direct
-# TOTAL: 264
+# TOTAL: 262
 
 payload:
   - DOMAIN,app.adjust.com
@@ -232,8 +232,6 @@ payload:
   - PROCESS-NAME,ss-local.exe
   - PROCESS-NAME,sslocal
   - PROCESS-NAME,sslocal.exe
-  - PROCESS-NAME,tailscale
-  - PROCESS-NAME,tailscale.exe
   - PROCESS-NAME,tailscaled
   - PROCESS-NAME,tailscaled.exe
   - PROCESS-NAME,tinyvpn

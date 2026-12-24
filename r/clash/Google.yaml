@@ -1,13 +1,10 @@
 # NAME: Google
-# TOTAL: 866
+# TOTAL: 853
 
 payload:
   - DOMAIN,apps5.oingo.com
   - DOMAIN,avail.googleflights.net
-  - DOMAIN,c.pki.goog
   - DOMAIN,clickserve.cc-dt.com
-  - DOMAIN,crl.pki.goog
-  - DOMAIN,crls.pki.goog
   - DOMAIN,dartsearch-cn.net
   - DOMAIN,gongyichuangyi.net
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -16,19 +13,10 @@ payload:
   - DOMAIN,googleflights-cn.net
   - DOMAIN,gstatic-cn.com
   - DOMAIN,gtm.oasisfeng.com
-  - DOMAIN,i.pki.goog
-  - DOMAIN,o.pki.goog
-  - DOMAIN,ocsp.pki.goog
-  - DOMAIN,prod-controlbe.floonet.goog
-  - DOMAIN,prod-databe.floonet.goog
-  - DOMAIN,prod.databe.floonet.goog
   - DOMAIN,qiao-cn.com
   - DOMAIN,qpx.googleflights.net
   - DOMAIN,recaptcha-cn.net
   - DOMAIN,recaptcha.net
-  - DOMAIN,staging-controlbe.floonet.goog
-  - DOMAIN,staging-databe.floonet.goog
-  - DOMAIN,staging.databe.floonet.goog
   - DOMAIN,www.destinationurl.com
   - DOMAIN,www.pxcc.com
   - DOMAIN,www.recaptcha-cn.net
@@ -48,7 +36,6 @@ payload:
   - DOMAIN-SUFFIX,adsense.com
   - DOMAIN-SUFFIX,adsensecustomsearchads.com
   - DOMAIN-SUFFIX,adsenseformobileapps.com
-  - DOMAIN-SUFFIX,adtrafficquality.google
   - DOMAIN-SUFFIX,advertisercommunity.com
   - DOMAIN-SUFFIX,advertiserscommunity.com
   - DOMAIN-SUFFIX,adwords-community.com

@@ -1,12 +1,9 @@
 # NAME: Google
-# TOTAL: 864
+# TOTAL: 851
 
 HOST,apps5.oingo.com,Google
 HOST,avail.googleflights.net,Google
-HOST,c.pki.goog,Google
 HOST,clickserve.cc-dt.com,Google
-HOST,crl.pki.goog,Google
-HOST,crls.pki.goog,Google
 HOST,dartsearch-cn.net,Google
 HOST,gongyichuangyi.net,Google
 HOST,google-ohttp-relay-safebrowsing.fastly-edge.com,Google
@@ -15,19 +12,10 @@ HOST,googleapps-cn.com,Google
 HOST,googleflights-cn.net,Google
 HOST,gstatic-cn.com,Google
 HOST,gtm.oasisfeng.com,Google
-HOST,i.pki.goog,Google
-HOST,o.pki.goog,Google
-HOST,ocsp.pki.goog,Google
-HOST,prod-controlbe.floonet.goog,Google
-HOST,prod-databe.floonet.goog,Google
-HOST,prod.databe.floonet.goog,Google
 HOST,qiao-cn.com,Google
 HOST,qpx.googleflights.net,Google
 HOST,recaptcha-cn.net,Google
 HOST,recaptcha.net,Google
-HOST,staging-controlbe.floonet.goog,Google
-HOST,staging-databe.floonet.goog,Google
-HOST,staging.databe.floonet.goog,Google
 HOST,www.destinationurl.com,Google
 HOST,www.pxcc.com,Google
 HOST,www.recaptcha-cn.net,Google
@@ -47,7 +35,6 @@ HOST-SUFFIX,admob.com,Google
 HOST-SUFFIX,adsense.com,Google
 HOST-SUFFIX,adsensecustomsearchads.com,Google
 HOST-SUFFIX,adsenseformobileapps.com,Google
-HOST-SUFFIX,adtrafficquality.google,Google
 HOST-SUFFIX,advertisercommunity.com,Google
 HOST-SUFFIX,advertiserscommunity.com,Google
 HOST-SUFFIX,adwords-community.com,Google
