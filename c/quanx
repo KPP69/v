@@ -7,6 +7,7 @@
 # 图标合集
 # https://raw.githubusercontent.com/KPP69/v/main/icon/icon.json
 
+
 [general]
 # 网络测试
 server_check_url = http://cp.cloudflare.com/generate_204
@@ -26,6 +27,7 @@ dns_exclusion_list = *.10099.com.cn, *.cmpassport.com, *.jegotrip.com.cn, *.icit
 fallback_udp_policy = reject
 udp_drop_list = STUN, QUIC
 
+
 [dns]
 # 禁用系统 DNS/IPv6
 prefer-doh3
@@ -37,6 +39,7 @@ server = 223.5.5.5
 server = 119.29.29.29
 # 加密 DNS 服务器
 doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
+
 
 # 代理策略
 [policy]
@@ -63,8 +66,10 @@ url-latency-benchmark = 日本, server-tag-regex=日本|日|🇯🇵|JP|(?i)Japa
 url-latency-benchmark = 台湾, server-tag-regex=台湾|台|🇼🇸|TW|taipei|(?i)Taiwan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
 url-latency-benchmark = 美国, server-tag-regex=美国|美|🇺🇸|US|(?i)States, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
 
+
 # 远程订阅
 [server_remote]
+
 
 # 远程规则
 [filter_remote]
@@ -92,21 +97,27 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list, tag=国内
 # 远程重写
 [rewrite_remote]
 
+
 # 订阅
 [server_local]
+
 
 # 规则
 [filter_local]
 final, 策略模式
 
+
 # 重写
 [rewrite_local]
+
 
 # 脚本
 [task_local]
 
+
 # HTTPBackend
 [http_backend]
+
 
 [mitm]
 passphrase = 
