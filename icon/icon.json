@@ -1,0 +1,150 @@
+{
+  "name": "v-icon",
+  "description": "v icons",
+  "icons": [
+    {
+      "name": "12306.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/12306.png"
+    },
+    {
+      "name": "Apple.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png"
+    },
+    {
+      "name": "CN.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png"
+    },
+    {
+      "name": "ChatGPT.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png"
+    },
+    {
+      "name": "D.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/D.png"
+    },
+    {
+      "name": "DD.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/DD.png"
+    },
+    {
+      "name": "DW.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/DW.png"
+    },
+    {
+      "name": "FQXS.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/FQXS.png"
+    },
+    {
+      "name": "Google.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png"
+    },
+    {
+      "name": "HK.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png"
+    },
+    {
+      "name": "Instagram.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png"
+    },
+    {
+      "name": "JD.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/JD.png"
+    },
+    {
+      "name": "JP.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png"
+    },
+    {
+      "name": "Loon.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Loon.png"
+    },
+    {
+      "name": "MY.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/MY.png"
+    },
+    {
+      "name": "Netflix.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Netflix.png"
+    },
+    {
+      "name": "OKX.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/OKX.png"
+    },
+    {
+      "name": "PDD.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/PDD.png"
+    },
+    {
+      "name": "QDXS.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/QDXS.png"
+    },
+    {
+      "name": "R.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/R.png"
+    },
+    {
+      "name": "SG.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png"
+    },
+    {
+      "name": "Spotify.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png"
+    },
+    {
+      "name": "TB.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/TB.png"
+    },
+    {
+      "name": "TSET.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/TSET.png"
+    },
+    {
+      "name": "Telegram.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png"
+    },
+    {
+      "name": "TikTok.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png"
+    },
+    {
+      "name": "US.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/US.png"
+    },
+    {
+      "name": "VN.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/VN.png"
+    },
+    {
+      "name": "WB01.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/WB01.png"
+    },
+    {
+      "name": "WB02.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/WB02.png"
+    },
+    {
+      "name": "WYY.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/WYY.png"
+    },
+    {
+      "name": "Windows.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/Windows.png"
+    },
+    {
+      "name": "X.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/X.png"
+    },
+    {
+      "name": "XHS.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/XHS.png"
+    },
+    {
+      "name": "XY.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/XY.png"
+    },
+    {
+      "name": "YouTube.png",
+      "url": "https://raw.githubusercontent.com/KPP69/v/main/icon/YouTube.png"
+    }
+  ]
+}
