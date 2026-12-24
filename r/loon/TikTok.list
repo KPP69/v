@@ -1,5 +1,5 @@
 # NAME: TikTok
-# TOTAL: 55
+# TOTAL: 56
 
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
@@ -55,4 +55,5 @@ DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,tiktokcdn
+PROCESS-NAME,com.zhiliaoapp.musically
 USER-AGENT,TikTok*
