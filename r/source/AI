@@ -1,6 +1,4 @@
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/OpenAI/OpenAI.yaml
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Claude/Claude.yaml
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Gemini/Gemini.yaml
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OpenAi.list
-https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list
-https://ruleset.skk.moe/Clash/non_ip/ai.txt
+# AI — MetaCubeX + ACL4SSR
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-ai-!cn.list
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/classical/ai.list
+https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AI.list

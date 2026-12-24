@@ -1,3 +1,6 @@
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Surge/Direct/Direct.list
+# Direct — Loyalsoldier + ACL4SSR
+https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt
 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
+https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
 https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list
+https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PrivateTracker.list

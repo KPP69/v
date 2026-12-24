@@ -651,6 +651,13 @@ def main() -> int:
         name, counts = sync_one(sf, url_cache)
         print(f"  {name:16s} -> clash={counts['clash']:6d} | loon={counts['loon']:6d} | quanx={counts['quanx']:6d}")
 
+    valid_names = {sf.stem for sf in source_files}
+    for out_dir, ext in ((CLASH_DIR, ".yaml"), (LOON_DIR, ".list"), (QUANX_DIR, ".list")):
+        if out_dir.is_dir():
+            for existing in out_dir.iterdir():
+                if existing.is_file() and existing.suffix == ext and existing.stem not in valid_names:
+                    existing.unlink()
+
     icon_count = sync_icons(repo, branch)
     print(f"Icons synced: {icon_count} -> icon/icon.json")
     return 0

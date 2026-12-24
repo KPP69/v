@@ -1,5 +1,6 @@
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Lan/Lan.yaml
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+# Lan — MetaCubeX + Loyalsoldier + ACL4SSR
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/private.list
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/classical/private.list
 https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt
 https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
-https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/LAN.yaml
+https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list

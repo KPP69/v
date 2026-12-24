@@ -1,10 +1,3 @@
-https://github.com/blackmatrix7/ios_rule_script/blob/master/rule/Clash/Apple/Apple_Classical.yaml
-https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/apple.txt
-https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/icloud.txt
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleNews.list
-https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleTV.list
-https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml
-https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleFirmware.list
-https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleHardware.list
-https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleMedia.list
+# Apple — MetaCubeX
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/apple.list
+https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/icloud.list
