@@ -2,10 +2,9 @@
 # https://loon-plugins.vercel.app/zh
 # https://hub.kelee.one
 # 规则库
-# https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Loon
-# https://github.com/luestr/ShuntRules
+# https://github.com/KPP69/v/tree/main/r
 # 图标合集
-# https://raw.githubusercontent.com/KPP69/CF/main/icon/CFicon.json
+# https://raw.githubusercontent.com/KPP69/v/main/icon/icon.json
 
 [General]
 # IP协议
@@ -73,28 +72,28 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 
 # 代理策略
 [Proxy Group]
-策略模式 = select,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Loon.png
-优选模式 = url-test,常用节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/TSET.png
+策略模式 = select,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Loon.png
+优选模式 = url-test,常用节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TSET.png
 
-苹果服务 = select,直连模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Apple.png
-智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/ChatGPT.png
-谷歌服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Google.png
-推特服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/X.png
-飞机服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Telegram.png
-加密服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/OKX.png
-抖音服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/TikTok.png
-微软服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Windows.png
-Ins Ins = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Instagram.png
-Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/Spotify.png
+苹果服务 = select,直连模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
+智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
+谷歌服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png
+推特服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/X.png
+飞机服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png
+加密服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/OKX.png
+抖音服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
+微软服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Windows.png
+Ins Ins = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
+Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
 
-直连模式 = select,DIRECT,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/ZLMS.png
-禁止模式 = select,REJECT,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/JZMS.png
+直连模式 = select,DIRECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
+禁止模式 = select,REJECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
 
-香港 = url-test,香港节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/HK.png
-狮城 = url-test,狮城节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/SG.png
-日本 = url-test,日本节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/JP.png
-台湾 = url-test,台湾节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/CN.png
-美国 = url-test,美国节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/CF/main/icon/app/US.png
+香港 = url-test,香港节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
+狮城 = url-test,狮城节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
+日本 = url-test,日本节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
+台湾 = url-test,台湾节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
+美国 = url-test,美国节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
 
 # 规则
 [Rule]
@@ -103,43 +102,30 @@ FINAL,策略模式
 # 远程规则
 [Remote Rule]
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Direct/Direct.list, policy=直连模式, tag=规则修正, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Direct.list, policy=直连模式, tag=规则修正, enabled=true
 
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Advertising/Advertising.list, policy=禁止模式, tag=禁止广告, enabled=false
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Advertising/Advertising_Domain.list, policy=禁止模式, tag=禁止广告, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止广告, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, policy=禁止模式, tag=禁止广告, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/BlockHttpDNS.list, policy=禁止模式, tag=屏蔽服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Hijacking.list, policy=禁止模式, tag=反劫服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Privacy.list, policy=禁止模式, tag=隐私保护, enabled=true
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/BlockHttpDNS/BlockHttpDNS.list, policy=禁止模式, tag=屏蔽服务, enabled=true
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite.list, policy=禁止模式, tag=禁止广告, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/AdvertisingLite/AdvertisingLite_Domain.list, policy=禁止模式, tag=禁止广告, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Hijacking/Hijacking.list, policy=禁止模式, tag=反劫服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Privacy/Privacy.list, policy=禁止模式, tag=隐私保护, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Privacy/Privacy_Domain.list, policy=禁止模式, tag=隐私保护, enabled=true
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Apple/Apple_Domain.list, policy=苹果服务, tag=苹果服务, enabled=true
-
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/AI.list, policy=智能服务, tag=智能服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Google/Google.list, policy=谷歌服务, tag=谷歌服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Twitter/Twitter.list, policy=推特服务, tag=推特服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Telegram/Telegram.list, policy=飞机服务, tag=飞机服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Google.list, policy=谷歌服务, tag=谷歌服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/X.list, policy=推特服务, tag=推特服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Telegram.list, policy=飞机服务, tag=飞机服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Crypto.list, policy=加密服务, tag=加密服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/TikTok/TikTok.list, policy=抖音服务, tag=抖音服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Microsoft/Microsoft.list, policy=微软服务, tag=微软服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Instagram/Instagram.list, policy=Ins Ins, tag=Ins Ins, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Spotify/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/TikTok.list, policy=抖音服务, tag=抖音服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Microsoft.list, policy=微软服务, tag=微软服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Instagram.list, policy=Ins Ins, tag=Ins Ins, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
 
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Proxy/Proxy.list, policy=策略模式, tag=国际服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Proxy/Proxy_Domain.list, policy=策略模式, tag=国际服务, enabled=true
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/China/China.list, policy=直连模式, tag=国内服务, enabled=true
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/China/China_Domain.list, policy=直连模式, tag=国内服务, enabled=true
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax.list, policy=直连模式, tag=国内服务, enabled=false
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/ChinaMax/ChinaMax_Domain.list, policy=直连模式, tag=国内服务, enabled=false
-
-https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Lan/Lan.list, policy=直连模式, tag=局域网络, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Proxy.list, policy=策略模式, tag=国际服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直连模式, tag=国内服务, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/China.list, policy=直连模式, tag=国内服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Lan.list, policy=直连模式, tag=局域网络, enabled=true
 
 # 域名映射
 [Host]
