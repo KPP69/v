@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
 Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list,
-regenerate icon/icon.json, and rewrite self-repo URLs in c/* for 1:1 repo portability.
-Supports the full Clash (Mihomo), Loon, and Quantumult X filter rule-type matrix.
+and regenerate icon/icon.json for 1:1 repo portability.
+Supports the complete Clash (Mihomo, 33 types), Loon (17 types), and Quantumult X (9 types)
+rule-set matrices, including nested logic rules (AND/OR/NOT) and client-specific port syntax.
 Zero third-party dependencies (Python 3.9+ stdlib only).
 """
 
@@ -26,12 +27,12 @@ CLASH_DIR = ROOT / "r" / "clash"
 LOON_DIR = ROOT / "r" / "loon"
 QUANX_DIR = ROOT / "r" / "quanx"
 ICON_DIR = ROOT / "icon"
-CONFIG_DIR = ROOT / "c"
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
-# Canonical internal rule types
+# Canonical internal rule types (36 canonical types covering all 3 clients)
 TYPE_NORMALIZE = {
+    # Domain
     "DOMAIN": "DOMAIN",
     "HOST": "DOMAIN",
     "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
@@ -41,22 +42,46 @@ TYPE_NORMALIZE = {
     "DOMAIN-WILDCARD": "DOMAIN-WILDCARD",
     "HOST-WILDCARD": "DOMAIN-WILDCARD",
     "DOMAIN-REGEX": "DOMAIN-REGEX",
+    "GEOSITE": "GEOSITE",
+    # Destination IP / Geo / ASN
     "IP-CIDR": "IP-CIDR",
     "IP-CIDR6": "IP-CIDR6",
     "IP6-CIDR": "IP-CIDR6",
+    "IP-SUFFIX": "IP-SUFFIX",
     "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
-    "GEOSITE": "GEOSITE",
-    "USER-AGENT": "USER-AGENT",
-    "URL-REGEX": "URL-REGEX",
-    "PROCESS-NAME": "PROCESS-NAME",
-    "PROCESS-PATH": "PROCESS-PATH",
+    # Source IP / Geo / ASN
+    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "SRC-IP-SUFFIX": "SRC-IP-SUFFIX",
+    "SRC-GEOIP": "SRC-GEOIP",
+    "SRC-IP-ASN": "SRC-IP-ASN",
+    # Ports
     "DST-PORT": "DST-PORT",
     "DEST-PORT": "DST-PORT",
     "SRC-PORT": "SRC-PORT",
-    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "IN-PORT": "IN-PORT",
+    # Network / Protocol / Inbound / OS
     "NETWORK": "NETWORK",
     "PROTOCOL": "PROTOCOL",
+    "IN-TYPE": "IN-TYPE",
+    "IN-USER": "IN-USER",
+    "IN-NAME": "IN-NAME",
+    "UID": "UID",
+    "DSCP": "DSCP",
+    # Process
+    "PROCESS-NAME": "PROCESS-NAME",
+    "PROCESS-PATH": "PROCESS-PATH",
+    "PROCESS-NAME-REGEX": "PROCESS-NAME-REGEX",
+    "PROCESS-PATH-REGEX": "PROCESS-PATH-REGEX",
+    "PROCESS-NAME-WILDCARD": "PROCESS-NAME-WILDCARD",
+    "PROCESS-PATH-WILDCARD": "PROCESS-PATH-WILDCARD",
+    # HTTP
+    "USER-AGENT": "USER-AGENT",
+    "URL-REGEX": "URL-REGEX",
+    # Logic
+    "AND": "AND",
+    "OR": "OR",
+    "NOT": "NOT",
 }
 
 TYPE_ORDER = {
@@ -68,20 +93,38 @@ TYPE_ORDER = {
     "GEOSITE": 5,
     "IP-CIDR": 6,
     "IP-CIDR6": 7,
-    "GEOIP": 8,
-    "IP-ASN": 9,
-    "DST-PORT": 10,
-    "SRC-PORT": 11,
-    "SRC-IP-CIDR": 12,
-    "NETWORK": 13,
-    "PROTOCOL": 14,
-    "PROCESS-NAME": 15,
-    "PROCESS-PATH": 16,
-    "USER-AGENT": 17,
-    "URL-REGEX": 18,
+    "IP-SUFFIX": 8,
+    "GEOIP": 9,
+    "IP-ASN": 10,
+    "SRC-IP-CIDR": 11,
+    "SRC-IP-SUFFIX": 12,
+    "SRC-GEOIP": 13,
+    "SRC-IP-ASN": 14,
+    "DST-PORT": 15,
+    "SRC-PORT": 16,
+    "IN-PORT": 17,
+    "NETWORK": 18,
+    "PROTOCOL": 19,
+    "IN-TYPE": 20,
+    "IN-USER": 21,
+    "IN-NAME": 22,
+    "UID": 23,
+    "DSCP": 24,
+    "PROCESS-NAME": 25,
+    "PROCESS-PATH": 26,
+    "PROCESS-NAME-REGEX": 27,
+    "PROCESS-PATH-REGEX": 28,
+    "PROCESS-NAME-WILDCARD": 29,
+    "PROCESS-PATH-WILDCARD": 30,
+    "USER-AGENT": 31,
+    "URL-REGEX": 32,
+    "AND": 33,
+    "OR": 34,
+    "NOT": 35,
 }
 
 # Full per-client supported rule-type matrices
+# Clash (Mihomo behavior: classical) — all 33 supported types
 CLASH_MAP = {
     "DOMAIN": "DOMAIN",
     "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
@@ -91,30 +134,56 @@ CLASH_MAP = {
     "GEOSITE": "GEOSITE",
     "IP-CIDR": "IP-CIDR",
     "IP-CIDR6": "IP-CIDR6",
+    "IP-SUFFIX": "IP-SUFFIX",
     "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
+    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "SRC-IP-SUFFIX": "SRC-IP-SUFFIX",
+    "SRC-GEOIP": "SRC-GEOIP",
+    "SRC-IP-ASN": "SRC-IP-ASN",
     "DST-PORT": "DST-PORT",
     "SRC-PORT": "SRC-PORT",
-    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "IN-PORT": "IN-PORT",
     "NETWORK": "NETWORK",
+    "IN-TYPE": "IN-TYPE",
+    "IN-USER": "IN-USER",
+    "IN-NAME": "IN-NAME",
+    "UID": "UID",
+    "DSCP": "DSCP",
     "PROCESS-NAME": "PROCESS-NAME",
     "PROCESS-PATH": "PROCESS-PATH",
+    "PROCESS-NAME-REGEX": "PROCESS-NAME-REGEX",
+    "PROCESS-PATH-REGEX": "PROCESS-PATH-REGEX",
+    "PROCESS-NAME-WILDCARD": "PROCESS-NAME-WILDCARD",
+    "PROCESS-PATH-WILDCARD": "PROCESS-PATH-WILDCARD",
+    "AND": "AND",
+    "OR": "OR",
+    "NOT": "NOT",
 }
 
+# Loon ([Remote Rule] / [Rule]) — all 17 supported types (PROCESS-PATH maps to Loon's PROCESS-NAME)
 LOON_MAP = {
     "DOMAIN": "DOMAIN",
     "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
     "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD": "DOMAIN-WILDCARD",
     "IP-CIDR": "IP-CIDR",
     "IP-CIDR6": "IP-CIDR6",
     "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
     "DST-PORT": "DEST-PORT",
+    "SRC-PORT": "SRC-PORT",
     "PROTOCOL": "PROTOCOL",
+    "PROCESS-NAME": "PROCESS-NAME",
+    "PROCESS-PATH": "PROCESS-NAME",
     "USER-AGENT": "USER-AGENT",
     "URL-REGEX": "URL-REGEX",
+    "AND": "AND",
+    "OR": "OR",
+    "NOT": "NOT",
 }
 
+# Quantumult X ([filter_remote] / [filter_local]) — all 9 supported types
 QUANX_MAP = {
     "DOMAIN": "HOST",
     "DOMAIN-SUFFIX": "HOST-SUFFIX",
@@ -127,7 +196,11 @@ QUANX_MAP = {
     "USER-AGENT": "USER-AGENT",
 }
 
+LOGIC_TYPES = frozenset(("AND", "OR", "NOT"))
 DOMAIN_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$")
+PORT_SIMPLE_RE = re.compile(r"^\d+(?:-\d+)?$")
+PORT_SLASH_RE = re.compile(r"^\d+(?:-\d+)?(?:/\d+(?:-\d+)?)+$")
+PORT_CMP_RE = re.compile(r"^(?:>=|<=|>|<|=)\s*\d+$")
 UNSPECIFIED_V4 = ipaddress.ip_network("0.0.0.0/8")
 
 
@@ -150,7 +223,9 @@ def fetch_url(url: str) -> str:
         if res.returncode != 0:
             raise RuntimeError(f"curl exit {res.returncode}: {res.stderr.decode('utf-8', 'replace').strip()}")
         return res.stdout.decode("utf-8", errors="replace")
-    import gzip, time
+    import gzip
+    import time
+
     last_err: Exception | None = None
     for attempt in range(3):
         try:
@@ -164,6 +239,104 @@ def fetch_url(url: str) -> str:
             last_err = exc
             time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"Failed after 3 retries: {last_err}")
+
+
+def _extract_balanced_parens(s: str) -> str | None:
+    """Extract the leading balanced '(...)' group from s, or None if malformed."""
+    s = s.strip()
+    if not s.startswith("("):
+        return None
+    depth = 0
+    in_quote: str | None = None
+    for idx, ch in enumerate(s):
+        if in_quote:
+            if ch == in_quote:
+                in_quote = None
+            continue
+        if ch in ("'", '"'):
+            in_quote = ch
+        elif ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+            if depth == 0:
+                return s[: idx + 1]
+    return None
+
+
+def _split_top_level_commas(s: str) -> list[str]:
+    """Split s by commas at parenthesis depth 0."""
+    items: list[str] = []
+    depth = 0
+    in_quote: str | None = None
+    start = 0
+    for idx, ch in enumerate(s):
+        if in_quote:
+            if ch == in_quote:
+                in_quote = None
+            continue
+        if ch in ("'", '"'):
+            in_quote = ch
+        elif ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+        elif ch == "," and depth == 0:
+            items.append(s[start:idx].strip())
+            start = idx + 1
+    tail = s[start:].strip()
+    if tail:
+        items.append(tail)
+    return items
+
+
+def _parse_logic_rule(rtype: str, rest: str) -> tuple[str, str, str] | None:
+    """Parse AND/OR/NOT logic rule into canonical form."""
+    outer = _extract_balanced_parens(rest)
+    if not outer or len(outer) < 4:
+        return None
+    inner = outer[1:-1].strip()
+    raw_subs = _split_top_level_commas(inner)
+    if not raw_subs:
+        return None
+    if rtype == "NOT" and len(raw_subs) != 1:
+        return None
+
+    canonical_subs: list[str] = []
+    for sub in raw_subs:
+        if not (sub.startswith("(") and sub.endswith(")")):
+            return None
+        parsed = parse_rule_line(sub[1:-1].strip())
+        if not parsed:
+            return None
+        st, sv, se = parsed
+        canonical_subs.append(f"({st},{sv},{se})" if se else f"({st},{sv})")
+
+    return (rtype, f"({','.join(canonical_subs)})", "")
+
+
+def _format_logic_expr(expr: str, target: str) -> str | None:
+    """Recursively render canonical logic expression for target client, or None if any sub-rule is unsupported."""
+    if not (expr.startswith("(") and expr.endswith(")")):
+        return None
+    raw_subs = _split_top_level_commas(expr[1:-1].strip())
+    if not raw_subs:
+        return None
+
+    rendered: list[str] = []
+    for sub in raw_subs:
+        if not (sub.startswith("(") and sub.endswith(")")):
+            return None
+        parsed = parse_rule_line(sub[1:-1].strip())
+        if not parsed:
+            return None
+        st, sv, se = parsed
+        formatted = format_rule(st, sv, se, target, "")
+        if not formatted:
+            return None
+        rendered.append(f"({formatted})")
+
+    return f"({','.join(rendered)})"
 
 
 def parse_rule_line(line: str) -> tuple[str, str, str] | None:
@@ -184,9 +357,16 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         s = s.split(" #", 1)[0].strip()
 
     if "," in s:
+        head, rest = s.split(",", 1)
+        rtype = TYPE_NORMALIZE.get(head.strip().upper())
+        if not rtype:
+            return None
+
+        if rtype in LOGIC_TYPES:
+            return _parse_logic_rule(rtype, rest)
+
         parts = [p.strip() for p in s.split(",")]
-        rtype = TYPE_NORMALIZE.get(parts[0].upper())
-        if not rtype or len(parts) < 2 or not parts[1]:
+        if len(parts) < 2 or not parts[1]:
             return None
         val = parts[1]
         has_no_resolve = any(p.lower() == "no-resolve" for p in parts[2:])
@@ -205,12 +385,29 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
             except ValueError:
                 return None
             return (rtype, val, "" if rtype == "SRC-IP-CIDR" else "no-resolve")
-        if rtype == "GEOIP":
-            return (rtype, val.upper(), "no-resolve" if has_no_resolve else "")
-        if rtype == "IP-ASN":
-            return (rtype, val, "no-resolve") if val.isdigit() else None
+        if rtype in ("IP-SUFFIX", "SRC-IP-SUFFIX"):
+            try:
+                iface = ipaddress.ip_interface(val)
+                val = str(iface)
+            except ValueError:
+                return None
+            return (rtype, val, "no-resolve" if (rtype == "IP-SUFFIX" and has_no_resolve) else "")
+        if rtype in ("GEOIP", "SRC-GEOIP"):
+            return (rtype, val.upper(), "no-resolve" if (rtype == "GEOIP" and has_no_resolve) else "")
+        if rtype in ("IP-ASN", "SRC-IP-ASN"):
+            if not val.isdigit():
+                return None
+            return (rtype, val, "no-resolve" if rtype == "IP-ASN" else "")
         if rtype in ("DST-PORT", "SRC-PORT"):
-            return (rtype, val, "") if re.match(r"^\d+(?:-\d+)?$", val) else None
+            if PORT_SIMPLE_RE.match(val) or PORT_SLASH_RE.match(val):
+                return (rtype, val, "")
+            if PORT_CMP_RE.match(val):
+                return (rtype, re.sub(r"\s+", "", val), "")
+            return None
+        if rtype == "IN-PORT":
+            return (rtype, val, "") if (PORT_SIMPLE_RE.match(val) or PORT_SLASH_RE.match(val)) else None
+        if rtype in ("UID", "DSCP"):
+            return (rtype, val, "") if val.isdigit() else None
         return (rtype, val, "")
 
     if "/" in s and " " not in s:
@@ -282,19 +479,44 @@ def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str,
 
 
 def format_yaml_item(rule: str) -> str:
-    if any(ch in rule for ch in (": ", " #", "'", '"', "*")) or rule[0] in ("&", "!", "%", "@", "`", "[", "{"):
+    if any(ch in rule for ch in (": ", " #", "'", '"', "*", "?", "[", "]", "{", "}", "(", ")")) or rule[0] in (
+        "&",
+        "!",
+        "%",
+        "@",
+        "`",
+    ):
         escaped = rule.replace("'", "''")
         return f"  - '{escaped}'"
     return f"  - {rule}"
 
 
-def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str:
+def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str | None:
     if target == "quanx":
-        return f"{QUANX_MAP[t]},{v},{name}"
+        qt = QUANX_MAP.get(t)
+        if not qt:
+            return None
+        return f"{qt},{v},{name}"
+
     if target == "loon":
-        lt = LOON_MAP[t]
+        lt = LOON_MAP.get(t)
+        if not lt:
+            return None
+        if t in ("DST-PORT", "SRC-PORT") and PORT_SLASH_RE.match(v):
+            return None
+        if t in LOGIC_TYPES:
+            rendered = _format_logic_expr(v, "loon")
+            return f"{lt},{rendered}" if rendered else None
         return f"{lt},{v},{extra}" if extra else f"{lt},{v}"
-    ct = CLASH_MAP[t]
+
+    ct = CLASH_MAP.get(t)
+    if not ct:
+        return None
+    if t in ("DST-PORT", "SRC-PORT") and PORT_CMP_RE.match(v):
+        return None
+    if t in LOGIC_TYPES:
+        rendered = _format_logic_expr(v, "clash")
+        return f"{ct},{rendered}" if rendered else None
     return f"{ct},{v},{extra}" if extra else f"{ct},{v}"
 
 
@@ -332,9 +554,20 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
 
     ordered = sorted(merged, key=lambda x: (TYPE_ORDER[x[0]], x[1]))
 
-    clash_lines = [format_yaml_item(format_rule(t, v, e, "clash", name)) for t, v, e in ordered if t in CLASH_MAP]
-    loon_lines = [format_rule(t, v, e, "loon", name) for t, v, e in ordered if t in LOON_MAP]
-    quanx_lines = [format_rule(t, v, e, "quanx", name) for t, v, e in ordered if t in QUANX_MAP]
+    clash_lines: list[str] = []
+    loon_lines: list[str] = []
+    quanx_lines: list[str] = []
+
+    for t, v, e in ordered:
+        c_rule = format_rule(t, v, e, "clash", name)
+        if c_rule:
+            clash_lines.append(format_yaml_item(c_rule))
+        l_rule = format_rule(t, v, e, "loon", name)
+        if l_rule:
+            loon_lines.append(l_rule)
+        q_rule = format_rule(t, v, e, "quanx", name)
+        if q_rule:
+            quanx_lines.append(q_rule)
 
     CLASH_DIR.mkdir(parents=True, exist_ok=True)
     LOON_DIR.mkdir(parents=True, exist_ok=True)
@@ -369,26 +602,6 @@ def sync_icons(repo: str, branch: str) -> int:
     }
     (ICON_DIR / "icon.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return len(files)
-
-
-def sync_configs(repo: str, branch: str) -> int:
-    if not CONFIG_DIR.is_dir():
-        return 0
-    raw_pat = re.compile(
-        r"https://raw\.githubusercontent\.com/[^/\s]+/[^/\s]+/(?:refs/heads/)?[^/\s]+/(r/(?:clash|loon|quanx)/|icon/)"
-    )
-    tree_pat = re.compile(r"https://github\.com/[^/\s]+/[^/\s]+/tree/[^/\s]+/r\b")
-    changed = 0
-    for p in sorted(CONFIG_DIR.iterdir()):
-        if not p.is_file() or p.name.startswith("."):
-            continue
-        old = p.read_text(encoding="utf-8")
-        new = raw_pat.sub(rf"https://raw.githubusercontent.com/{repo}/{branch}/\1", old)
-        new = tree_pat.sub(f"https://github.com/{repo}/tree/{branch}/r", new)
-        if new != old:
-            p.write_text(new, encoding="utf-8")
-            changed += 1
-    return changed
 
 
 def main() -> int:
@@ -439,8 +652,7 @@ def main() -> int:
         print(f"  {name:16s} -> clash={counts['clash']:6d} | loon={counts['loon']:6d} | quanx={counts['quanx']:6d}")
 
     icon_count = sync_icons(repo, branch)
-    cfg_changed = sync_configs(repo, branch)
-    print(f"Icons synced: {icon_count} -> icon/icon.json | Configs rewritten: {cfg_changed}")
+    print(f"Icons synced: {icon_count} -> icon/icon.json")
     return 0
 
 
