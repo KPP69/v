@@ -2,6 +2,7 @@
 """
 Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list,
 regenerate icon/icon.json, and rewrite self-repo URLs in c/* for 1:1 repo portability.
+Supports the full Clash (Mihomo), Loon, and Quantumult X filter rule-type matrix.
 Zero third-party dependencies (Python 3.9+ stdlib only).
 """
 
@@ -29,6 +30,7 @@ CONFIG_DIR = ROOT / "c"
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
+# Canonical internal rule types
 TYPE_NORMALIZE = {
     "DOMAIN": "DOMAIN",
     "HOST": "DOMAIN",
@@ -36,35 +38,91 @@ TYPE_NORMALIZE = {
     "HOST-SUFFIX": "DOMAIN-SUFFIX",
     "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
     "HOST-KEYWORD": "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD": "DOMAIN-WILDCARD",
+    "HOST-WILDCARD": "DOMAIN-WILDCARD",
+    "DOMAIN-REGEX": "DOMAIN-REGEX",
     "IP-CIDR": "IP-CIDR",
     "IP-CIDR6": "IP-CIDR6",
     "IP6-CIDR": "IP-CIDR6",
+    "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
-    "PROCESS-NAME": "PROCESS-NAME",
+    "GEOSITE": "GEOSITE",
     "USER-AGENT": "USER-AGENT",
+    "URL-REGEX": "URL-REGEX",
+    "PROCESS-NAME": "PROCESS-NAME",
+    "PROCESS-PATH": "PROCESS-PATH",
+    "DST-PORT": "DST-PORT",
+    "DEST-PORT": "DST-PORT",
+    "SRC-PORT": "SRC-PORT",
+    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "NETWORK": "NETWORK",
+    "PROTOCOL": "PROTOCOL",
 }
 
 TYPE_ORDER = {
     "DOMAIN": 0,
     "DOMAIN-SUFFIX": 1,
     "DOMAIN-KEYWORD": 2,
-    "IP-CIDR": 3,
-    "IP-CIDR6": 4,
-    "IP-ASN": 5,
-    "PROCESS-NAME": 6,
-    "USER-AGENT": 7,
+    "DOMAIN-WILDCARD": 3,
+    "DOMAIN-REGEX": 4,
+    "GEOSITE": 5,
+    "IP-CIDR": 6,
+    "IP-CIDR6": 7,
+    "GEOIP": 8,
+    "IP-ASN": 9,
+    "DST-PORT": 10,
+    "SRC-PORT": 11,
+    "SRC-IP-CIDR": 12,
+    "NETWORK": 13,
+    "PROTOCOL": 14,
+    "PROCESS-NAME": 15,
+    "PROCESS-PATH": 16,
+    "USER-AGENT": 17,
+    "URL-REGEX": 18,
 }
 
-CLASH_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6", "IP-ASN", "PROCESS-NAME"}
-LOON_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT"}
-QUANX_TYPES = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT"}
+# Full per-client supported rule-type matrices
+CLASH_MAP = {
+    "DOMAIN": "DOMAIN",
+    "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD": "DOMAIN-WILDCARD",
+    "DOMAIN-REGEX": "DOMAIN-REGEX",
+    "GEOSITE": "GEOSITE",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP-CIDR6",
+    "GEOIP": "GEOIP",
+    "IP-ASN": "IP-ASN",
+    "DST-PORT": "DST-PORT",
+    "SRC-PORT": "SRC-PORT",
+    "SRC-IP-CIDR": "SRC-IP-CIDR",
+    "NETWORK": "NETWORK",
+    "PROCESS-NAME": "PROCESS-NAME",
+    "PROCESS-PATH": "PROCESS-PATH",
+}
+
+LOON_MAP = {
+    "DOMAIN": "DOMAIN",
+    "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP-CIDR6",
+    "GEOIP": "GEOIP",
+    "IP-ASN": "IP-ASN",
+    "DST-PORT": "DEST-PORT",
+    "PROTOCOL": "PROTOCOL",
+    "USER-AGENT": "USER-AGENT",
+    "URL-REGEX": "URL-REGEX",
+}
 
 QUANX_MAP = {
     "DOMAIN": "HOST",
     "DOMAIN-SUFFIX": "HOST-SUFFIX",
     "DOMAIN-KEYWORD": "HOST-KEYWORD",
+    "DOMAIN-WILDCARD": "HOST-WILDCARD",
     "IP-CIDR": "IP-CIDR",
     "IP-CIDR6": "IP6-CIDR",
+    "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
     "USER-AGENT": "USER-AGENT",
 }
@@ -131,23 +189,28 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         if not rtype or len(parts) < 2 or not parts[1]:
             return None
         val = parts[1]
+        has_no_resolve = any(p.lower() == "no-resolve" for p in parts[2:])
+
         if rtype in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD"):
             val = val.lower().lstrip(".")
-            if not val:
-                return None
-            return (rtype, val, "")
-        if rtype in ("IP-CIDR", "IP-CIDR6"):
+            return (rtype, val, "") if val else None
+        if rtype == "DOMAIN-WILDCARD":
+            return (rtype, val.lower(), "")
+        if rtype in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR"):
             try:
                 net = ipaddress.ip_network(val, strict=False)
-                rtype = "IP-CIDR6" if net.version == 6 else "IP-CIDR"
+                if rtype != "SRC-IP-CIDR":
+                    rtype = "IP-CIDR6" if net.version == 6 else "IP-CIDR"
                 val = str(net)
             except ValueError:
                 return None
-            return (rtype, val, "no-resolve")
+            return (rtype, val, "" if rtype == "SRC-IP-CIDR" else "no-resolve")
+        if rtype == "GEOIP":
+            return (rtype, val.upper(), "no-resolve" if has_no_resolve else "")
         if rtype == "IP-ASN":
-            if not val.isdigit():
-                return None
-            return (rtype, val, "no-resolve")
+            return (rtype, val, "no-resolve") if val.isdigit() else None
+        if rtype in ("DST-PORT", "SRC-PORT"):
+            return (rtype, val, "") if re.match(r"^\d+(?:-\d+)?$", val) else None
         return (rtype, val, "")
 
     if "/" in s and " " not in s:
@@ -190,7 +253,6 @@ def parse_document(text: str, is_sgmodule: bool = False) -> set[tuple[str, str, 
 
 
 def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[str, str, str]]:
-    """Strip unspecified 0.0.0.0/8 IP ranges from non-Lan rule sets."""
     if name.lower() == "lan":
         return rules
     cleaned: set[tuple[str, str, str]] = set()
@@ -219,12 +281,21 @@ def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str,
     return result
 
 
+def format_yaml_item(rule: str) -> str:
+    if any(ch in rule for ch in (": ", " #", "'", '"', "*")) or rule[0] in ("&", "!", "%", "@", "`", "[", "{"):
+        escaped = rule.replace("'", "''")
+        return f"  - '{escaped}'"
+    return f"  - {rule}"
+
+
 def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str:
     if target == "quanx":
-        # Standard 3-field Quantumult X filter syntax: TYPE,VALUE,POLICY (no 'no-resolve')
-        qt = QUANX_MAP[t]
-        return f"{qt},{v},{name}"
-    return f"{t},{v},{extra}" if extra else f"{t},{v}"
+        return f"{QUANX_MAP[t]},{v},{name}"
+    if target == "loon":
+        lt = LOON_MAP[t]
+        return f"{lt},{v},{extra}" if extra else f"{lt},{v}"
+    ct = CLASH_MAP[t]
+    return f"{ct},{v},{extra}" if extra else f"{ct},{v}"
 
 
 def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[str, int]]:
@@ -261,21 +332,26 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
 
     ordered = sorted(merged, key=lambda x: (TYPE_ORDER[x[0]], x[1]))
 
-    clash_lines = [f"  - {format_rule(t, v, e, 'clash', name)}" for t, v, e in ordered if t in CLASH_TYPES]
-    loon_lines = [format_rule(t, v, e, "loon", name) for t, v, e in ordered if t in LOON_TYPES]
-    quanx_lines = [format_rule(t, v, e, "quanx", name) for t, v, e in ordered if t in QUANX_TYPES]
+    clash_lines = [format_yaml_item(format_rule(t, v, e, "clash", name)) for t, v, e in ordered if t in CLASH_MAP]
+    loon_lines = [format_rule(t, v, e, "loon", name) for t, v, e in ordered if t in LOON_MAP]
+    quanx_lines = [format_rule(t, v, e, "quanx", name) for t, v, e in ordered if t in QUANX_MAP]
 
     CLASH_DIR.mkdir(parents=True, exist_ok=True)
     LOON_DIR.mkdir(parents=True, exist_ok=True)
     QUANX_DIR.mkdir(parents=True, exist_ok=True)
 
-    clash_header = f"# NAME: {name}\n# TOTAL: {len(clash_lines)}\n\npayload:\n"
-    loon_header = f"# NAME: {name}\n# TOTAL: {len(loon_lines)}\n\n"
-    quanx_header = f"# NAME: {name}\n# TOTAL: {len(quanx_lines)}\n\n"
-
-    (CLASH_DIR / f"{name}.yaml").write_text(clash_header + "\n".join(clash_lines) + "\n", encoding="utf-8")
-    (LOON_DIR / f"{name}.list").write_text(loon_header + "\n".join(loon_lines) + "\n", encoding="utf-8")
-    (QUANX_DIR / f"{name}.list").write_text(quanx_header + "\n".join(quanx_lines) + "\n", encoding="utf-8")
+    (CLASH_DIR / f"{name}.yaml").write_text(
+        f"# NAME: {name}\n# TOTAL: {len(clash_lines)}\n\npayload:\n" + "\n".join(clash_lines) + "\n",
+        encoding="utf-8",
+    )
+    (LOON_DIR / f"{name}.list").write_text(
+        f"# NAME: {name}\n# TOTAL: {len(loon_lines)}\n\n" + "\n".join(loon_lines) + "\n",
+        encoding="utf-8",
+    )
+    (QUANX_DIR / f"{name}.list").write_text(
+        f"# NAME: {name}\n# TOTAL: {len(quanx_lines)}\n\n" + "\n".join(quanx_lines) + "\n",
+        encoding="utf-8",
+    )
 
     return name, {"clash": len(clash_lines), "loon": len(loon_lines), "quanx": len(quanx_lines)}
 
@@ -296,7 +372,6 @@ def sync_icons(repo: str, branch: str) -> int:
 
 
 def sync_configs(repo: str, branch: str) -> int:
-    """Rewrite self-repo raw/tree URLs inside c/* to match current GITHUB_REPOSITORY/GITHUB_REF_NAME."""
     if not CONFIG_DIR.is_dir():
         return 0
     raw_pat = re.compile(
