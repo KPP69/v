@@ -282,22 +282,21 @@ rule-providers:
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/KPP69/CF/main/Clash/Rule/APNs.yaml
-
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/APNs.yaml
+    
   规则修正:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml
-
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Direct.yaml
+    
   游戏下载1:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/GameDownloadCN/GameDownloadCN.yaml
-
   游戏下载2:
     type: http
     behavior: classical
@@ -305,84 +304,61 @@ rule-providers:
     interval: 86400
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/GameDownload/GameDownload.yaml
 
-
-  屏蔽服务:
+  禁止服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BlockHttpDNS/BlockHttpDNS.yaml
-
-  禁止广告:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AdvertisingLite/AdvertisingLite_Classical.yaml
-
-  反劫服务:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Hijacking/Hijacking.yaml
-
-  隐私保护:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Privacy/Privacy_Classical.yaml
-
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Advertising.yaml
 
   苹果服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Apple.yaml
 
   智能服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/KPP69/CF/main/Clash/Rule/Ai.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/AI.yaml
 
   谷歌服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Google.yaml
 
   推特服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/X.yaml
 
   飞机服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Telegram.yaml
 
   加密服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/KPP69/CF/main/Clash/Rule/Crypto.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Crypto.yaml
 
   抖音服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/TikTok.yaml
 
   游戏服务:
     type: http
@@ -396,57 +372,53 @@ rule-providers:
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Microsoft.yaml
 
   Ins Ins:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Instagram.yaml
 
   Spotify:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
-
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Spotify.yaml
 
   国际服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy_Classical.yaml
-
-  国内服务:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax_Classical.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Proxy.yaml
 
   局域网络:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Lan.yaml
+
+  国内服务:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/ChinaMax.yaml
 
 
 rules:
 - RULE-SET,苹果推送,优选模式
 
 - RULE-SET,规则修正,直连模式
+
 - RULE-SET,游戏下载1,直连模式
 - RULE-SET,游戏下载2,直连模式
 
-- RULE-SET,屏蔽服务,禁止模式
-- RULE-SET,禁止广告,禁止模式
-- RULE-SET,反劫服务,禁止模式
-- RULE-SET,隐私保护,禁止模式
-
+- RULE-SET,禁止服务,禁止模式
 - RULE-SET,苹果服务,苹果服务
 - RULE-SET,智能服务,智能服务
 - RULE-SET,谷歌服务,谷歌服务
@@ -460,7 +432,7 @@ rules:
 - RULE-SET,Spotify,Spotify
 
 - RULE-SET,国际服务,策略模式
-- RULE-SET,国内服务,直连模式
 - RULE-SET,局域网络,直连模式
+- RULE-SET,国内服务,直连模式
 - GEOIP,CN,直连模式
 - MATCH,策略模式
