@@ -103,7 +103,7 @@ FINAL,策略模式
 [Remote Rule]
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Direct.list, policy=直连模式, tag=规则修正, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止服务, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止服务, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/AI.list, policy=智能服务, tag=智能服务, enabled=true
