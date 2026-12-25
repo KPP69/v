@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 27208
+# TOTAL: 27213
 
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
@@ -3710,6 +3710,7 @@ HOST-SUFFIX,binance.org,Proxy
 HOST-SUFFIX,binance.vision,Proxy
 HOST-SUFFIX,binanceapi.com,Proxy
 HOST-SUFFIX,binancecnt.com,Proxy
+HOST-SUFFIX,binancefuture.com,Proxy
 HOST-SUFFIX,binanceru.net,Proxy
 HOST-SUFFIX,binancezh.be,Proxy
 HOST-SUFFIX,binancezh.biz,Proxy
@@ -6691,6 +6692,7 @@ HOST-SUFFIX,delltechcenter.com,Proxy
 HOST-SUFFIX,delltechnologies.com,Proxy
 HOST-SUFFIX,delltechnologiescapital.com,Proxy
 HOST-SUFFIX,delltechnologiesworld.com,Proxy
+HOST-SUFFIX,delta-dubbing.online,Proxy
 HOST-SUFFIX,deltacredit.ru,Proxy
 HOST-SUFFIX,delvenetworks.com,Proxy
 HOST-SUFFIX,demandware.com,Proxy
@@ -19861,6 +19863,7 @@ HOST-SUFFIX,redditmedia.com,Proxy
 HOST-SUFFIX,redditspace.com,Proxy
 HOST-SUFFIX,redditstatic.com,Proxy
 HOST-SUFFIX,redditstatus.com,Proxy
+HOST-SUFFIX,reddituploads.com,Proxy
 HOST-SUFFIX,redfaptube.com,Proxy
 HOST-SUFFIX,redgifs.com,Proxy
 HOST-SUFFIX,redhat.com,Proxy
@@ -24084,6 +24087,7 @@ HOST-SUFFIX,veoh.com,Proxy
 HOST-SUFFIX,veporn.com,Proxy
 HOST-SUFFIX,vepornhd.club,Proxy
 HOST-SUFFIX,veporno.net,Proxy
+HOST-SUFFIX,vercel-analytics.com,Proxy
 HOST-SUFFIX,vercel-dns.com,Proxy
 HOST-SUFFIX,vercel-insights.com,Proxy
 HOST-SUFFIX,vercel-status.com,Proxy
@@ -24093,6 +24097,7 @@ HOST-SUFFIX,vercel.blog,Proxy
 HOST-SUFFIX,vercel.com,Proxy
 HOST-SUFFIX,vercel.dev,Proxy
 HOST-SUFFIX,vercel.events,Proxy
+HOST-SUFFIX,vercel.link,Proxy
 HOST-SUFFIX,vercel.live,Proxy
 HOST-SUFFIX,vercel.pub,Proxy
 HOST-SUFFIX,vercel.sh,Proxy
