@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 27364
+# TOTAL: 27365
 
 payload:
   - DOMAIN,1password.drift.click
@@ -25134,6 +25134,7 @@ payload:
   - DOMAIN-SUFFIX,weldberies.ru
   - DOMAIN-SUFFIX,weldberres.ru
   - DOMAIN-SUFFIX,weldberric.ru
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,wellberes.ru
   - DOMAIN-SUFFIX,wellberies.ru
   - DOMAIN-SUFFIX,wellfuckedwife.com

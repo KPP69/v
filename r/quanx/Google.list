@@ -1,5 +1,5 @@
 # NAME: Google
-# TOTAL: 851
+# TOTAL: 852
 
 HOST,apps5.oingo.com,Google
 HOST,avail.googleflights.net,Google
@@ -40,6 +40,7 @@ HOST-SUFFIX,advertiserscommunity.com,Google
 HOST-SUFFIX,adwords-community.com,Google
 HOST-SUFFIX,adwords.com,Google
 HOST-SUFFIX,adwordsexpress.com,Google
+HOST-SUFFIX,ai.dev,Google
 HOST-SUFFIX,ai.studio,Google
 HOST-SUFFIX,android,Google
 HOST-SUFFIX,android.com,Google

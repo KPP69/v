@@ -1,5 +1,5 @@
 # NAME: Crypto
-# TOTAL: 247
+# TOTAL: 248
 
 HOST,bybit-exchange.github.io,Crypto
 HOST,bybit.ada.support,Crypto
@@ -30,6 +30,7 @@ HOST-SUFFIX,binance.us,Crypto
 HOST-SUFFIX,binance.vision,Crypto
 HOST-SUFFIX,binanceapi.com,Crypto
 HOST-SUFFIX,binancecnt.com,Crypto
+HOST-SUFFIX,binancefuture.com,Crypto
 HOST-SUFFIX,binanceru.net,Crypto
 HOST-SUFFIX,binancezh.be,Crypto
 HOST-SUFFIX,binancezh.biz,Crypto

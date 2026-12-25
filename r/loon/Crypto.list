@@ -1,5 +1,5 @@
 # NAME: Crypto
-# TOTAL: 247
+# TOTAL: 248
 
 DOMAIN,bybit-exchange.github.io
 DOMAIN,bybit.ada.support
@@ -30,6 +30,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
