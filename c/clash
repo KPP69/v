@@ -270,6 +270,7 @@ proxy-groups:
     filter: "(?i)🇺🇸|美国|美國|美西|美东|美東|洛杉矶|圣何塞|西雅图|硅谷|纽约|(?:^|[^a-z])usa?(?:$|[^a-z])|united\\s*states"
 
 
+
 rule-providers:
   苹果推送:
     type: http
@@ -297,6 +298,12 @@ rule-providers:
     format: yaml
     interval: 86400
     url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/GameDownload/GameDownload.yaml
+  游戏服务:
+    type: http
+    behavior: classical
+    format: yaml
+    interval: 86400
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.yaml
 
   禁止服务:
     type: http
@@ -354,13 +361,6 @@ rule-providers:
     interval: 86400
     url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/TikTok.yaml
 
-  游戏服务:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.yaml
-
   微软服务:
     type: http
     behavior: classical
@@ -412,6 +412,7 @@ rules:
 
 - RULE-SET,游戏下载1,直连模式
 - RULE-SET,游戏下载2,直连模式
+- RULE-SET,游戏服务,游戏服务
 
 - RULE-SET,禁止服务,禁止模式
 - RULE-SET,苹果服务,苹果服务
@@ -421,7 +422,6 @@ rules:
 - RULE-SET,飞机服务,飞机服务
 - RULE-SET,加密服务,加密服务
 - RULE-SET,抖音服务,抖音服务
-- RULE-SET,游戏服务,游戏服务
 - RULE-SET,微软服务,微软服务
 - RULE-SET,Ins Ins,Ins Ins
 - RULE-SET,Spotify,Spotify
