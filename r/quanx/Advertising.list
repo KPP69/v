@@ -1,9 +1,10 @@
 # NAME: Advertising
-# TOTAL: 235105
+# TOTAL: 234922
 
 HOST,1500020991.vodplayer.wxamedia.com,Advertising
 HOST,1500022744.vodplayer.wxamedia.com,Advertising
 HOST,1500026601.vodplayer.wxamedia.com,Advertising
+HOST,8rn1y79f02-1.algolianet.com,Advertising
 HOST,a0.app.xiaomi.com,Advertising
 HOST,ad-api.4pyun.com,Advertising
 HOST,ad-channel.diwodiwo.xyz,Advertising
@@ -130,12 +131,15 @@ HOST,agency-adv.ozon.ru,Advertising
 HOST,aiseet.aa.atianqi.com,Advertising
 HOST,alicoccdncnc-xn.inter.71edge.com,Advertising
 HOST,alicoccdnct-xn.inter.71edge.com,Advertising
+HOST,analysis.yozocloud.cn,Advertising
 HOST,analytics-adv.ozon.ru,Advertising
 HOST,analytics-stage.wildberries.ru,Advertising
 HOST,analytics.adjust.cn,Advertising
 HOST,analytics.google.com,Advertising
 HOST,analytics.vk.ru,Advertising
 HOST,analytics.wildberries.ru,Advertising
+HOST,analytics.woozooo.com,Advertising
+HOST,analyze.lemurbrowser.com,Advertising
 HOST,andrqd.play.aiseet.atianqi.com,Advertising
 HOST,ap.dongdianqiu.com,Advertising
 HOST,ap.dongqiudi.com,Advertising
@@ -165,15 +169,19 @@ HOST,api.dashlytrack.app,Advertising
 HOST,api.hzsanjiaomao.com,Advertising
 HOST,api.installer.xiaomi.com,Advertising
 HOST,api.jietuhb.com,Advertising
+HOST,api.kingdata.ksyun.com,Advertising
 HOST,api.mindbox.cloud,Advertising
 HOST,api.mindbox.ru,Advertising
+HOST,api.statsig.com,Advertising
 HOST,api.touch-moblie.com,Advertising
 HOST,api5-normal-quic-lf.ixigua.com,Advertising
 HOST,apiyd.my91app.com,Advertising
+HOST,applog-perf.uc.cn,Advertising
 HOST,aqyad.com,Advertising
 HOST,b2.mail.ru,Advertising
 HOST,baichuan-sdk.taobao.com,Advertising
 HOST,beginners-adv.ozon.ru,Advertising
+HOST,bes-mtj.baidu.com,Advertising
 HOST,bgg.baidu.com,Advertising
 HOST,bianxian.com,Advertising
 HOST,bid.shanghailingye.cn,Advertising
@@ -197,26 +205,33 @@ HOST,cdn-ads.oss-cn-shanghai.aliyuncs.com,Advertising
 HOST,cdn.aiclk.com,Advertising
 HOST,cdn.chinaliftoff-creatives.io,Advertising
 HOST,cdn.hpplay.com.cn,Advertising
+HOST,cdn.ynuf.aliapp.org,Advertising
 HOST,chiq-cloud.com,Advertising
 HOST,clck.yandex.net,Advertising
 HOST,clck.yango.com,Advertising
 HOST,click.chinaliftoff.io,Advertising
 HOST,click.rustore.ru,Advertising
 HOST,click4.chinaliftoff.io,Advertising
+HOST,clog.miguvideo.com,Advertising
 HOST,cloooud.com,Advertising
+HOST,collect.kugou.com,Advertising
+HOST,commdata.v.qq.com,Advertising
 HOST,conf.hpplay.cn,Advertising
 HOST,config.chsmarttv.com,Advertising
-HOST,copilot-telemetry-service.githubusercontent.com,Advertising
 HOST,cpc-service-square.aiclk.com,Advertising
+HOST,data-sdk-uuid-log.d.meituan.net,Advertising
+HOST,data.chsmarttv.com,Advertising
 HOST,datacollection.uve.weibo.com,Advertising
-HOST,dc.applicationinsights.azure.com,Advertising
-HOST,dc.services.visualstudio.com,Advertising
+HOST,dlogs.bwton.com,Advertising
 HOST,dsp-x.jd.com,Advertising
 HOST,dsp.fcbox.com,Advertising
 HOST,dsplog-adnet.vivo.com.cn,Advertising
 HOST,engine.dcad01.com,Advertising
 HOST,entry.baidu.com,Advertising
 HOST,error-tracking.megamarket.tech,Advertising
+HOST,events-drcn.op.dbankcloud.cn,Advertising
+HOST,eventv1.leidong.rayenergytech.com,Advertising
+HOST,ex.m.jd.com,Advertising
 HOST,feed-image.baidu.com,Advertising
 HOST,file.daihuo.qq.com,Advertising
 HOST,g-adnet.hiaiabc.com,Advertising
@@ -232,9 +247,11 @@ HOST,hanlanad.com,Advertising
 HOST,hc-ssp.sm.cn,Advertising
 HOST,heads-ak.spotify.com.edgesuite.net,Advertising
 HOST,heads-fa.spotify.com,Advertising
+HOST,hlog.bigda.com,Advertising
 HOST,houyi.kkmh.com,Advertising
 HOST,hpplay.cdn.cibn.cc,Advertising
 HOST,httpdns.calorietech.com,Advertising
+HOST,hugelog.fcbox.com,Advertising
 HOST,huichuan-mc.sm.cn,Advertising
 HOST,huodong.weibo.cn,Advertising
 HOST,hwpub-s01-drcn.cloud.dbankcloud.cn,Advertising
@@ -252,29 +269,48 @@ HOST,img2.360buyimg.com,Advertising
 HOST,imp-cmp.hismarttv.com,Advertising
 HOST,impression-asia.chinaliftoff.io,Advertising
 HOST,inner-hw.huazirc.com,Advertising
-HOST,ios-pclog.i4.cn,Advertising
+HOST,ipv4.kkmh.com,Advertising
 HOST,irc.qubiankeji.com,Advertising
+HOST,ixav-cse.avlyun.com,Advertising
+HOST,janapi.jd.com,Advertising
+HOST,jswebcollects.kugou.com,Advertising
 HOST,kde.qq.com,Advertising
 HOST,kepler.jd.com,Advertising
 HOST,kl.67it.com,Advertising
+HOST,knicks.jd.com,Advertising
 HOST,ks.ferlytc.com,Advertising
 HOST,launcher.smart-tv.cn,Advertising
 HOST,launcherimg.smart-tv.cn,Advertising
 HOST,lf-event-manager.oceanengine.com,Advertising
 HOST,litchiads.com,Advertising
 HOST,live-api.hktvmall.com,Advertising
-HOST,live.applicationinsights.azure.com,Advertising
 HOST,liveats-vod.video.ptqy.gitv.tv,Advertising
+HOST,livemonitor.huan.tv,Advertising
 HOST,lm10111.jtrincc.cn,Advertising
 HOST,loading-cmp.hismarttv.com,Advertising
+HOST,log-api-mn.huxiu.com,Advertising
+HOST,log-api.huxiu.com,Advertising
+HOST,log-report.com,Advertising
 HOST,log-sdk.gifshow.com,Advertising
 HOST,log-verify.hiaiabc.com,Advertising
+HOST,log.aispeech.com,Advertising
+HOST,log.amemv.com,Advertising
+HOST,log.appstore3.huan.tv,Advertising
+HOST,log.byteoversea.com,Advertising
+HOST,log.fc.yahoo.com,Advertising
+HOST,log.ireader.com,Advertising
+HOST,log.vcgame.cn,Advertising
 HOST,log3-applog-hl.fqnovel.com,Advertising
 HOST,log3-applog.fqnovel.com,Advertising
 HOST,log5-applog-hl.fqnovel.com,Advertising
 HOST,log5-applog.fqnovel.com,Advertising
 HOST,logrcv.aiclk.com,Advertising
 HOST,logrcv.yunxish.com,Advertising
+HOST,logs-bigdata.yeehaw.com.cn,Advertising
+HOST,logtj.kugou.com,Advertising
+HOST,logv2.ireader.com,Advertising
+HOST,logwebs.kugou.com,Advertising
+HOST,lookup.api.bsb.baidu.com,Advertising
 HOST,loyalnost-adv.ozon.ru,Advertising
 HOST,luimg.baidu.com,Advertising
 HOST,m-adnet.hiaiabc.com,Advertising
@@ -284,37 +320,47 @@ HOST,mapi.m.jd.com,Advertising
 HOST,marketing-info.wildberries.ru,Advertising
 HOST,marketplace-sentry.wb.ru,Advertising
 HOST,masdkv6.3g.qq.com,Advertising
+HOST,mazu.m.qq.com,Advertising
 HOST,mc.yandex.net,Advertising
 HOST,medproad.com,Advertising
+HOST,miav-cse.avlyun.com,Advertising
 HOST,micro-xdb.com,Advertising
 HOST,mini-prog-drm.vodplayvideo.net,Advertising
 HOST,mission-pub.smart-tv.cn,Advertising
+HOST,miui-fxcse.avlyun.com,Advertising
+HOST,mlog.bigda.com,Advertising
+HOST,mnqlog.ldmnq.com,Advertising
 HOST,mobaliyun.res.mgtv.com,Advertising
+HOST,mobile.events.data.microsoft.com,Advertising
 HOST,monitor-ads-test.huan.tv,Advertising
+HOST,monitor-uu.play.aiseet.atianqi.com,Advertising
 HOST,monitor.adxsenmeng.com,Advertising
 HOST,mores.toponad.com,Advertising
 HOST,msg-cmp.hismarttv.com,Advertising
+HOST,mssdk.volces.com,Advertising
+HOST,mssdk.zijieapi.com,Advertising
 HOST,nadvideo2.baidu.com,Advertising
 HOST,new-adv.ozon.ru,Advertising
 HOST,newvoice.chiq5.smart-tv.cn,Advertising
+HOST,omgmta.play.aiseet.atianqi.com,Advertising
 HOST,open-set-api.shenshiads.com,Advertising
 HOST,open.snssdk.com,Advertising
 HOST,openai.qualtrics.com,Advertising
-HOST,opencloud.wostore.cn,Advertising
+HOST,orbit.jd.com,Advertising
 HOST,oss.cdn.aiclk.com,Advertising
-HOST,p1-play.edge4k.com,Advertising
-HOST,p1-play.kgslb.com,Advertising
-HOST,p2-play.edge4k.com,Advertising
+HOST,otheve.play.aiseet.atianqi.com,Advertising
 HOST,p6-ad-sign.byteimg.com,Advertising
 HOST,p9-ad-sign.byteimg.com,Advertising
 HOST,paster-cmp.hismarttv.com,Advertising
 HOST,pay.sboot.cn,Advertising
+HOST,pcm-img.zhls.qq.com,Advertising
 HOST,pgdt.gtimg.com,Advertising
 HOST,pica-a-display.diwodiwo.xyz,Advertising
 HOST,pica-ad-api.diwodiwo.xyz,Advertising
+HOST,pig.pupuapi.com,Advertising
 HOST,pixel.rustore.ru,Advertising
 HOST,pixel.yandex.com,Advertising
-HOST,play.kakao.com,Advertising
+HOST,pl.cp31.ott.cibntv.net,Advertising
 HOST,pms.mb.qq.com,Advertising
 HOST,preload-click.uve.weibo.com,Advertising
 HOST,preload-impression.uve.weibo.com,Advertising
@@ -329,10 +375,13 @@ HOST,r1.mail.ru,Advertising
 HOST,recmd-cmp.hismarttv.com,Advertising
 HOST,recommend-drcn.hms.dbankcloud.cn,Advertising
 HOST,reklama.mail.ru,Advertising
+HOST,report.dxunion.cn,Advertising
 HOST,report.shunchangzhixing.com,Advertising
+HOST,report.tv.kohesport.qq.com,Advertising
 HOST,resource-cmp.hismarttv.com,Advertising
 HOST,roi.soulapp.cn,Advertising
-HOST,rt.services.visualstudio.com,Advertising
+HOST,rp.hpplay.cn,Advertising
+HOST,rps.hpplay.cn,Advertising
 HOST,rtb.adxsenmeng.com,Advertising
 HOST,rtlog3-applog-hl.fqnovel.com,Advertising
 HOST,rtlog3-applog.fqnovel.com,Advertising
@@ -340,8 +389,8 @@ HOST,rtlog5-applog-hl.fqnovel.com,Advertising
 HOST,rtlog5-applog.fqnovel.com,Advertising
 HOST,s1.cdn-sg.advlion.com,Advertising
 HOST,saad.ms.zhangyue.net,Advertising
-HOST,safebrowsing.googleapis.com,Advertising
 HOST,safebrowsing.urlsec.qq.com,Advertising
+HOST,scs.openspeech.cn,Advertising
 HOST,sdk-adx.shanghailingye.cn,Advertising
 HOST,sdk-cache.video.ptqy.gitv.tv,Advertising
 HOST,sdk-track.66mobi.com,Advertising
@@ -370,7 +419,6 @@ HOST,sentry.kontur.host,Advertising
 HOST,sentry.mindbox.ru,Advertising
 HOST,sentry.ozon.ru,Advertising
 HOST,sentry.popmechanic.ru,Advertising
-HOST,sentry.ppy.sh,Advertising
 HOST,sentry.rustore.ru,Advertising
 HOST,sentry.sberauto.com,Advertising
 HOST,sentry.viqeo.tv,Advertising
@@ -378,6 +426,9 @@ HOST,sentry.wb.ru,Advertising
 HOST,sentry.x5.ru,Advertising
 HOST,service.vmos.cn,Advertising
 HOST,sh.jd.com,Advertising
+HOST,shihuo-new.log.shihuocdn.cn,Advertising
+HOST,shihuo.log.shihuocdn.cn,Advertising
+HOST,shouji.sogou.com,Advertising
 HOST,skdisplay.jd.com,Advertising
 HOST,sl.hpplay.cn,Advertising
 HOST,smad.ms.zhangyue.net,Advertising
@@ -392,6 +443,7 @@ HOST,statics.woozooo.com,Advertising
 HOST,stats.dahlmessenger.com,Advertising
 HOST,stats.dev.telega.info,Advertising
 HOST,stats.telega.info,Advertising
+HOST,statsigapi.net,Advertising
 HOST,sv-video.play.aiseet.atianqi.com,Advertising
 HOST,syh-imp.cdnjtzy.com,Advertising
 HOST,t-adx.52qumao.com,Advertising
@@ -401,14 +453,30 @@ HOST,t7z.cupid.ptqy.gitv.tv,Advertising
 HOST,tagtic.cn,Advertising
 HOST,target.ads.jihuoniao.com,Advertising
 HOST,target.vk.com,Advertising
+HOST,tdc.qq.com,Advertising
+HOST,tj.b.qq.com,Advertising
+HOST,tj.video.qq.com,Advertising
 HOST,trace.aqyad.com,Advertising
 HOST,tracelog-debug.aiclk.com,Advertising
 HOST,tracelog-debug.qquanquan.com,Advertising
 HOST,tracelog-debug.yunxish.com,Advertising
 HOST,tracing-http.megamarket.tech,Advertising
+HOST,tracker-prd.aldi.com.cn,Advertising
+HOST,tracker.gitee.com,Advertising
 HOST,tracking-adnet.vivo.com.cn,Advertising
+HOST,tracking.rus.miui.com,Advertising
 HOST,tstatic.66mobi.com,Advertising
 HOST,tvapp.hpplay.cn,Advertising
+HOST,tvuser-ch.cedock.com,Advertising
+HOST,tz.sec.xiaomi.com,Advertising
+HOST,udc.yahoo.com,Advertising
+HOST,udcm.yahoo.com,Advertising
+HOST,uedas.qidian.com,Advertising
+HOST,ulog-sdk.ksapisrv.com,Advertising
+HOST,ulogjs.gifshow.com,Advertising
+HOST,union-mlog.bigda.com,Advertising
+HOST,union-record.oss-cn-zhangjiakou.aliyuncs.com,Advertising
+HOST,union.eff.qq.com,Advertising
 HOST,update0.aiclk.com,Advertising
 HOST,usr-api.aiclk.com,Advertising
 HOST,v.110route.cn,Advertising
@@ -422,13 +490,17 @@ HOST,video.dispatch.tc.qq.com,Advertising
 HOST,video.market.xiaomi.com,Advertising
 HOST,vipauth.hpplay.cn,Advertising
 HOST,vipgslb.hpplay.cn,Advertising
+HOST,virusinfo-cloudscan-cn.heytapmobi.com,Advertising
 HOST,vlive.qqvideo.tc.qq.com,Advertising
 HOST,volc.bj.ad.track.66mobi.com,Advertising
 HOST,wa.gtimg.com,Advertising
+HOST,watson.telemetry.microsoft.com,Advertising
 HOST,weather-community-drcn.weather.dbankcloud.cn,Advertising
 HOST,web-analytics.wildberries.ru,Advertising
 HOST,whiteline.mail.ru,Advertising
+HOST,widgets.pinterest.com,Advertising
 HOST,wn.x.jd.com,Advertising
+HOST,ws-keyboard.shouji.sogou.com,Advertising
 HOST,wxa.wxs.qq.com,Advertising
 HOST,wxaintpcos.wxqcloud.qq.com.cn,Advertising
 HOST,wximg.wxs.qq.com,Advertising
@@ -446,6 +518,7 @@ HOST,xapi.ozon.kz,Advertising
 HOST,xapi.ozon.ru,Advertising
 HOST,xapi.ozonru.me,Advertising
 HOST,xcx.dcad01.com,Advertising
+HOST,xlog.jd.com,Advertising
 HOST,yk-ssp-ad.cp31.ott.cibntv.net,Advertising
 HOST,ykad-data.cp31.ott.cibntv.net,Advertising
 HOST,ykad-gateway.youku.com,Advertising
@@ -1212,7 +1285,6 @@ HOST-SUFFIX,152media.com,Advertising
 HOST-SUFFIX,153ee57fd4.com,Advertising
 HOST-SUFFIX,1541651566.com,Advertising
 HOST-SUFFIX,1548164934.rsc.cdn77.org,Advertising
-HOST-SUFFIX,1558334541.rsc.cdn77.org,Advertising
 HOST-SUFFIX,157.230.3.9.sslip.io,Advertising
 HOST-SUFFIX,1582020.com,Advertising
 HOST-SUFFIX,1583030.com,Advertising
@@ -1370,7 +1442,6 @@ HOST-SUFFIX,1cimslrk3.com,Advertising
 HOST-SUFFIX,1ckbfk08k.de,Advertising
 HOST-SUFFIX,1cpbac.ru,Advertising
 HOST-SUFFIX,1crbbujy33bg9646.cfd,Advertising
-HOST-SUFFIX,1cros.net,Advertising
 HOST-SUFFIX,1ctc.sfr.fr,Advertising
 HOST-SUFFIX,1cv9wms6.xyz,Advertising
 HOST-SUFFIX,1d204d7192.ea32481d6e.com,Advertising
@@ -2521,7 +2592,6 @@ HOST-SUFFIX,42.by31x2o62bknl6996wv.cyou,Advertising
 HOST-SUFFIX,42017531ea.811b27ab9f.com,Advertising
 HOST-SUFFIX,4212bc8351.487c3a30c6.com,Advertising
 HOST-SUFFIX,42299b10ef.com,Advertising
-HOST-SUFFIX,4251.tech,Advertising
 HOST-SUFFIX,42a95337ac.07a243cfe3.com,Advertising
 HOST-SUFFIX,42c978b2c6.com,Advertising
 HOST-SUFFIX,42clr5zr147fzk.rest,Advertising
@@ -3591,6 +3661,7 @@ HOST-SUFFIX,777partners.com,Advertising
 HOST-SUFFIX,7791.com.cn,Advertising
 HOST-SUFFIX,7794.com,Advertising
 HOST-SUFFIX,7794933491.transcribetotext.ai,Advertising
+HOST-SUFFIX,77l81wtfpj2wuj.cfd,Advertising
 HOST-SUFFIX,77tracking.com,Advertising
 HOST-SUFFIX,77wye93uy1.com,Advertising
 HOST-SUFFIX,77xl8efvneuhce35zh9ngxl7.cfd,Advertising
@@ -4628,7 +4699,6 @@ HOST-SUFFIX,a.ipinfo.io,Advertising
 HOST-SUFFIX,a.ipoque.com,Advertising
 HOST-SUFFIX,a.iprima.cz,Advertising
 HOST-SUFFIX,a.itim.es,Advertising
-HOST-SUFFIX,a.itsmore.cn,Advertising
 HOST-SUFFIX,a.jamni.xyz,Advertising
 HOST-SUFFIX,a.jaz-hotel.com,Advertising
 HOST-SUFFIX,a.jobcloud.ai,Advertising
@@ -5058,7 +5128,6 @@ HOST-SUFFIX,a8-affiliate.kase3535.com,Advertising
 HOST-SUFFIX,a8-cv.lean-body.jp,Advertising
 HOST-SUFFIX,a8-hoiku.mama-9jin.com,Advertising
 HOST-SUFFIX,a8-itp.qoo10.jp,Advertising
-HOST-SUFFIX,a8-kouten.kouten.work,Advertising
 HOST-SUFFIX,a8-mamacareer.mama-9jin.com,Advertising
 HOST-SUFFIX,a8-per-sonal.per-sonal.co.jp,Advertising
 HOST-SUFFIX,a8-printing.ink-revolution.com,Advertising
@@ -5073,8 +5142,6 @@ HOST-SUFFIX,a8.ablenet.jp,Advertising
 HOST-SUFFIX,a8.aga-hakata.com,Advertising
 HOST-SUFFIX,a8.ahcswiss.com,Advertising
 HOST-SUFFIX,a8.air-snet.com,Advertising
-HOST-SUFFIX,a8.aliceandolivia.jp,Advertising
-HOST-SUFFIX,a8.ama-mail.jp,Advertising
 HOST-SUFFIX,a8.amairo-sky.com,Advertising
 HOST-SUFFIX,a8.andethic.com,Advertising
 HOST-SUFFIX,a8.aniera.jp,Advertising
@@ -5082,7 +5149,6 @@ HOST-SUFFIX,a8.anipos.com,Advertising
 HOST-SUFFIX,a8.aphex-group.com,Advertising
 HOST-SUFFIX,a8.application2.jtca2020.or.jp,Advertising
 HOST-SUFFIX,a8.arrrt-shop.com,Advertising
-HOST-SUFFIX,a8.asdf.co.jp,Advertising
 HOST-SUFFIX,a8.au-hikarinet.com,Advertising
 HOST-SUFFIX,a8.avalon-works.com,Advertising
 HOST-SUFFIX,a8.b-cafe.net,Advertising
@@ -5098,27 +5164,18 @@ HOST-SUFFIX,a8.big-hikari.com,Advertising
 HOST-SUFFIX,a8.biglobe.openplat.jp,Advertising
 HOST-SUFFIX,a8.biz.ne.jp,Advertising
 HOST-SUFFIX,a8.biziphone.com,Advertising
-HOST-SUFFIX,a8.bobby-jp.com,Advertising
-HOST-SUFFIX,a8.boco.co.jp,Advertising
-HOST-SUFFIX,a8.bon-quish.jp,Advertising
 HOST-SUFFIX,a8.bousui-pro.com,Advertising
 HOST-SUFFIX,a8.brandcosme.com,Advertising
 HOST-SUFFIX,a8.brandkaimasu.com,Advertising
-HOST-SUFFIX,a8.bridal-hills.com,Advertising
 HOST-SUFFIX,a8.buddyup.shop,Advertising
 HOST-SUFFIX,a8.buvlabo.com,Advertising
-HOST-SUFFIX,a8.calmia-clinic.com,Advertising
 HOST-SUFFIX,a8.campaign.musclesuit.co.jp,Advertising
 HOST-SUFFIX,a8.careecen-shukatsu-agent.com,Advertising
-HOST-SUFFIX,a8.career.rexit.co.jp,Advertising
 HOST-SUFFIX,a8.careerpark.jp,Advertising
 HOST-SUFFIX,a8.casie.jp,Advertising
-HOST-SUFFIX,a8.cbd-cosme.jp,Advertising
 HOST-SUFFIX,a8.cbd-oil.jp,Advertising
-HOST-SUFFIX,a8.cbiz.io,Advertising
 HOST-SUFFIX,a8.centarc.com,Advertising
 HOST-SUFFIX,a8.chat-lady.jp,Advertising
-HOST-SUFFIX,a8.chiyo-moni.com,Advertising
 HOST-SUFFIX,a8.choole.jp,Advertising
 HOST-SUFFIX,a8.choomia.com,Advertising
 HOST-SUFFIX,a8.chuo-estate.net,Advertising
@@ -5139,7 +5196,6 @@ HOST-SUFFIX,a8.cypris-online.jp,Advertising
 HOST-SUFFIX,a8.daredemomobile.com,Advertising
 HOST-SUFFIX,a8.de-limmo.jp,Advertising
 HOST-SUFFIX,a8.deep2031.com,Advertising
-HOST-SUFFIX,a8.degicashop.com,Advertising
 HOST-SUFFIX,a8.denki-koji.work,Advertising
 HOST-SUFFIX,a8.denki-tatsujin.com,Advertising
 HOST-SUFFIX,a8.denki.dokoyorimo.jp,Advertising
@@ -5147,7 +5203,6 @@ HOST-SUFFIX,a8.denwa-hikari.com,Advertising
 HOST-SUFFIX,a8.denwa-kaisen.jp,Advertising
 HOST-SUFFIX,a8.denwa-kanyuken.com,Advertising
 HOST-SUFFIX,a8.diakaimasu.jp,Advertising
-HOST-SUFFIX,a8.direia-to.net,Advertising
 HOST-SUFFIX,a8.doctorstretch.com,Advertising
 HOST-SUFFIX,a8.dolcibolle.com,Advertising
 HOST-SUFFIX,a8.donnatokimo-wifi.jp,Advertising
@@ -5168,8 +5223,6 @@ HOST-SUFFIX,a8.eonet.jp,Advertising
 HOST-SUFFIX,a8.eonet.ne.jp,Advertising
 HOST-SUFFIX,a8.epauler.co.jp,Advertising
 HOST-SUFFIX,a8.epo.info,Advertising
-HOST-SUFFIX,a8.erasutamo.onlinestaff.jp,Advertising
-HOST-SUFFIX,a8.everest.ac,Advertising
 HOST-SUFFIX,a8.evertrust-inc.com,Advertising
 HOST-SUFFIX,a8.exam-katekyo.com,Advertising
 HOST-SUFFIX,a8.exetime.jp,Advertising
@@ -5179,11 +5232,8 @@ HOST-SUFFIX,a8.fishing-v.jp,Advertising
 HOST-SUFFIX,a8.fit-theme.com,Advertising
 HOST-SUFFIX,a8.foods.petokoto.com,Advertising
 HOST-SUFFIX,a8.form.run,Advertising
-HOST-SUFFIX,a8.fots.jp,Advertising
 HOST-SUFFIX,a8.fpo.bz,Advertising
 HOST-SUFFIX,a8.fracora.com,Advertising
-HOST-SUFFIX,a8.freeconsultant.btcagent.jp,Advertising
-HOST-SUFFIX,a8.freeengineer.btcagent.jp,Advertising
 HOST-SUFFIX,a8.ftcbeauty.com,Advertising
 HOST-SUFFIX,a8.fujiorganics.com,Advertising
 HOST-SUFFIX,a8.funtre.co.jp,Advertising
@@ -5194,7 +5244,6 @@ HOST-SUFFIX,a8.geo-online.co.jp,Advertising
 HOST-SUFFIX,a8.global-mobility-service.com,Advertising
 HOST-SUFFIX,a8.gme.co.jp,Advertising
 HOST-SUFFIX,a8.golfland.co.jp,Advertising
-HOST-SUFFIX,a8.goodappeal.site,Advertising
 HOST-SUFFIX,a8.gtm.co.jp,Advertising
 HOST-SUFFIX,a8.guardian-mp.aerial-p.com,Advertising
 HOST-SUFFIX,a8.h-daiya.co.jp,Advertising
@@ -5212,8 +5261,6 @@ HOST-SUFFIX,a8.hikari-n.jp,Advertising
 HOST-SUFFIX,a8.hikari-softbank.jp,Advertising
 HOST-SUFFIX,a8.hikarix.net,Advertising
 HOST-SUFFIX,a8.hitohana.tokyo,Advertising
-HOST-SUFFIX,a8.hitoma-tuhan.com,Advertising
-HOST-SUFFIX,a8.hoken-connect.com,Advertising
 HOST-SUFFIX,a8.hokengarden.com,Advertising
 HOST-SUFFIX,a8.hokkaido-nb.jp,Advertising
 HOST-SUFFIX,a8.i-netservice.net,Advertising
@@ -5232,7 +5279,6 @@ HOST-SUFFIX,a8.jiiawater.com,Advertising
 HOST-SUFFIX,a8.job.lismi.jp,Advertising
 HOST-SUFFIX,a8.joygirl.jp,Advertising
 HOST-SUFFIX,a8.joylab.jp,Advertising
-HOST-SUFFIX,a8.joyvack.com,Advertising
 HOST-SUFFIX,a8.jp.peacebird.com,Advertising
 HOST-SUFFIX,a8.kajitaku.com,Advertising
 HOST-SUFFIX,a8.kami2323.com,Advertising
@@ -5243,21 +5289,15 @@ HOST-SUFFIX,a8.kekkon.kuraveil.jp,Advertising
 HOST-SUFFIX,a8.kimonomachi.co.jp,Advertising
 HOST-SUFFIX,a8.kinkaimasu.jp,Advertising
 HOST-SUFFIX,a8.kinkennet.jp,Advertising
-HOST-SUFFIX,a8.kinnikushokudo-ec.jp,Advertising
 HOST-SUFFIX,a8.kireisalone.style,Advertising
 HOST-SUFFIX,a8.kireiyu.com,Advertising
-HOST-SUFFIX,a8.kissmusic.net,Advertising
 HOST-SUFFIX,a8.kizuna-link.jp,Advertising
 HOST-SUFFIX,a8.kland.shop,Advertising
-HOST-SUFFIX,a8.knew.jp,Advertising
-HOST-SUFFIX,a8.kojyo-worker.com,Advertising
 HOST-SUFFIX,a8.kotei-denwa.com,Advertising
 HOST-SUFFIX,a8.kougu-kaitoriyasan.com,Advertising
 HOST-SUFFIX,a8.kujo-service.com,Advertising
 HOST-SUFFIX,a8.l-co-shop.jp,Advertising
-HOST-SUFFIX,a8.labiotte.jp,Advertising
 HOST-SUFFIX,a8.lacitashop.com,Advertising
-HOST-SUFFIX,a8.lalala-clean.com,Advertising
 HOST-SUFFIX,a8.lantelno.jp,Advertising
 HOST-SUFFIX,a8.lat-international.com,Advertising
 HOST-SUFFIX,a8.lavie-official.jp,Advertising
@@ -5271,22 +5311,18 @@ HOST-SUFFIX,a8.looop-denki.com,Advertising
 HOST-SUFFIX,a8.lwa-coating.com,Advertising
 HOST-SUFFIX,a8.lyprimo.jp,Advertising
 HOST-SUFFIX,a8.machino-housecleaning.com,Advertising
-HOST-SUFFIX,a8.maf.mentor-capital.jp,Advertising
 HOST-SUFFIX,a8.makeshop.jp,Advertising
 HOST-SUFFIX,a8.mamacosme.co.jp,Advertising
 HOST-SUFFIX,a8.mamaworks.jp,Advertising
 HOST-SUFFIX,a8.manara.jp,Advertising
 HOST-SUFFIX,a8.mar-cari.jp,Advertising
-HOST-SUFFIX,a8.medireanetshopoi.com,Advertising
 HOST-SUFFIX,a8.midori-zc.co.jp,Advertising
 HOST-SUFFIX,a8.migi-agari.co.jp,Advertising
 HOST-SUFFIX,a8.migxl.com,Advertising
 HOST-SUFFIX,a8.minion-wifi.com,Advertising
 HOST-SUFFIX,a8.mira-feel.com,Advertising
 HOST-SUFFIX,a8.miror.jp,Advertising
-HOST-SUFFIX,a8.mishii-list.com,Advertising
 HOST-SUFFIX,a8.misshajp.com,Advertising
-HOST-SUFFIX,a8.mm-digitalsales.academy,Advertising
 HOST-SUFFIX,a8.mochu.jp,Advertising
 HOST-SUFFIX,a8.mogurun.com,Advertising
 HOST-SUFFIX,a8.moku.info,Advertising
@@ -5294,22 +5330,17 @@ HOST-SUFFIX,a8.mosh.jp,Advertising
 HOST-SUFFIX,a8.musbell.co.jp,Advertising
 HOST-SUFFIX,a8.n-pri.jp,Advertising
 HOST-SUFFIX,a8.nachurabo.com,Advertising
-HOST-SUFFIX,a8.nanafu.tokyo,Advertising
-HOST-SUFFIX,a8.narikiri.me,Advertising
 HOST-SUFFIX,a8.natural-elements.jp,Advertising
 HOST-SUFFIX,a8.nc-moncouture.com,Advertising
 HOST-SUFFIX,a8.nengahonpo.com,Advertising
-HOST-SUFFIX,a8.nengajyo.co.jp,Advertising
 HOST-SUFFIX,a8.net,Advertising
 HOST-SUFFIX,a8.neur.jp,Advertising
 HOST-SUFFIX,a8.next-hikari.jp,Advertising
 HOST-SUFFIX,a8.next-mobile.jp,Advertising
-HOST-SUFFIX,a8.nezumi-guard.com,Advertising
 HOST-SUFFIX,a8.nezumi-kanzentaiji.com,Advertising
 HOST-SUFFIX,a8.nosh.jp,Advertising
 HOST-SUFFIX,a8.novicetokyo.com,Advertising
 HOST-SUFFIX,a8.o-tayori.com,Advertising
-HOST-SUFFIX,a8.obihiro-butaichi.jp,Advertising
 HOST-SUFFIX,a8.ocnk.net,Advertising
 HOST-SUFFIX,a8.okamotogroup.com,Advertising
 HOST-SUFFIX,a8.olightstore.jp,Advertising
@@ -5317,9 +5348,7 @@ HOST-SUFFIX,a8.onamae.com,Advertising
 HOST-SUFFIX,a8.one-drop.me,Advertising
 HOST-SUFFIX,a8.onecoinenglish.com,Advertising
 HOST-SUFFIX,a8.onenova.jp,Advertising
-HOST-SUFFIX,a8.ones-ones.jp,Advertising
 HOST-SUFFIX,a8.online-yomikakisoroban.com,Advertising
-HOST-SUFFIX,a8.otoku-line.jp,Advertising
 HOST-SUFFIX,a8.otonayaki.com,Advertising
 HOST-SUFFIX,a8.outline-gym.com,Advertising
 HOST-SUFFIX,a8.palclair.jp,Advertising
@@ -5328,7 +5357,6 @@ HOST-SUFFIX,a8.parcys.com,Advertising
 HOST-SUFFIX,a8.pcnext.shop,Advertising
 HOST-SUFFIX,a8.pcwrap.com,Advertising
 HOST-SUFFIX,a8.personalfile.tech,Advertising
-HOST-SUFFIX,a8.petfood.mtflat.co.jp,Advertising
 HOST-SUFFIX,a8.pikaichi.co.jp,Advertising
 HOST-SUFFIX,a8.pla-cole.wedding,Advertising
 HOST-SUFFIX,a8.pocket-m.jp,Advertising
@@ -5344,32 +5372,26 @@ HOST-SUFFIX,a8.recmount-plus.com,Advertising
 HOST-SUFFIX,a8.refasta.com,Advertising
 HOST-SUFFIX,a8.remobiz.jp,Advertising
 HOST-SUFFIX,a8.renkindo.com,Advertising
-HOST-SUFFIX,a8.ricafrosh.com,Advertising
 HOST-SUFFIX,a8.ringbell.co.jp,Advertising
 HOST-SUFFIX,a8.rinshosiken.com,Advertising
 HOST-SUFFIX,a8.route-roller.info,Advertising
-HOST-SUFFIX,a8.runway-harmonia.co.jp,Advertising
 HOST-SUFFIX,a8.ryugaku.kuraveil.jp,Advertising
 HOST-SUFFIX,a8.sakemuseum.com,Advertising
 HOST-SUFFIX,a8.sakuramobile.jp,Advertising
-HOST-SUFFIX,a8.sakuratravel.jp,Advertising
 HOST-SUFFIX,a8.sara-uv.com,Advertising
 HOST-SUFFIX,a8.schecon.com,Advertising
 HOST-SUFFIX,a8.seifu-ac.jp,Advertising
 HOST-SUFFIX,a8.seminarshelf.com,Advertising
-HOST-SUFFIX,a8.sennendo.jp,Advertising
 HOST-SUFFIX,a8.sharefull.com,Advertising
 HOST-SUFFIX,a8.shikaketegami.com,Advertising
 HOST-SUFFIX,a8.shikigaku.jp,Advertising
 HOST-SUFFIX,a8.shinnihonjisyo.co.jp,Advertising
-HOST-SUFFIX,a8.shitsukekun.com,Advertising
 HOST-SUFFIX,a8.shizq.store,Advertising
 HOST-SUFFIX,a8.shokubun.net,Advertising
 HOST-SUFFIX,a8.shop-jp.technogelworld.com,Advertising
 HOST-SUFFIX,a8.shop.basefood.co.jp,Advertising
 HOST-SUFFIX,a8.shop.dreammug.co.jp,Advertising
 HOST-SUFFIX,a8.shop.jele.co.jp,Advertising
-HOST-SUFFIX,a8.shop.km-link.jp,Advertising
 HOST-SUFFIX,a8.shop.nicosuma.com,Advertising
 HOST-SUFFIX,a8.shop.scrop-coffee-roasters.com,Advertising
 HOST-SUFFIX,a8.shop.tsukijiwadatsumi.com,Advertising
@@ -5378,29 +5400,22 @@ HOST-SUFFIX,a8.shukatsu-note.com,Advertising
 HOST-SUFFIX,a8.sibody.tw,Advertising
 HOST-SUFFIX,a8.skr-labo.jp,Advertising
 HOST-SUFFIX,a8.smart-onepage.com,Advertising
-HOST-SUFFIX,a8.smp.shanon.co.jp,Advertising
-HOST-SUFFIX,a8.snapmaker.jp,Advertising
 HOST-SUFFIX,a8.soelu.com,Advertising
 HOST-SUFFIX,a8.softbank-hikari.jp,Advertising
 HOST-SUFFIX,a8.sommelier.gift,Advertising
-HOST-SUFFIX,a8.sp-hoken.net,Advertising
 HOST-SUFFIX,a8.speever.jp,Advertising
 HOST-SUFFIX,a8.ssl.aispr.jp,Advertising
 HOST-SUFFIX,a8.st.oddspark.com,Advertising
 HOST-SUFFIX,a8.store.aceservice.jp,Advertising
 HOST-SUFFIX,a8.store.brooklynoutdoorcompany.jp,Advertising
-HOST-SUFFIX,a8.store.goo.ne.jp,Advertising
 HOST-SUFFIX,a8.strapya.com,Advertising
-HOST-SUFFIX,a8.sui-so.com,Advertising
 HOST-SUFFIX,a8.suma-sapo.net,Advertising
 HOST-SUFFIX,a8.sumai-planet.com,Advertising
 HOST-SUFFIX,a8.sumilena.co.jp,Advertising
 HOST-SUFFIX,a8.tabechoku.com,Advertising
-HOST-SUFFIX,a8.tailorenglish.jp,Advertising
 HOST-SUFFIX,a8.tapp-co.jp,Advertising
 HOST-SUFFIX,a8.taylormadegolf.jp,Advertising
 HOST-SUFFIX,a8.tcha-tcha-japan.com,Advertising
-HOST-SUFFIX,a8.tea-lab.co.jp,Advertising
 HOST-SUFFIX,a8.tecgate.jp,Advertising
 HOST-SUFFIX,a8.tech-base.net,Advertising
 HOST-SUFFIX,a8.techis.jp,Advertising
@@ -5410,10 +5425,8 @@ HOST-SUFFIX,a8.teddyworks.co.jp,Advertising
 HOST-SUFFIX,a8.tential.jp,Advertising
 HOST-SUFFIX,a8.the-session.jp,Advertising
 HOST-SUFFIX,a8.themoonmilk.jp,Advertising
-HOST-SUFFIX,a8.thermostand.jp,Advertising
 HOST-SUFFIX,a8.thg.co.jp,Advertising
 HOST-SUFFIX,a8.thidastone.com,Advertising
-HOST-SUFFIX,a8.tideisturning.com,Advertising
 HOST-SUFFIX,a8.tokihana.net,Advertising
 HOST-SUFFIX,a8.tokyo-hills-clinic.com,Advertising
 HOST-SUFFIX,a8.tomo.life,Advertising
@@ -5434,17 +5447,12 @@ HOST-SUFFIX,a8.uzuz-college.jp,Advertising
 HOST-SUFFIX,a8.v-2-h.com,Advertising
 HOST-SUFFIX,a8.vector-park.jp,Advertising
 HOST-SUFFIX,a8.vinew.jp,Advertising
-HOST-SUFFIX,a8.virus-gekitai.com,Advertising
-HOST-SUFFIX,a8.volstar.jp,Advertising
 HOST-SUFFIX,a8.vtuber.sexy,Advertising
 HOST-SUFFIX,a8.watero.pet,Advertising
 HOST-SUFFIX,a8.web-hikari.net,Advertising
-HOST-SUFFIX,a8.webdeki.com,Advertising
-HOST-SUFFIX,a8.webist-cri.com,Advertising
 HOST-SUFFIX,a8.wemotion.co.jp,Advertising
 HOST-SUFFIX,a8.wifi-fami.com,Advertising
 HOST-SUFFIX,a8.wifi-tokyo-rentalshop.com,Advertising
-HOST-SUFFIX,a8.wifi.erasutamo.onlinestaff.jp,Advertising
 HOST-SUFFIX,a8.willcloud.jp,Advertising
 HOST-SUFFIX,a8.williesenglish.jp,Advertising
 HOST-SUFFIX,a8.wimax-broad.jp,Advertising
@@ -5456,8 +5464,6 @@ HOST-SUFFIX,a8.www.keurig.jp,Advertising
 HOST-SUFFIX,a8.www.melonbooks.co.jp,Advertising
 HOST-SUFFIX,a8.www.nicosuma.com,Advertising
 HOST-SUFFIX,a8.www.retrospect.co.jp,Advertising
-HOST-SUFFIX,a8.www.seesaa.co.jp,Advertising
-HOST-SUFFIX,a8.www.smart-factor.co.jp,Advertising
 HOST-SUFFIX,a8.xn--38jf6c4pa86a1dv833cexrb.com,Advertising
 HOST-SUFFIX,a8.xn--google-873exa8m6161dbbyb.net,Advertising
 HOST-SUFFIX,a8.xn--y8jd4aybzqd.jp,Advertising
@@ -5481,15 +5487,11 @@ HOST-SUFFIX,a869.mercurynews.com,Advertising
 HOST-SUFFIX,a8723.com,Advertising
 HOST-SUFFIX,a883950043.com,Advertising
 HOST-SUFFIX,a8affiliate.liftup-turban.net,Advertising
-HOST-SUFFIX,a8aspconv.itx-home-router.com,Advertising
 HOST-SUFFIX,a8aspconv.nn-com.co.jp,Advertising
 HOST-SUFFIX,a8aspconv.ns-air.net,Advertising
 HOST-SUFFIX,a8aspconv.ns-softbank-hikari.com,Advertising
 HOST-SUFFIX,a8aspconv.xn--auso-net-h53gmnzi.com,Advertising
-HOST-SUFFIX,a8aspconv.xn--bgm-os4bt98xxicx4fqs5c8e8agvq.com,Advertising
-HOST-SUFFIX,a8aspconv.xn--biglobe-kc9k.com,Advertising
 HOST-SUFFIX,a8aspconv.xn--ipv6-yn4cxgwe959zqrkp58g.com,Advertising
-HOST-SUFFIX,a8aspconv.xn--ocn-ws1e.jp,Advertising
 HOST-SUFFIX,a8atcomsme.mellife.jp,Advertising
 HOST-SUFFIX,a8clic.alcosystem.co.jp,Advertising
 HOST-SUFFIX,a8click.aw-anotherworks.com,Advertising
@@ -5501,7 +5503,6 @@ HOST-SUFFIX,a8clk.011330.jp,Advertising
 HOST-SUFFIX,a8clk.17skin.jp,Advertising
 HOST-SUFFIX,a8clk.1osechi.com,Advertising
 HOST-SUFFIX,a8clk.292957.jp,Advertising
-HOST-SUFFIX,a8clk.9factor.com,Advertising
 HOST-SUFFIX,a8clk.account.matsui.co.jp,Advertising
 HOST-SUFFIX,a8clk.adeliv.treasure-f.com,Advertising
 HOST-SUFFIX,a8clk.adventkk.co.jp,Advertising
@@ -5521,7 +5522,6 @@ HOST-SUFFIX,a8clk.apply-shop.menu.inc,Advertising
 HOST-SUFFIX,a8clk.asahi-net.or.jp,Advertising
 HOST-SUFFIX,a8clk.ashitarunrun.com,Advertising
 HOST-SUFFIX,a8clk.asp.jcity.co.jp,Advertising
-HOST-SUFFIX,a8clk.assecli.com,Advertising
 HOST-SUFFIX,a8clk.ato-barai.com,Advertising
 HOST-SUFFIX,a8clk.audiobook.jp,Advertising
 HOST-SUFFIX,a8clk.autoc-one.jp,Advertising
@@ -5532,20 +5532,16 @@ HOST-SUFFIX,a8clk.beyondborders.jp,Advertising
 HOST-SUFFIX,a8clk.bikeman.jp,Advertising
 HOST-SUFFIX,a8clk.biken-mall.com,Advertising
 HOST-SUFFIX,a8clk.biomarche.jp,Advertising
-HOST-SUFFIX,a8clk.birai-cm.com,Advertising
 HOST-SUFFIX,a8clk.biz-communication.jp,Advertising
 HOST-SUFFIX,a8clk.bizworkers.jp,Advertising
 HOST-SUFFIX,a8clk.blastmail.jp,Advertising
-HOST-SUFFIX,a8clk.booking.jetfi.jp,Advertising
 HOST-SUFFIX,a8clk.bresmile.jp,Advertising
 HOST-SUFFIX,a8clk.bungeisha.co.jp,Advertising
 HOST-SUFFIX,a8clk.buy-master.com,Advertising
 HOST-SUFFIX,a8clk.buyking.club,Advertising
-HOST-SUFFIX,a8clk.camerakaitori.jp,Advertising
 HOST-SUFFIX,a8clk.campaigns.kaitori-premium.jp,Advertising
 HOST-SUFFIX,a8clk.campaigns.speed-kaitori.jp,Advertising
 HOST-SUFFIX,a8clk.car-mo.jp,Advertising
-HOST-SUFFIX,a8clk.carbattery110.com,Advertising
 HOST-SUFFIX,a8clk.career.prismy.jp,Advertising
 HOST-SUFFIX,a8clk.carenessapp.lifekarte.com,Advertising
 HOST-SUFFIX,a8clk.cart.amahada.com,Advertising
@@ -5561,14 +5557,11 @@ HOST-SUFFIX,a8clk.chapup.jp,Advertising
 HOST-SUFFIX,a8clk.chat-wifi.site,Advertising
 HOST-SUFFIX,a8clk.checkout.leafee.me,Advertising
 HOST-SUFFIX,a8clk.chibakan-yachiyo.net,Advertising
-HOST-SUFFIX,a8clk.chuko-truck.com,Advertising
 HOST-SUFFIX,a8clk.cleaneo.jp,Advertising
 HOST-SUFFIX,a8clk.cocoro-happy.co.jp,Advertising
-HOST-SUFFIX,a8clk.cocorotherapy.com,Advertising
 HOST-SUFFIX,a8clk.colone.cc,Advertising
 HOST-SUFFIX,a8clk.coreda.jp,Advertising
 HOST-SUFFIX,a8clk.cp.favorina.com,Advertising
-HOST-SUFFIX,a8clk.cp.formalklein.com,Advertising
 HOST-SUFFIX,a8clk.crefus.com,Advertising
 HOST-SUFFIX,a8clk.crowdworks.jp,Advertising
 HOST-SUFFIX,a8clk.cs.machi-ene.jp,Advertising
@@ -5591,16 +5584,13 @@ HOST-SUFFIX,a8clk.digicafe.jp,Advertising
 HOST-SUFFIX,a8clk.doda.jp,Advertising
 HOST-SUFFIX,a8clk.dospara.co.jp,Advertising
 HOST-SUFFIX,a8clk.dr-10.com,Advertising
-HOST-SUFFIX,a8clk.dr-40.com,Advertising
 HOST-SUFFIX,a8clk.dr-8.com,Advertising
 HOST-SUFFIX,a8clk.drivee.ne.jp,Advertising
-HOST-SUFFIX,a8clk.driver-island.com,Advertising
 HOST-SUFFIX,a8clk.e-ninniku.jp,Advertising
 HOST-SUFFIX,a8clk.ec.halmek.co.jp,Advertising
 HOST-SUFFIX,a8clk.ec.oreno.co.jp,Advertising
 HOST-SUFFIX,a8clk.ectool.jp,Advertising
 HOST-SUFFIX,a8clk.englead.jp,Advertising
-HOST-SUFFIX,a8clk.es.akyrise.jp,Advertising
 HOST-SUFFIX,a8clk.ex-wifi.jp,Advertising
 HOST-SUFFIX,a8clk.excellence-aoyama.com,Advertising
 HOST-SUFFIX,a8clk.famm.us,Advertising
@@ -5625,28 +5615,21 @@ HOST-SUFFIX,a8clk.golf-kace.com,Advertising
 HOST-SUFFIX,a8clk.grandg.com,Advertising
 HOST-SUFFIX,a8clk.grirose.jp,Advertising
 HOST-SUFFIX,a8clk.gurutas.jp,Advertising
-HOST-SUFFIX,a8clk.guruyaku.jp,Advertising
 HOST-SUFFIX,a8clk.hags-ec.com,Advertising
 HOST-SUFFIX,a8clk.hikakaku.com,Advertising
-HOST-SUFFIX,a8clk.hikarinobe.com,Advertising
 HOST-SUFFIX,a8clk.hoiku-hiroba.com,Advertising
 HOST-SUFFIX,a8clk.hoiku.fine.me,Advertising
 HOST-SUFFIX,a8clk.hoken-minaoshi-lab.jp,Advertising
 HOST-SUFFIX,a8clk.hokennews.jp,Advertising
 HOST-SUFFIX,a8clk.hom.adebtt.info,Advertising
 HOST-SUFFIX,a8clk.home.me.tech-clips.com,Advertising
-HOST-SUFFIX,a8clk.hotman-onlineshop.com,Advertising
-HOST-SUFFIX,a8clk.hozon.sp-site.jp,Advertising
-HOST-SUFFIX,a8clk.hurugicom.jp,Advertising
 HOST-SUFFIX,a8clk.ias.il24.net,Advertising
 HOST-SUFFIX,a8clk.inakakon.jp,Advertising
 HOST-SUFFIX,a8clk.info2.sunbridge.com,Advertising
 HOST-SUFFIX,a8clk.jaf.or.jp,Advertising
 HOST-SUFFIX,a8clk.janiking.jp,Advertising
 HOST-SUFFIX,a8clk.jlp-shop.jp,Advertising
-HOST-SUFFIX,a8clk.jobspring.jp,Advertising
 HOST-SUFFIX,a8clk.joggo.me,Advertising
-HOST-SUFFIX,a8clk.joppy.jp,Advertising
 HOST-SUFFIX,a8clk.just-buy.jp,Advertising
 HOST-SUFFIX,a8clk.justfitoffice.com,Advertising
 HOST-SUFFIX,a8clk.justy-consul.com,Advertising
@@ -5659,13 +5642,9 @@ HOST-SUFFIX,a8clk.kaitori-yamatokukimono.jp,Advertising
 HOST-SUFFIX,a8clk.kaitori.kind.co.jp,Advertising
 HOST-SUFFIX,a8clk.kaitoriyasan.group,Advertising
 HOST-SUFFIX,a8clk.kake-barai.com,Advertising
-HOST-SUFFIX,a8clk.kanagawa-zero.com,Advertising
-HOST-SUFFIX,a8clk.kenkoukazoku.co.jp,Advertising
 HOST-SUFFIX,a8clk.kihada.jp,Advertising
 HOST-SUFFIX,a8clk.kimera.jp,Advertising
 HOST-SUFFIX,a8clk.komochikon.jp,Advertising
-HOST-SUFFIX,a8clk.kyoto-health.co.jp,Advertising
-HOST-SUFFIX,a8clk.kyoyu-mochibun.com,Advertising
 HOST-SUFFIX,a8clk.label-seal-print.com,Advertising
 HOST-SUFFIX,a8clk.lasana.co.jp,Advertising
 HOST-SUFFIX,a8clk.laundry-out.jp,Advertising
@@ -5680,13 +5659,11 @@ HOST-SUFFIX,a8clk.low-ya.com,Advertising
 HOST-SUFFIX,a8clk.lp.yuyu-kenko.co.jp,Advertising
 HOST-SUFFIX,a8clk.ma-platform.com,Advertising
 HOST-SUFFIX,a8clk.macchialabel.com,Advertising
-HOST-SUFFIX,a8clk.macpaw.com,Advertising
 HOST-SUFFIX,a8clk.manabiz.jp,Advertising
 HOST-SUFFIX,a8clk.manage.conoha.jp,Advertising
 HOST-SUFFIX,a8clk.marche.onward.co.jp,Advertising
 HOST-SUFFIX,a8clk.mat.duskin-hozumi.co.jp,Advertising
 HOST-SUFFIX,a8clk.meister-coating.com,Advertising
-HOST-SUFFIX,a8clk.mens-mr.jp,Advertising
 HOST-SUFFIX,a8clk.mens-rinx.jp,Advertising
 HOST-SUFFIX,a8clk.mens-svenson.net,Advertising
 HOST-SUFFIX,a8clk.menter.jp,Advertising
@@ -5712,7 +5689,6 @@ HOST-SUFFIX,a8clk.nenga.fumiiro.jp,Advertising
 HOST-SUFFIX,a8clk.netowl.jp,Advertising
 HOST-SUFFIX,a8clk.nikkoudou-kottou.com,Advertising
 HOST-SUFFIX,a8clk.nissen.co.jp,Advertising
-HOST-SUFFIX,a8clk.nobirun.jp,Advertising
 HOST-SUFFIX,a8clk.nozomi-wifi.g-sb.net,Advertising
 HOST-SUFFIX,a8clk.nta.co.jp,Advertising
 HOST-SUFFIX,a8clk.nyandaful.jp,Advertising
@@ -5723,7 +5699,6 @@ HOST-SUFFIX,a8clk.olulu-online.jp,Advertising
 HOST-SUFFIX,a8clk.onemile.jp,Advertising
 HOST-SUFFIX,a8clk.only-story.jp,Advertising
 HOST-SUFFIX,a8clk.order-box.net,Advertising
-HOST-SUFFIX,a8clk.order.banana-wifi.com,Advertising
 HOST-SUFFIX,a8clk.order.lpio.jp,Advertising
 HOST-SUFFIX,a8clk.orders.bon-book.jp,Advertising
 HOST-SUFFIX,a8clk.osakekon.jp,Advertising
@@ -5731,7 +5706,6 @@ HOST-SUFFIX,a8clk.osoujihonpo.com,Advertising
 HOST-SUFFIX,a8clk.owners-age.com,Advertising
 HOST-SUFFIX,a8clk.p-bandai.jp,Advertising
 HOST-SUFFIX,a8clk.pages.supporterz.jp,Advertising
-HOST-SUFFIX,a8clk.patpat.com,Advertising
 HOST-SUFFIX,a8clk.petelect.jp,Advertising
 HOST-SUFFIX,a8clk.petitjob.jp,Advertising
 HOST-SUFFIX,a8clk.ph-10.com,Advertising
@@ -5775,34 +5749,25 @@ HOST-SUFFIX,a8clk.shop.echigofuton.jp,Advertising
 HOST-SUFFIX,a8clk.shop.kitamura.jp,Advertising
 HOST-SUFFIX,a8clk.shop.oishiiplus.com,Advertising
 HOST-SUFFIX,a8clk.shop.saraya.com,Advertising
-HOST-SUFFIX,a8clk.shop.shareme.jp,Advertising
 HOST-SUFFIX,a8clk.shop.sunsorit.co.jp,Advertising
 HOST-SUFFIX,a8clk.shop.tanita.co.jp,Advertising
-HOST-SUFFIX,a8clk.sikatoru.com,Advertising
 HOST-SUFFIX,a8clk.siro.duskin-hozumi.co.jp,Advertising
 HOST-SUFFIX,a8clk.sirtuinbooster.net,Advertising
 HOST-SUFFIX,a8clk.sixcore.ne.jp,Advertising
-HOST-SUFFIX,a8clk.skima.jp,Advertising
 HOST-SUFFIX,a8clk.skynet-c.jp,Advertising
 HOST-SUFFIX,a8clk.skyoffice.info,Advertising
-HOST-SUFFIX,a8clk.sma-ene.jp,Advertising
 HOST-SUFFIX,a8clk.smart-keiri.com,Advertising
 HOST-SUFFIX,a8clk.smile-zemi.jp,Advertising
-HOST-SUFFIX,a8clk.sohbi-company.com,Advertising
-HOST-SUFFIX,a8clk.solideajapan.com,Advertising
 HOST-SUFFIX,a8clk.sozow-park.com,Advertising
 HOST-SUFFIX,a8clk.sp.move-ebike.co.jp,Advertising
-HOST-SUFFIX,a8clk.speedcoaching.co.jp,Advertising
 HOST-SUFFIX,a8clk.staff.mynavi.jp,Advertising
 HOST-SUFFIX,a8clk.star-mall.net,Advertising
 HOST-SUFFIX,a8clk.starwifi.jp,Advertising
 HOST-SUFFIX,a8clk.stken.owners-age.com,Advertising
-HOST-SUFFIX,a8clk.store.kadokawa.co.jp,Advertising
 HOST-SUFFIX,a8clk.store.mago-ch.com,Advertising
 HOST-SUFFIX,a8clk.stylestore.jp,Advertising
 HOST-SUFFIX,a8clk.suguchoku.jp,Advertising
 HOST-SUFFIX,a8clk.sumafuri.jp,Advertising
-HOST-SUFFIX,a8clk.support-hoiku.com,Advertising
 HOST-SUFFIX,a8clk.supreme-noi.jp,Advertising
 HOST-SUFFIX,a8clk.sure-i.co.jp,Advertising
 HOST-SUFFIX,a8clk.t-fic.co.jp,Advertising
@@ -5821,15 +5786,12 @@ HOST-SUFFIX,a8clk.toretoku.jp,Advertising
 HOST-SUFFIX,a8clk.tsuchiya-kaban.jp,Advertising
 HOST-SUFFIX,a8clk.tsunorice.com,Advertising
 HOST-SUFFIX,a8clk.uchinotoypoo.jp,Advertising
-HOST-SUFFIX,a8clk.unihertz.com,Advertising
 HOST-SUFFIX,a8clk.unionspo.com,Advertising
 HOST-SUFFIX,a8clk.ur-s.me,Advertising
 HOST-SUFFIX,a8clk.uzu.team,Advertising
-HOST-SUFFIX,a8clk.videocash.tv,Advertising
 HOST-SUFFIX,a8clk.voice-inc.co.jp,Advertising
 HOST-SUFFIX,a8clk.waq-online.com,Advertising
 HOST-SUFFIX,a8clk.web-camp.io,Advertising
-HOST-SUFFIX,a8clk.wedding.294p.com,Advertising
 HOST-SUFFIX,a8clk.weleda.jp,Advertising
 HOST-SUFFIX,a8clk.wellness-job.jp,Advertising
 HOST-SUFFIX,a8clk.wi-ho.net,Advertising
@@ -5839,7 +5801,6 @@ HOST-SUFFIX,a8clk.wpx.ne.jp,Advertising
 HOST-SUFFIX,a8clk.www.access-jp.jp,Advertising
 HOST-SUFFIX,a8clk.www.autoway.jp,Advertising
 HOST-SUFFIX,a8clk.www.big-m-one.com,Advertising
-HOST-SUFFIX,a8clk.www.cledepeau-beaute.com,Advertising
 HOST-SUFFIX,a8clk.www.clip-studio.com,Advertising
 HOST-SUFFIX,a8clk.www.daiohs.com,Advertising
 HOST-SUFFIX,a8clk.www.doicoffee.com,Advertising
@@ -5877,7 +5838,6 @@ HOST-SUFFIX,a8clk.xserver.ne.jp,Advertising
 HOST-SUFFIX,a8clk.y-station.net,Advertising
 HOST-SUFFIX,a8clk.ykd.co.jp,Advertising
 HOST-SUFFIX,a8clk.yourmystar.jp,Advertising
-HOST-SUFFIX,a8clk.yu-en.com,Advertising
 HOST-SUFFIX,a8clk.yubisashi.com,Advertising
 HOST-SUFFIX,a8clk.yumeyakata.com,Advertising
 HOST-SUFFIX,a8clk.ziaco.eco-life.tokyo,Advertising
@@ -5887,15 +5847,11 @@ HOST-SUFFIX,a8clkapply.mycredit.nexuscard.co.jp,Advertising
 HOST-SUFFIX,a8clkcd.ecostorecom.jp,Advertising
 HOST-SUFFIX,a8clkcv.lognavi.com,Advertising
 HOST-SUFFIX,a8clkcv.pcr.tokyo-brain.clinic,Advertising
-HOST-SUFFIX,a8clkcv.tcb-beauty.net,Advertising
-HOST-SUFFIX,a8cllk.arahataen.com,Advertising
-HOST-SUFFIX,a8cname.cloudwifi-nc.com,Advertising
 HOST-SUFFIX,a8cname.nj-e.jp,Advertising
 HOST-SUFFIX,a8cnv.rmsbeauty.jp,Advertising
 HOST-SUFFIX,a8cv.012grp.co.jp,Advertising
 HOST-SUFFIX,a8cv.03plus.net,Advertising
 HOST-SUFFIX,a8cv.04510.jp,Advertising
-HOST-SUFFIX,a8cv.1-class.jp,Advertising
 HOST-SUFFIX,a8cv.17kg.shop,Advertising
 HOST-SUFFIX,a8cv.1sbc.com,Advertising
 HOST-SUFFIX,a8cv.464981.com,Advertising
@@ -5919,32 +5875,26 @@ HOST-SUFFIX,a8cv.akippa.com,Advertising
 HOST-SUFFIX,a8cv.al-on.com,Advertising
 HOST-SUFFIX,a8cv.all-plan.co.jp,Advertising
 HOST-SUFFIX,a8cv.all24.jp,Advertising
-HOST-SUFFIX,a8cv.alvo.co.jp,Advertising
 HOST-SUFFIX,a8cv.ama-create.com,Advertising
 HOST-SUFFIX,a8cv.amiami.jp,Advertising
 HOST-SUFFIX,a8cv.anapnet.com,Advertising
 HOST-SUFFIX,a8cv.androsophybaby.com,Advertising
-HOST-SUFFIX,a8cv.ans-ec.shop,Advertising
 HOST-SUFFIX,a8cv.antiaging-eshop.com,Advertising
 HOST-SUFFIX,a8cv.any-crew.com,Advertising
 HOST-SUFFIX,a8cv.aplod.jp,Advertising
 HOST-SUFFIX,a8cv.app.beteam-diet.com,Advertising
 HOST-SUFFIX,a8cv.aquasilver.co.jp,Advertising
-HOST-SUFFIX,a8cv.araiba.net,Advertising
 HOST-SUFFIX,a8cv.aruci.jp,Advertising
 HOST-SUFFIX,a8cv.assign-inc.com,Advertising
 HOST-SUFFIX,a8cv.atami-box.com,Advertising
 HOST-SUFFIX,a8cv.atgp.jp,Advertising
-HOST-SUFFIX,a8cv.auhikari-bykddi.com,Advertising
 HOST-SUFFIX,a8cv.b-concept.tokyo,Advertising
 HOST-SUFFIX,a8cv.b-noix.jp,Advertising
 HOST-SUFFIX,a8cv.babybjorn.jp,Advertising
-HOST-SUFFIX,a8cv.bag-repair.pro,Advertising
 HOST-SUFFIX,a8cv.baku-art.jp,Advertising
 HOST-SUFFIX,a8cv.balanslab.jp,Advertising
 HOST-SUFFIX,a8cv.bb-internet-qsyu.net,Advertising
 HOST-SUFFIX,a8cv.bbt757.com,Advertising
-HOST-SUFFIX,a8cv.be-slim-spbikyou.com,Advertising
 HOST-SUFFIX,a8cv.beaming.jp,Advertising
 HOST-SUFFIX,a8cv.bellcosme.com,Advertising
 HOST-SUFFIX,a8cv.bellevie-inc.co.jp,Advertising
@@ -5961,7 +5911,6 @@ HOST-SUFFIX,a8cv.bonaventura.shop,Advertising
 HOST-SUFFIX,a8cv.borderfree-official.com,Advertising
 HOST-SUFFIX,a8cv.botanium.jp,Advertising
 HOST-SUFFIX,a8cv.brandeuse.jp,Advertising
-HOST-SUFFIX,a8cv.brandnet.info,Advertising
 HOST-SUFFIX,a8cv.bresmile.jp,Advertising
 HOST-SUFFIX,a8cv.bright-app.com,Advertising
 HOST-SUFFIX,a8cv.broadbandservice.jp,Advertising
@@ -5980,9 +5929,7 @@ HOST-SUFFIX,a8cv.carryonmall.com,Advertising
 HOST-SUFFIX,a8cv.cart.bi-su.jp,Advertising
 HOST-SUFFIX,a8cv.cart.minorie-shop.com,Advertising
 HOST-SUFFIX,a8cv.cart3.toku-talk.com,Advertising
-HOST-SUFFIX,a8cv.cast-er.com,Advertising
 HOST-SUFFIX,a8cv.celav.net,Advertising
-HOST-SUFFIX,a8cv.celbest.urr.jp,Advertising
 HOST-SUFFIX,a8cv.cellbic.net,Advertising
 HOST-SUFFIX,a8cv.chefbox.jp,Advertising
 HOST-SUFFIX,a8cv.chillaxy.jp,Advertising
@@ -5992,7 +5939,6 @@ HOST-SUFFIX,a8cv.clickjob.jp,Advertising
 HOST-SUFFIX,a8cv.cloud-wi-fi.jp,Advertising
 HOST-SUFFIX,a8cv.cloudthome.com,Advertising
 HOST-SUFFIX,a8cv.coco-gourmet.com,Advertising
-HOST-SUFFIX,a8cv.codexcode.jp,Advertising
 HOST-SUFFIX,a8cv.codmon.com,Advertising
 HOST-SUFFIX,a8cv.coloris.shop,Advertising
 HOST-SUFFIX,a8cv.contents-sales.net,Advertising
@@ -6008,7 +5954,6 @@ HOST-SUFFIX,a8cv.cprime-japan.com,Advertising
 HOST-SUFFIX,a8cv.crear-ac.co.jp,Advertising
 HOST-SUFFIX,a8cv.crecari.com,Advertising
 HOST-SUFFIX,a8cv.crefus.jp,Advertising
-HOST-SUFFIX,a8cv.crowdcredit.jp,Advertising
 HOST-SUFFIX,a8cv.crowdlinks.jp,Advertising
 HOST-SUFFIX,a8cv.cv2308001.tanomelu.com,Advertising
 HOST-SUFFIX,a8cv.cx-cloud.jp,Advertising
@@ -6027,7 +5972,6 @@ HOST-SUFFIX,a8cv.direct-teleshop.jp,Advertising
 HOST-SUFFIX,a8cv.direct.shark.co.jp,Advertising
 HOST-SUFFIX,a8cv.diyfactory.jp,Advertising
 HOST-SUFFIX,a8cv.doctor-agent.com,Advertising
-HOST-SUFFIX,a8cv.doctoryotsu.com,Advertising
 HOST-SUFFIX,a8cv.dokoyorimo.com,Advertising
 HOST-SUFFIX,a8cv.dokugaku-dx.com,Advertising
 HOST-SUFFIX,a8cv.downjacket.pro,Advertising
@@ -6039,7 +5983,6 @@ HOST-SUFFIX,a8cv.dsc-nightstore.com,Advertising
 HOST-SUFFIX,a8cv.dshu.jp,Advertising
 HOST-SUFFIX,a8cv.duo.jp,Advertising
 HOST-SUFFIX,a8cv.e-3shop.com,Advertising
-HOST-SUFFIX,a8cv.e-3x.jp,Advertising
 HOST-SUFFIX,a8cv.e-d-v-j.co.jp,Advertising
 HOST-SUFFIX,a8cv.e-earphone.jp,Advertising
 HOST-SUFFIX,a8cv.e-stretch-diet.com,Advertising
@@ -6058,12 +6001,10 @@ HOST-SUFFIX,a8cv.emifull.net,Advertising
 HOST-SUFFIX,a8cv.emma-sleep-japan.com,Advertising
 HOST-SUFFIX,a8cv.encounter2017.jp,Advertising
 HOST-SUFFIX,a8cv.english-bootcamp.com,Advertising
-HOST-SUFFIX,a8cv.english-cc.com,Advertising
 HOST-SUFFIX,a8cv.english-village.net,Advertising
 HOST-SUFFIX,a8cv.entre-salon.com,Advertising
 HOST-SUFFIX,a8cv.entry.renet.jp,Advertising
 HOST-SUFFIX,a8cv.est-online.com,Advertising
-HOST-SUFFIX,a8cv.euria.store,Advertising
 HOST-SUFFIX,a8cv.exrg-premium.shop,Advertising
 HOST-SUFFIX,a8cv.eys-musicschool.com,Advertising
 HOST-SUFFIX,a8cv.f.012grp.co.jp,Advertising
@@ -6074,8 +6015,6 @@ HOST-SUFFIX,a8cv.fc-hikaku.net,Advertising
 HOST-SUFFIX,a8cv.fc-japan.biz,Advertising
 HOST-SUFFIX,a8cv.fc-osoujikakumei.jp,Advertising
 HOST-SUFFIX,a8cv.first-spoon.com,Advertising
-HOST-SUFFIX,a8cv.fitness-terrace.com,Advertising
-HOST-SUFFIX,a8cv.focusneo.net,Advertising
 HOST-SUFFIX,a8cv.folio-sec.com,Advertising
 HOST-SUFFIX,a8cv.folli.jp,Advertising
 HOST-SUFFIX,a8cv.follome.motaras.co.jp,Advertising
@@ -6083,36 +6022,28 @@ HOST-SUFFIX,a8cv.foods-labo.com,Advertising
 HOST-SUFFIX,a8cv.foresight.jp,Advertising
 HOST-SUFFIX,a8cv.fortunes-lab.com,Advertising
 HOST-SUFFIX,a8cv.forza-gran.com,Advertising
-HOST-SUFFIX,a8cv.fots.jp,Advertising
 HOST-SUFFIX,a8cv.fp-life.design,Advertising
 HOST-SUFFIX,a8cv.fr-shinjuku.com,Advertising
 HOST-SUFFIX,a8cv.frecious.jp,Advertising
 HOST-SUFFIX,a8cv.free-max.com,Advertising
-HOST-SUFFIX,a8cv.freeks-japan.com,Advertising
 HOST-SUFFIX,a8cv.freelance-start.com,Advertising
 HOST-SUFFIX,a8cv.fujiplus.jp,Advertising
-HOST-SUFFIX,a8cv.fukuoka-factoring.net,Advertising
 HOST-SUFFIX,a8cv.fundrop.jp,Advertising
 HOST-SUFFIX,a8cv.futurefinder.net,Advertising
 HOST-SUFFIX,a8cv.fxtrade.co.jp,Advertising
-HOST-SUFFIX,a8cv.gaiasign.co.jp,Advertising
 HOST-SUFFIX,a8cv.gaikokujin-support.com,Advertising
 HOST-SUFFIX,a8cv.gaikouexterior-partners.jp,Advertising
 HOST-SUFFIX,a8cv.gakuen.omobic.com,Advertising
 HOST-SUFFIX,a8cv.gb-chat.com,Advertising
 HOST-SUFFIX,a8cv.gbset.jp,Advertising
-HOST-SUFFIX,a8cv.genesis-nipt.com,Advertising
 HOST-SUFFIX,a8cv.giftpad.jp,Advertising
 HOST-SUFFIX,a8cv.giftto.jp,Advertising
 HOST-SUFFIX,a8cv.gigabaito.com,Advertising
-HOST-SUFFIX,a8cv.gimuiko.com,Advertising
 HOST-SUFFIX,a8cv.global-dive.jp,Advertising
 HOST-SUFFIX,a8cv.global-link-seminar.com,Advertising
 HOST-SUFFIX,a8cv.glocalnet.jp,Advertising
 HOST-SUFFIX,a8cv.glow-clinic.com,Advertising
-HOST-SUFFIX,a8cv.goodlucknail.com,Advertising
 HOST-SUFFIX,a8cv.goods-station.jp,Advertising
-HOST-SUFFIX,a8cv.goqoo.me,Advertising
 HOST-SUFFIX,a8cv.grace-grace.info,Advertising
 HOST-SUFFIX,a8cv.grassbeaute.jp,Advertising
 HOST-SUFFIX,a8cv.greed-island.ne.jp,Advertising
@@ -6125,7 +6056,6 @@ HOST-SUFFIX,a8cv.harasawa.co.jp,Advertising
 HOST-SUFFIX,a8cv.hardwarewallet-japan.com,Advertising
 HOST-SUFFIX,a8cv.hariocorp.co.jp,Advertising
 HOST-SUFFIX,a8cv.hariti.shop,Advertising
-HOST-SUFFIX,a8cv.hello-people.jp,Advertising
 HOST-SUFFIX,a8cv.heyawari.com,Advertising
 HOST-SUFFIX,a8cv.heybit.io,Advertising
 HOST-SUFFIX,a8cv.hi-tailor.jp,Advertising
@@ -6156,8 +6086,6 @@ HOST-SUFFIX,a8cv.info.atgp.jp,Advertising
 HOST-SUFFIX,a8cv.inkan-takumi.com,Advertising
 HOST-SUFFIX,a8cv.interlink.or.jp,Advertising
 HOST-SUFFIX,a8cv.investment.mogecheck.jp,Advertising
-HOST-SUFFIX,a8cv.ioo-sofa.net,Advertising
-HOST-SUFFIX,a8cv.irodas.com,Advertising
 HOST-SUFFIX,a8cv.ishibashi.co.jp,Advertising
 HOST-SUFFIX,a8cv.ishibestcareer.com,Advertising
 HOST-SUFFIX,a8cv.ishizawa-lab.co.jp,Advertising
@@ -6165,23 +6093,17 @@ HOST-SUFFIX,a8cv.isslim.jp,Advertising
 HOST-SUFFIX,a8cv.isuzu-rinji.com,Advertising
 HOST-SUFFIX,a8cv.itscoco.shop,Advertising
 HOST-SUFFIX,a8cv.iwamizu.com,Advertising
-HOST-SUFFIX,a8cv.iy-net.jp,Advertising
 HOST-SUFFIX,a8cv.japaden.jp,Advertising
-HOST-SUFFIX,a8cv.jbl-link.com,Advertising
 HOST-SUFFIX,a8cv.jcom.co.jp,Advertising
 HOST-SUFFIX,a8cv.jeansmate.co.jp,Advertising
 HOST-SUFFIX,a8cv.jemmy.co.jp,Advertising
 HOST-SUFFIX,a8cv.jiyuujinn.com,Advertising
 HOST-SUFFIX,a8cv.join-tech.jp,Advertising
-HOST-SUFFIX,a8cv.jokyonext.jp,Advertising
 HOST-SUFFIX,a8cv.joy-karaokerental.com,Advertising
 HOST-SUFFIX,a8cv.jp-shop.kiwabi.com,Advertising
 HOST-SUFFIX,a8cv.jp.metrocityworld.com,Advertising
 HOST-SUFFIX,a8cv.jp.redodopower.com,Advertising
-HOST-SUFFIX,a8cv.k-ikiiki.jp,Advertising
-HOST-SUFFIX,a8cv.kabu-online.jp,Advertising
 HOST-SUFFIX,a8cv.kagoya.jp,Advertising
-HOST-SUFFIX,a8cv.kaimonocart.com,Advertising
 HOST-SUFFIX,a8cv.kaimonoform.com,Advertising
 HOST-SUFFIX,a8cv.kaiteki.gr.jp,Advertising
 HOST-SUFFIX,a8cv.kaitori-okoku.jp,Advertising
@@ -6192,11 +6114,9 @@ HOST-SUFFIX,a8cv.karitoke.jp,Advertising
 HOST-SUFFIX,a8cv.karrimor.jp,Advertising
 HOST-SUFFIX,a8cv.kasikiru.com,Advertising
 HOST-SUFFIX,a8cv.kidsmoneyschool.net,Advertising
-HOST-SUFFIX,a8cv.kikubari-bento.com,Advertising
 HOST-SUFFIX,a8cv.king-makura.com,Advertising
 HOST-SUFFIX,a8cv.kk-orange.jp,Advertising
 HOST-SUFFIX,a8cv.kkmatsusho.jp,Advertising
-HOST-SUFFIX,a8cv.kn-waterserver.com,Advertising
 HOST-SUFFIX,a8cv.kobe38.com,Advertising
 HOST-SUFFIX,a8cv.kosodatemoney.com,Advertising
 HOST-SUFFIX,a8cv.kstarselect.com,Advertising
@@ -6205,7 +6125,6 @@ HOST-SUFFIX,a8cv.kuradashi.jp,Advertising
 HOST-SUFFIX,a8cv.kurashi-bears.com,Advertising
 HOST-SUFFIX,a8cv.kusmitea.jp,Advertising
 HOST-SUFFIX,a8cv.kuzefuku-arcade.jp,Advertising
-HOST-SUFFIX,a8cv.kxn.co.jp,Advertising
 HOST-SUFFIX,a8cv.kyotokimono-rental.com,Advertising
 HOST-SUFFIX,a8cv.l-meal.com,Advertising
 HOST-SUFFIX,a8cv.laclulu.com,Advertising
@@ -6215,7 +6134,6 @@ HOST-SUFFIX,a8cv.lancers.jp,Advertising
 HOST-SUFFIX,a8cv.laviepre.co.jp,Advertising
 HOST-SUFFIX,a8cv.lc-jewel.jp,Advertising
 HOST-SUFFIX,a8cv.leango.co.jp,Advertising
-HOST-SUFFIX,a8cv.lear-caree.com,Advertising
 HOST-SUFFIX,a8cv.leasonable.com,Advertising
 HOST-SUFFIX,a8cv.lens-1.jp,Advertising
 HOST-SUFFIX,a8cv.leoandlea.com,Advertising
@@ -6232,16 +6150,13 @@ HOST-SUFFIX,a8cv.ma-cp.com,Advertising
 HOST-SUFFIX,a8cv.machi-ene.jp,Advertising
 HOST-SUFFIX,a8cv.machicon.jp,Advertising
 HOST-SUFFIX,a8cv.macloud.jp,Advertising
-HOST-SUFFIX,a8cv.madoguchi.com,Advertising
 HOST-SUFFIX,a8cv.maenomerinacareer.jp,Advertising
 HOST-SUFFIX,a8cv.maenomery.jp,Advertising
 HOST-SUFFIX,a8cv.magniflexk.com,Advertising
 HOST-SUFFIX,a8cv.mai.dk-lab.jp,Advertising
 HOST-SUFFIX,a8cv.mamarket.co.jp,Advertising
 HOST-SUFFIX,a8cv.manabeeno.com,Advertising
-HOST-SUFFIX,a8cv.mansiontech.com,Advertising
 HOST-SUFFIX,a8cv.marc.college,Advertising
-HOST-SUFFIX,a8cv.marumochiya.net,Advertising
 HOST-SUFFIX,a8cv.mashumaro-bra.com,Advertising
 HOST-SUFFIX,a8cv.mbb-inc.com,Advertising
 HOST-SUFFIX,a8cv.mcc-lazer-hr.com,Advertising
@@ -6251,9 +6166,7 @@ HOST-SUFFIX,a8cv.members.race.sanspo.com,Advertising
 HOST-SUFFIX,a8cv.menina-joue.jp,Advertising
 HOST-SUFFIX,a8cv.mentors-lwc.com,Advertising
 HOST-SUFFIX,a8cv.mhg-webstore.com,Advertising
-HOST-SUFFIX,a8cv.mi-vision.co.jp,Advertising
 HOST-SUFFIX,a8cv.minana-jp.com,Advertising
-HOST-SUFFIX,a8cv.minnano-eikaiwa.com,Advertising
 HOST-SUFFIX,a8cv.mitaina.tokyo,Advertising
 HOST-SUFFIX,a8cv.moana.clinic,Advertising
 HOST-SUFFIX,a8cv.mobabiji.jp,Advertising
@@ -6261,10 +6174,7 @@ HOST-SUFFIX,a8cv.modern-deco.jp,Advertising
 HOST-SUFFIX,a8cv.moderno-zing.com,Advertising
 HOST-SUFFIX,a8cv.modescape.com,Advertising
 HOST-SUFFIX,a8cv.mogecheck.jp,Advertising
-HOST-SUFFIX,a8cv.mokumokumarket.com,Advertising
 HOST-SUFFIX,a8cv.momiji-tantei.com,Advertising
-HOST-SUFFIX,a8cv.mova-creator-school.com,Advertising
-HOST-SUFFIX,a8cv.ms-toushiguide.jp,Advertising
 HOST-SUFFIX,a8cv.mura.ne.jp,Advertising
 HOST-SUFFIX,a8cv.my-arrow.co.jp,Advertising
 HOST-SUFFIX,a8cv.mygol.jp,Advertising
@@ -6272,17 +6182,14 @@ HOST-SUFFIX,a8cv.nagatani-shop.com,Advertising
 HOST-SUFFIX,a8cv.naire-seisakusho.jp,Advertising
 HOST-SUFFIX,a8cv.naradenryoku.co.jp,Advertising
 HOST-SUFFIX,a8cv.naris-online.jp,Advertising
-HOST-SUFFIX,a8cv.natulahonpo.com,Advertising
 HOST-SUFFIX,a8cv.naturaltech.jp,Advertising
 HOST-SUFFIX,a8cv.naturebreath-store.com,Advertising
-HOST-SUFFIX,a8cv.naturecan-fitness.jp,Advertising
 HOST-SUFFIX,a8cv.nd-clinic.net,Advertising
 HOST-SUFFIX,a8cv.netvisionacademy.com,Advertising
 HOST-SUFFIX,a8cv.next1-one.jp,Advertising
 HOST-SUFFIX,a8cv.nichirei.co.jp,Advertising
 HOST-SUFFIX,a8cv.nifty.com,Advertising
 HOST-SUFFIX,a8cv.nigaoe.graphics.vc,Advertising
-HOST-SUFFIX,a8cv.nijiun.com,Advertising
 HOST-SUFFIX,a8cv.nikugatodoke.com,Advertising
 HOST-SUFFIX,a8cv.nippon-olive.co.jp,Advertising
 HOST-SUFFIX,a8cv.nipt-clinic.jp,Advertising
@@ -6294,7 +6201,6 @@ HOST-SUFFIX,a8cv.ococorozashi.com,Advertising
 HOST-SUFFIX,a8cv.off-site.jp,Advertising
 HOST-SUFFIX,a8cv.ogaland.com,Advertising
 HOST-SUFFIX,a8cv.oisix.com,Advertising
-HOST-SUFFIX,a8cv.omakase-cyber-mimamori.net,Advertising
 HOST-SUFFIX,a8cv.omni7.jp,Advertising
 HOST-SUFFIX,a8cv.omobic.com,Advertising
 HOST-SUFFIX,a8cv.omtogether.jp,Advertising
@@ -6313,25 +6219,18 @@ HOST-SUFFIX,a8cv.order.gmocloud.com,Advertising
 HOST-SUFFIX,a8cv.orochoku.shop,Advertising
 HOST-SUFFIX,a8cv.otakudathough.com,Advertising
 HOST-SUFFIX,a8cv.otoriyose.site,Advertising
-HOST-SUFFIX,a8cv.p-antiaging.com,Advertising
 HOST-SUFFIX,a8cv.paidy.com,Advertising
 HOST-SUFFIX,a8cv.paintory.com,Advertising
-HOST-SUFFIX,a8cv.palms-gym.com,Advertising
 HOST-SUFFIX,a8cv.peraichiapp.com,Advertising
-HOST-SUFFIX,a8cv.perrot.co,Advertising
 HOST-SUFFIX,a8cv.pf.classicmusic.tokyo,Advertising
-HOST-SUFFIX,a8cv.phonim.com,Advertising
 HOST-SUFFIX,a8cv.photo.concorde-corp.jp,Advertising
 HOST-SUFFIX,a8cv.photojoy.jp,Advertising
 HOST-SUFFIX,a8cv.physiqueframe.com,Advertising
-HOST-SUFFIX,a8cv.picksitter.com,Advertising
 HOST-SUFFIX,a8cv.pigeon-fw.com,Advertising
 HOST-SUFFIX,a8cv.pilates-k.jp,Advertising
 HOST-SUFFIX,a8cv.pocket-sommelier.com,Advertising
 HOST-SUFFIX,a8cv.postcoffee.co,Advertising
 HOST-SUFFIX,a8cv.postprime.com,Advertising
-HOST-SUFFIX,a8cv.pre-sana.com,Advertising
-HOST-SUFFIX,a8cv.premium.aidemy.net,Advertising
 HOST-SUFFIX,a8cv.presence.jp,Advertising
 HOST-SUFFIX,a8cv.print-gakufu.com,Advertising
 HOST-SUFFIX,a8cv.pro.omobic.com,Advertising
@@ -6351,7 +6250,6 @@ HOST-SUFFIX,a8cv.rayel.co.jp,Advertising
 HOST-SUFFIX,a8cv.reds-denki.com,Advertising
 HOST-SUFFIX,a8cv.rehome-navi.com,Advertising
 HOST-SUFFIX,a8cv.renoveru.jp,Advertising
-HOST-SUFFIX,a8cv.repairman.jp,Advertising
 HOST-SUFFIX,a8cv.repitte.jp,Advertising
 HOST-SUFFIX,a8cv.reservation.matching-photo.com,Advertising
 HOST-SUFFIX,a8cv.reserve.victoria.tokyo.jp,Advertising
@@ -6363,7 +6261,6 @@ HOST-SUFFIX,a8cv.rohto.co.jp,Advertising
 HOST-SUFFIX,a8cv.runteq.jp,Advertising
 HOST-SUFFIX,a8cv.ryomon.jp,Advertising
 HOST-SUFFIX,a8cv.s-darts.com,Advertising
-HOST-SUFFIX,a8cv.sabusuta.jp,Advertising
 HOST-SUFFIX,a8cv.safetycart.jp,Advertising
 HOST-SUFFIX,a8cv.safie.jp,Advertising
 HOST-SUFFIX,a8cv.saitoma.com,Advertising
@@ -6394,7 +6291,6 @@ HOST-SUFFIX,a8cv.shokubun.ec-design.co.jp,Advertising
 HOST-SUFFIX,a8cv.shokubun2.ec-design.co.jp,Advertising
 HOST-SUFFIX,a8cv.shokunosoyokaze.com,Advertising
 HOST-SUFFIX,a8cv.shop.matsuo1956.jp,Advertising
-HOST-SUFFIX,a8cv.shop.mintme.jp,Advertising
 HOST-SUFFIX,a8cv.shop.pixela.jp,Advertising
 HOST-SUFFIX,a8cv.shop.solve-grp.com,Advertising
 HOST-SUFFIX,a8cv.sibody.co.jp,Advertising
@@ -6422,9 +6318,7 @@ HOST-SUFFIX,a8cv.sslcoupon.jp,Advertising
 HOST-SUFFIX,a8cv.staff-manzoku.co.jp,Advertising
 HOST-SUFFIX,a8cv.staffagent.co.jp,Advertising
 HOST-SUFFIX,a8cv.star-color.jp,Advertising
-HOST-SUFFIX,a8cv.starpeg-music.com,Advertising
 HOST-SUFFIX,a8cv.store.alpen-group.jp,Advertising
-HOST-SUFFIX,a8cv.store.ion-e-air.jp,Advertising
 HOST-SUFFIX,a8cv.store.saneibd.com,Advertising
 HOST-SUFFIX,a8cv.store.tavenal.com,Advertising
 HOST-SUFFIX,a8cv.store.tiger-corporation.com,Advertising
@@ -6443,20 +6337,16 @@ HOST-SUFFIX,a8cv.suzaku.or.jp,Advertising
 HOST-SUFFIX,a8cv.suzette-shop.jp,Advertising
 HOST-SUFFIX,a8cv.t-bang.jp,Advertising
 HOST-SUFFIX,a8cv.t-gaia.co.jp,Advertising
-HOST-SUFFIX,a8cv.taclinic.jp,Advertising
 HOST-SUFFIX,a8cv.taiko-direct.jp,Advertising
 HOST-SUFFIX,a8cv.taisyokudaiko.jp,Advertising
 HOST-SUFFIX,a8cv.tamago-repeat.com,Advertising
 HOST-SUFFIX,a8cv.taxi-qjin.com,Advertising
 HOST-SUFFIX,a8cv.techkidsschool.jp,Advertising
-HOST-SUFFIX,a8cv.tenishokunext.jp,Advertising
-HOST-SUFFIX,a8cv.tenkuryo.jp,Advertising
 HOST-SUFFIX,a8cv.tenshinocart.com,Advertising
 HOST-SUFFIX,a8cv.tintle.net,Advertising
 HOST-SUFFIX,a8cv.tmix.jp,Advertising
 HOST-SUFFIX,a8cv.tokei-syuri.jp,Advertising
 HOST-SUFFIX,a8cv.toko-navi.com,Advertising
-HOST-SUFFIX,a8cv.tokutoku-battery.com,Advertising
 HOST-SUFFIX,a8cv.tokyo-dive.com,Advertising
 HOST-SUFFIX,a8cv.tokyo-indoorgolf.com,Advertising
 HOST-SUFFIX,a8cv.tokyogas.bocco.me,Advertising
@@ -6473,23 +6363,17 @@ HOST-SUFFIX,a8cv.unias.jp,Advertising
 HOST-SUFFIX,a8cv.unico-fan.co.jp,Advertising
 HOST-SUFFIX,a8cv.universal-speaking.com,Advertising
 HOST-SUFFIX,a8cv.untenmenkyo-yi.com,Advertising
-HOST-SUFFIX,a8cv.urocca.jp,Advertising
 HOST-SUFFIX,a8cv.usedfun.jp,Advertising
 HOST-SUFFIX,a8cv.veggie-toreru.jp,Advertising
 HOST-SUFFIX,a8cv.vieon.co.jp,Advertising
 HOST-SUFFIX,a8cv.w2solution.co.jp,Advertising
 HOST-SUFFIX,a8cv.wakan.shop,Advertising
-HOST-SUFFIX,a8cv.wake.fun,Advertising
-HOST-SUFFIX,a8cv.waterenergy.co.jp,Advertising
 HOST-SUFFIX,a8cv.waterserver.co.jp,Advertising
 HOST-SUFFIX,a8cv.web-planners.net,Advertising
 HOST-SUFFIX,a8cv.wedding.mynavi.jp,Advertising
-HOST-SUFFIX,a8cv.wellcrew.net,Advertising
 HOST-SUFFIX,a8cv.whynot.jp,Advertising
 HOST-SUFFIX,a8cv.will-agaclinic.com,Advertising
 HOST-SUFFIX,a8cv.will-gocon.net,Advertising
-HOST-SUFFIX,a8cv.willfu.jp,Advertising
-HOST-SUFFIX,a8cv.winkle.online,Advertising
 HOST-SUFFIX,a8cv.withcode.tech,Advertising
 HOST-SUFFIX,a8cv.womanmoney.net,Advertising
 HOST-SUFFIX,a8cv.wordman.jp,Advertising
@@ -6500,13 +6384,11 @@ HOST-SUFFIX,a8cv.worx.jp,Advertising
 HOST-SUFFIX,a8cv.www.bedstyle.jp,Advertising
 HOST-SUFFIX,a8cv.www.bigability.co.jp,Advertising
 HOST-SUFFIX,a8cv.www.bitlock.jp,Advertising
-HOST-SUFFIX,a8cv.www.chara-ani.com,Advertising
 HOST-SUFFIX,a8cv.www.club-sincerite.co.jp,Advertising
 HOST-SUFFIX,a8cv.www.covearth.co.jp,Advertising
 HOST-SUFFIX,a8cv.www.crassone.jp,Advertising
 HOST-SUFFIX,a8cv.www.iropuri.com,Advertising
 HOST-SUFFIX,a8cv.www.mogecheck.jp,Advertising
-HOST-SUFFIX,a8cv.www.monologue.watch,Advertising
 HOST-SUFFIX,a8cv.www.pascaljp.com,Advertising
 HOST-SUFFIX,a8cv.www.sofastyle.jp,Advertising
 HOST-SUFFIX,a8cv.www2.sundai.ac.jp,Advertising
@@ -6523,10 +6405,7 @@ HOST-SUFFIX,a8cv.yamachiya.co.jp,Advertising
 HOST-SUFFIX,a8cv.yamasa-suppon.com,Advertising
 HOST-SUFFIX,a8cv.yamato-gp.net,Advertising
 HOST-SUFFIX,a8cv.yamatokouso.com,Advertising
-HOST-SUFFIX,a8cv.ygm-clinic.or.jp,Advertising
-HOST-SUFFIX,a8cv.yobybo-japan.com,Advertising
 HOST-SUFFIX,a8cv.yogino.jp,Advertising
-HOST-SUFFIX,a8cv.yohodo.net,Advertising
 HOST-SUFFIX,a8cv.yokoyamakaban.com,Advertising
 HOST-SUFFIX,a8cv.yoriso.com,Advertising
 HOST-SUFFIX,a8cv.you-shoku.net,Advertising
@@ -6547,11 +6426,9 @@ HOST-SUFFIX,a8cv2.vapelog.jp,Advertising
 HOST-SUFFIX,a8cventry.uqwimax.jp,Advertising
 HOST-SUFFIX,a8cvhoiku.kidsmate.jp,Advertising
 HOST-SUFFIX,a8cvt.care-wing.jp,Advertising
-HOST-SUFFIX,a8cvtrack.sincere-garden.jp,Advertising
 HOST-SUFFIX,a8cvtrack.tokai.jp,Advertising
 HOST-SUFFIX,a8d007d2be.com,Advertising
 HOST-SUFFIX,a8dev.hikarinet-s.com,Advertising
-HOST-SUFFIX,a8dns.webcircle.co.jp,Advertising
 HOST-SUFFIX,a8enquete.eventos.tokyo,Advertising
 HOST-SUFFIX,a8hokuro.ike-sunshine.co.jp,Advertising
 HOST-SUFFIX,a8ht.hipp.fr,Advertising
@@ -6566,12 +6443,9 @@ HOST-SUFFIX,a8n.radishbo-ya.co.jp,Advertising
 HOST-SUFFIX,a8net-tracking.alulu.com,Advertising
 HOST-SUFFIX,a8net.augustberg.jp,Advertising
 HOST-SUFFIX,a8net.beyond-gym.com,Advertising
-HOST-SUFFIX,a8net.gset.co.jp,Advertising
 HOST-SUFFIX,a8net.hassyadai.com,Advertising
 HOST-SUFFIX,a8net.kitamura-print.com,Advertising
 HOST-SUFFIX,a8net.mirastore.jp,Advertising
-HOST-SUFFIX,a8net.pg-learning.net,Advertising
-HOST-SUFFIX,a8net.sourcenext.com,Advertising
 HOST-SUFFIX,a8netcv.crebiq.com,Advertising
 HOST-SUFFIX,a8nikibi.ike-sunshine.co.jp,Advertising
 HOST-SUFFIX,a8onlineshop.trendmicro.co.jp,Advertising
@@ -6584,7 +6458,6 @@ HOST-SUFFIX,a8tag.emprorm.com,Advertising
 HOST-SUFFIX,a8tag.suplinx.com,Advertising
 HOST-SUFFIX,a8tatoo.ike-sunshine.co.jp,Advertising
 HOST-SUFFIX,a8tra.altana-design.com,Advertising
-HOST-SUFFIX,a8track.aidmybank.com,Advertising
 HOST-SUFFIX,a8track.bizdigi.jp,Advertising
 HOST-SUFFIX,a8track.boost-station.jp,Advertising
 HOST-SUFFIX,a8track.spartabuddy.jp,Advertising
@@ -6885,7 +6758,6 @@ HOST-SUFFIX,aax-eu-dub.amazon.com,Advertising
 HOST-SUFFIX,aaxads.com,Advertising
 HOST-SUFFIX,aaxdpz.meatbox.co.kr,Advertising
 HOST-SUFFIX,aaxggkj.com,Advertising
-HOST-SUFFIX,aaxwall.com,Advertising
 HOST-SUFFIX,aayecellgyvyu.online,Advertising
 HOST-SUFFIX,aazfby.auto.de,Advertising
 HOST-SUFFIX,aazmiw.reisenthel.com,Advertising
@@ -7633,7 +7505,6 @@ HOST-SUFFIX,acaribleep.com,Advertising
 HOST-SUFFIX,acb.vn-c.xyz,Advertising
 HOST-SUFFIX,acb.vn-ol.top,Advertising
 HOST-SUFFIX,acbbank.xyz,Advertising
-HOST-SUFFIX,acbp0020171456.page.tl,Advertising
 HOST-SUFFIX,acbsygadxq.com,Advertising
 HOST-SUFFIX,acbvnliin.com,Advertising
 HOST-SUFFIX,acbvnlin.com,Advertising
@@ -8117,18 +7988,13 @@ HOST-SUFFIX,acustomizedgift.com,Advertising
 HOST-SUFFIX,acutessima.com,Advertising
 HOST-SUFFIX,acv.au-hikari-kddi.com,Advertising
 HOST-SUFFIX,acv.auhikari-norikae.com,Advertising
-HOST-SUFFIX,acv.aun-air-wifi.com,Advertising
 HOST-SUFFIX,acv.aun-company.com,Advertising
 HOST-SUFFIX,acv.aun-n-hikari.com,Advertising
 HOST-SUFFIX,acv.aun-softbank-hikari.com,Advertising
 HOST-SUFFIX,acv.auncompany.co.jp,Advertising
 HOST-SUFFIX,acv.biglobe-hikari.net,Advertising
 HOST-SUFFIX,acv.cmf-hikari.net,Advertising
-HOST-SUFFIX,acv.crea-lp.com,Advertising
-HOST-SUFFIX,acv.fletsntt.com,Advertising
 HOST-SUFFIX,acv.freestyle-wifi.jp,Advertising
-HOST-SUFFIX,acv.hikariocn.com,Advertising
-HOST-SUFFIX,acv.hikarisoftbank.com,Advertising
 HOST-SUFFIX,acv.internet-moushikomi.net,Advertising
 HOST-SUFFIX,acv.kyushu-internet.com,Advertising
 HOST-SUFFIX,acv.mc-doctor.net,Advertising
@@ -8330,7 +8196,6 @@ HOST-SUFFIX,ad.auction.co.kr,Advertising
 HOST-SUFFIX,ad.aucview.com,Advertising
 HOST-SUFFIX,ad.auditude.com,Advertising
 HOST-SUFFIX,ad.autorace.jp,Advertising
-HOST-SUFFIX,ad.belleeau.jp,Advertising
 HOST-SUFFIX,ad.bench.utorrent.com,Advertising
 HOST-SUFFIX,ad.bestools.group,Advertising
 HOST-SUFFIX,ad.bidrich.com,Advertising
@@ -9644,7 +9509,6 @@ HOST-SUFFIX,adktrack124.xyz,Advertising
 HOST-SUFFIX,adku.co,Advertising
 HOST-SUFFIX,adku.com,Advertising
 HOST-SUFFIX,adkwai.com,Advertising
-HOST-SUFFIX,adl.bankofthewest.com,Advertising
 HOST-SUFFIX,adl.kkguan.com,Advertising
 HOST-SUFFIX,adl.mynetreklam.com,Advertising
 HOST-SUFFIX,adl.national-lottery.co.uk,Advertising
@@ -10072,7 +9936,6 @@ HOST-SUFFIX,adobemetrics.yellohvillage.nl,Advertising
 HOST-SUFFIX,adobes.marugame-seimen.com,Advertising
 HOST-SUFFIX,adobes.pmi.org,Advertising
 HOST-SUFFIX,adobes.toridoll.com,Advertising
-HOST-SUFFIX,adobestats.io,Advertising
 HOST-SUFFIX,adobetag.com,Advertising
 HOST-SUFFIX,adobetarget.yellohvillage.co.uk,Advertising
 HOST-SUFFIX,adobetarget.yellohvillage.com,Advertising
@@ -10249,6 +10112,7 @@ HOST-SUFFIX,adrecord.com,Advertising
 HOST-SUFFIX,adrecover.com,Advertising
 HOST-SUFFIX,adrecreate.com,Advertising
 HOST-SUFFIX,adreda.com,Advertising
+HOST-SUFFIX,adredqobrygok.site,Advertising
 HOST-SUFFIX,adregain.ru,Advertising
 HOST-SUFFIX,adreij.batesfootwear.com,Advertising
 HOST-SUFFIX,adremedy.com,Advertising
@@ -12667,7 +12531,6 @@ HOST-SUFFIX,af.eficads.com,Advertising
 HOST-SUFFIX,af.felrio.com,Advertising
 HOST-SUFFIX,af.galaxykids.ai,Advertising
 HOST-SUFFIX,af.gmobile.biz,Advertising
-HOST-SUFFIX,af.shozankan-shop.com,Advertising
 HOST-SUFFIX,af.tosho-trading.co.jp,Advertising
 HOST-SUFFIX,af.total-marriage.com,Advertising
 HOST-SUFFIX,af1.artikfest.com,Advertising
@@ -12707,7 +12570,6 @@ HOST-SUFFIX,afe.specificclick.net,Advertising
 HOST-SUFFIX,afe2.specificclick.net,Advertising
 HOST-SUFFIX,afecvu.bulevip.com,Advertising
 HOST-SUFFIX,afenildrapingdissect.cfd,Advertising
-HOST-SUFFIX,afep.pivn.shop,Advertising
 HOST-SUFFIX,afeteforfood.com,Advertising
 HOST-SUFFIX,afevxr.guydemarle.com,Advertising
 HOST-SUFFIX,aff-handler.com,Advertising
@@ -12904,7 +12766,6 @@ HOST-SUFFIX,affiliate.designshoes.cz,Advertising
 HOST-SUFFIX,affiliate.diana-company.cz,Advertising
 HOST-SUFFIX,affiliate.diana-company.sk,Advertising
 HOST-SUFFIX,affiliate.diatomplus.cz,Advertising
-HOST-SUFFIX,affiliate.dietician-family.jp,Advertising
 HOST-SUFFIX,affiliate.digikala.com,Advertising
 HOST-SUFFIX,affiliate.dmxgear.cz,Advertising
 HOST-SUFFIX,affiliate.domoss.sk,Advertising
@@ -13036,13 +12897,11 @@ HOST-SUFFIX,affiliate.stibio.cz,Advertising
 HOST-SUFFIX,affiliate.studio51.team,Advertising
 HOST-SUFFIX,affiliate.susene-maso.cz,Advertising
 HOST-SUFFIX,affiliate.t6power.cz,Advertising
-HOST-SUFFIX,affiliate.taihoshop.jp,Advertising
 HOST-SUFFIX,affiliate.tajomstvozenskejprosperity.sk,Advertising
 HOST-SUFFIX,affiliate.talkey.com,Advertising
 HOST-SUFFIX,affiliate.terarijni-potreby.cz,Advertising
 HOST-SUFFIX,affiliate.topol.io,Advertising
 HOST-SUFFIX,affiliate.treated.com,Advertising
-HOST-SUFFIX,affiliate.tripact.jp,Advertising
 HOST-SUFFIX,affiliate.ucetni-portal.cz,Advertising
 HOST-SUFFIX,affiliate.uncaria.cz,Advertising
 HOST-SUFFIX,affiliate.unicare.sk,Advertising
@@ -13082,7 +12941,6 @@ HOST-SUFFIX,affiliates.genealogybank.com,Advertising
 HOST-SUFFIX,affiliates.globat.com,Advertising
 HOST-SUFFIX,affiliates.goodvibes.com,Advertising
 HOST-SUFFIX,affiliates.londonmarketing.com,Advertising
-HOST-SUFFIX,affiliates.minglematch.com,Advertising
 HOST-SUFFIX,affiliates.mozy.com,Advertising
 HOST-SUFFIX,affiliates.myfax.com,Advertising
 HOST-SUFFIX,affiliates.purevpn.com,Advertising
@@ -13614,6 +13472,7 @@ HOST-SUFFIX,ahlothpsubmvk.website,Advertising
 HOST-SUFFIX,ahluipoxtr.ddp.fr,Advertising
 HOST-SUFFIX,ahm.135320.com,Advertising
 HOST-SUFFIX,ahmaqn.akiii.co.kr,Advertising
+HOST-SUFFIX,ahmetsablesshacked.cyou,Advertising
 HOST-SUFFIX,ahmjsgdscgzkp.online,Advertising
 HOST-SUFFIX,ahmyebqzknlpj.website,Advertising
 HOST-SUFFIX,ahnaf.nutrikobd.com,Advertising
@@ -13680,7 +13539,6 @@ HOST-SUFFIX,ai-sentiment.foundryco.app,Advertising
 HOST-SUFFIX,ai.bioon.com,Advertising
 HOST-SUFFIX,ai.digitalvaluetake.com,Advertising
 HOST-SUFFIX,ai.idg.se,Advertising
-HOST-SUFFIX,ai.kaishabaikyaku.com,Advertising
 HOST-SUFFIX,ai.m.taobao.com,Advertising
 HOST-SUFFIX,ai.mist.com,Advertising
 HOST-SUFFIX,ai.net.anwalt.de,Advertising
@@ -14757,7 +14615,6 @@ HOST-SUFFIX,alpha.titanshutters.com.au,Advertising
 HOST-SUFFIX,alpha.top1pro.expert,Advertising
 HOST-SUFFIX,alpha.tracedock.com,Advertising
 HOST-SUFFIX,alpha.yougcacademy.com,Advertising
-HOST-SUFFIX,alpha1trk.com,Advertising
 HOST-SUFFIX,alphaads.de,Advertising
 HOST-SUFFIX,alphabird.com,Advertising
 HOST-SUFFIX,alphachiropracticst.mywellnessoffer.com,Advertising
@@ -15196,6 +15053,7 @@ HOST-SUFFIX,amusedlamp.com,Advertising
 HOST-SUFFIX,amusedlotus.com,Advertising
 HOST-SUFFIX,amusedradish.com,Advertising
 HOST-SUFFIX,amusedrock.info,Advertising
+HOST-SUFFIX,amusedstone.com,Advertising
 HOST-SUFFIX,amuseulteriorpair.com,Advertising
 HOST-SUFFIX,amusingbase.com,Advertising
 HOST-SUFFIX,amusingbell.com,Advertising
@@ -15556,7 +15414,6 @@ HOST-SUFFIX,analytics.airindia.com,Advertising
 HOST-SUFFIX,analytics.airtm.com,Advertising
 HOST-SUFFIX,analytics.airtron.com,Advertising
 HOST-SUFFIX,analytics.aistropteam.com,Advertising
-HOST-SUFFIX,analytics.aita.gov.vn,Advertising
 HOST-SUFFIX,analytics.akademiaprogresja.pl,Advertising
 HOST-SUFFIX,analytics.akashawellness.co.uk,Advertising
 HOST-SUFFIX,analytics.aklamio.com,Advertising
@@ -16321,7 +16178,6 @@ HOST-SUFFIX,analytics.gtechgroup.it,Advertising
 HOST-SUFFIX,analytics.gtflixtv.com,Advertising
 HOST-SUFFIX,analytics.guestingforprofit.com,Advertising
 HOST-SUFFIX,analytics.gutzki-hamburg.de,Advertising
-HOST-SUFFIX,analytics.gvim.mobi,Advertising
 HOST-SUFFIX,analytics.gyalbraids.com,Advertising
 HOST-SUFFIX,analytics.hallmark.com,Advertising
 HOST-SUFFIX,analytics.hamamoto-logics.co.jp,Advertising
@@ -18328,6 +18184,7 @@ HOST-SUFFIX,antelope.hoap.dev,Advertising
 HOST-SUFFIX,antelope.journeyofanurse.com,Advertising
 HOST-SUFFIX,antelope.targetinternet.com,Advertising
 HOST-SUFFIX,antelope.u3a.com.au,Advertising
+HOST-SUFFIX,antelopebranch.com,Advertising
 HOST-SUFFIX,antelopespice.com,Advertising
 HOST-SUFFIX,antevenio.com,Advertising
 HOST-SUFFIX,antge.eternallightco.com,Advertising
@@ -18384,7 +18241,6 @@ HOST-SUFFIX,anun.comicsarmy.com,Advertising
 HOST-SUFFIX,anuransareg.click,Advertising
 HOST-SUFFIX,anuricridable.com,Advertising
 HOST-SUFFIX,anurygrovetensate.cyou,Advertising
-HOST-SUFFIX,anva.org.cn,Advertising
 HOST-SUFFIX,anvhe.natpat.com,Advertising
 HOST-SUFFIX,anvwwcwtnasco.website,Advertising
 HOST-SUFFIX,anwaoomjbxmdy.site,Advertising
@@ -20739,7 +20595,6 @@ HOST-SUFFIX,app.mycirclecare.com,Advertising
 HOST-SUFFIX,app.mylogoinc.com,Advertising
 HOST-SUFFIX,app.myrbhs.com.au,Advertising
 HOST-SUFFIX,app.mywaggle.com,Advertising
-HOST-SUFFIX,app.naga.com,Advertising
 HOST-SUFFIX,app.naked.insure,Advertising
 HOST-SUFFIX,app.nala.money,Advertising
 HOST-SUFFIX,app.nalogi.online,Advertising
@@ -21270,8 +21125,6 @@ HOST-SUFFIX,application.ricoh.fi,Advertising
 HOST-SUFFIX,application.ricoh.ie,Advertising
 HOST-SUFFIX,application.taleo.com,Advertising
 HOST-SUFFIX,applicationassistantpal.com,Advertising
-HOST-SUFFIX,applicationinsights.io,Advertising
-HOST-SUFFIX,applicationinsights.net,Advertising
 HOST-SUFFIX,applicationpremium70.club,Advertising
 HOST-SUFFIX,applicationsighgolden.com,Advertising
 HOST-SUFFIX,applierlignes.com,Advertising
@@ -21343,7 +21196,6 @@ HOST-SUFFIX,applog.yiche.com,Advertising
 HOST-SUFFIX,applog.zaycev.net,Advertising
 HOST-SUFFIX,applog.zijieapi.com,Advertising
 HOST-SUFFIX,applogapi.autohome.com.cn,Advertising
-HOST-SUFFIX,applogcdn.com,Advertising
 HOST-SUFFIX,applogs-v2.pixelfederation.com,Advertising
 HOST-SUFFIX,applogs.pixelfederation.com,Advertising
 HOST-SUFFIX,applovin.com,Advertising
@@ -21560,6 +21412,7 @@ HOST-SUFFIX,aqlazoctjwyqm.site,Advertising
 HOST-SUFFIX,aqle3.com,Advertising
 HOST-SUFFIX,aqlphayjxwevf.site,Advertising
 HOST-SUFFIX,aqlwabon.in,Advertising
+HOST-SUFFIX,aqmdbqrsvrhqlr.com,Advertising
 HOST-SUFFIX,aqml.org,Advertising
 HOST-SUFFIX,aqmmvgv.yellowleafhammocks.com,Advertising
 HOST-SUFFIX,aqmoxlhbkdvva.space,Advertising
@@ -21772,7 +21625,6 @@ HOST-SUFFIX,argus.umarbutler.com,Advertising
 HOST-SUFFIX,arhnpugivhra.in,Advertising
 HOST-SUFFIX,arhzq.victimadvocacycenter.com,Advertising
 HOST-SUFFIX,aria.inhaabit.com,Advertising
-HOST-SUFFIX,aria.ms,Advertising
 HOST-SUFFIX,ariaclean.com,Advertising
 HOST-SUFFIX,arian.arianperfumes.com,Advertising
 HOST-SUFFIX,aribank.info,Advertising
@@ -22274,13 +22126,10 @@ HOST-SUFFIX,asosub.org,Advertising
 HOST-SUFFIX,asp.ashesashes.org,Advertising
 HOST-SUFFIX,asp.brightmachine.uk,Advertising
 HOST-SUFFIX,asp.dimileeh.com,Advertising
-HOST-SUFFIX,asp.glasspp119.jp,Advertising
 HOST-SUFFIX,asp.goodpa.co.uk,Advertising
-HOST-SUFFIX,asp.hachipp119.com,Advertising
 HOST-SUFFIX,asp.rikkeekelund.com,Advertising
 HOST-SUFFIX,asp.russkiyseks.vip,Advertising
 HOST-SUFFIX,asp.sexmy.site,Advertising
-HOST-SUFFIX,asp.taishokunext.com,Advertising
 HOST-SUFFIX,aspa8.ozmall.co.jp,Advertising
 HOST-SUFFIX,aspectvalet.com,Advertising
 HOST-SUFFIX,aspenzenith.com,Advertising
@@ -23538,6 +23387,7 @@ HOST-SUFFIX,awept.com,Advertising
 HOST-SUFFIX,awesome-blocker.com,Advertising
 HOST-SUFFIX,awesomeclick.co.kr,Advertising
 HOST-SUFFIX,awesomedahlia.com,Advertising
+HOST-SUFFIX,awesomegarden.mobi,Advertising
 HOST-SUFFIX,awesomelytics.com,Advertising
 HOST-SUFFIX,awesomemusic.org,Advertising
 HOST-SUFFIX,awesomeoval.info,Advertising
@@ -23587,6 +23437,7 @@ HOST-SUFFIX,awprt.com,Advertising
 HOST-SUFFIX,awptjmp.com,Advertising
 HOST-SUFFIX,awptlpu.com,Advertising
 HOST-SUFFIX,awq9r1rnlu03tlhsszc1.minos.shop,Advertising
+HOST-SUFFIX,awqkmsqxifgbw.online,Advertising
 HOST-SUFFIX,awqmgvpbarmhyw.com,Advertising
 HOST-SUFFIX,awqtz.deqor.ai,Advertising
 HOST-SUFFIX,awrahstum.in,Advertising
@@ -23901,6 +23752,7 @@ HOST-SUFFIX,aynaenowglesp.online,Advertising
 HOST-SUFFIX,ayo.arredoitaliano.it,Advertising
 HOST-SUFFIX,ayon.impressofits.com,Advertising
 HOST-SUFFIX,ayooaocjysnpg.site,Advertising
+HOST-SUFFIX,ayoxvtripduvn.website,Advertising
 HOST-SUFFIX,ayparnarzt.com,Advertising
 HOST-SUFFIX,aypyhwfzvexlr.website,Advertising
 HOST-SUFFIX,ayqkfkajfwjar.website,Advertising
@@ -24975,7 +24827,6 @@ HOST-SUFFIX,barycentre98.com,Advertising
 HOST-SUFFIX,bas.boshi.tv,Advertising
 HOST-SUFFIX,basaltshelldog.com,Advertising
 HOST-SUFFIX,basculegybed.com,Advertising
-HOST-SUFFIX,base.api.my7v.com,Advertising
 HOST-SUFFIX,base.gastroweby.com,Advertising
 HOST-SUFFIX,base.pikkuna.fi,Advertising
 HOST-SUFFIX,base.vitalr.nl,Advertising
@@ -25572,7 +25423,6 @@ HOST-SUFFIX,beacon.shutterfly.com,Advertising
 HOST-SUFFIX,beacon.sina.com.cn,Advertising
 HOST-SUFFIX,beacon.skillable.com,Advertising
 HOST-SUFFIX,beacon.sojern.com,Advertising
-HOST-SUFFIX,beacon.statful.com,Advertising
 HOST-SUFFIX,beacon.tingyun.com,Advertising
 HOST-SUFFIX,beacon.toyota.co.jp,Advertising
 HOST-SUFFIX,beacon.tws.toyota.jp,Advertising
@@ -28478,6 +28328,7 @@ HOST-SUFFIX,boostlo.xyz,Advertising
 HOST-SUFFIX,boostog.net,Advertising
 HOST-SUFFIX,boostquery.com,Advertising
 HOST-SUFFIX,boothmythevergreen.com,Advertising
+HOST-SUFFIX,bootieslap.rest,Advertising
 HOST-SUFFIX,bootingunpickedusable.com,Advertising
 HOST-SUFFIX,bootsstation-reiherhals.de,Advertising
 HOST-SUFFIX,bootstraplugin.com,Advertising
@@ -29418,6 +29269,7 @@ HOST-SUFFIX,browbeatcaramelstole.com,Advertising
 HOST-SUFFIX,brown-cry.com,Advertising
 HOST-SUFFIX,brownboxgroup.com,Advertising
 HOST-SUFFIX,browndogmanor.com,Advertising
+HOST-SUFFIX,brownerrabfak.click,Advertising
 HOST-SUFFIX,brownies.bobbyseamoss.com,Advertising
 HOST-SUFFIX,brownmouse.net,Advertising
 HOST-SUFFIX,brownrealization.com,Advertising
@@ -30408,6 +30260,7 @@ HOST-SUFFIX,bws.schoonenberg.nl,Advertising
 HOST-SUFFIX,bwsafzyq.mosserawatches.com,Advertising
 HOST-SUFFIX,bwspqc.bloomonline.jp,Advertising
 HOST-SUFFIX,bwstatistics.sapoapps.vn,Advertising
+HOST-SUFFIX,bwtgaezvlmhpf.online,Advertising
 HOST-SUFFIX,bwtixtex.com,Advertising
 HOST-SUFFIX,bwtsrv.com,Advertising
 HOST-SUFFIX,bwtubspjogxsz.space,Advertising
@@ -30630,6 +30483,7 @@ HOST-SUFFIX,bzeofwfstrgb.com,Advertising
 HOST-SUFFIX,bzeospwyuungc.site,Advertising
 HOST-SUFFIX,bzfzlj.blackrouge.co.kr,Advertising
 HOST-SUFFIX,bzgmcqqfxd.com,Advertising
+HOST-SUFFIX,bzhifcxmumoog.website,Advertising
 HOST-SUFFIX,bzlhbajvnuatq.site,Advertising
 HOST-SUFFIX,bzlhpo.komamono-honpo.com,Advertising
 HOST-SUFFIX,bzlipe.felipebezerril.adv.br,Advertising
@@ -31171,7 +31025,6 @@ HOST-SUFFIX,cafe.empreendeday.com.br,Advertising
 HOST-SUFFIX,cafe.equilibraqueflui.com.br,Advertising
 HOST-SUFFIX,cafe.ethere.com.br,Advertising
 HOST-SUFFIX,cafe.foreverbrasilfbo.com.br,Advertising
-HOST-SUFFIX,cafe.github.com,Advertising
 HOST-SUFFIX,cafe.guiasexpertas.online,Advertising
 HOST-SUFFIX,cafe.lonardistribuidora.com.br,Advertising
 HOST-SUFFIX,cafe.pbfacas.com.br,Advertising
@@ -32738,7 +32591,6 @@ HOST-SUFFIX,catsnthing.com,Advertising
 HOST-SUFFIX,catsnthings.fun,Advertising
 HOST-SUFFIX,catsonictp.com,Advertising
 HOST-SUFFIX,catsthumb.com,Advertising
-HOST-SUFFIX,catsunrunjam.com,Advertising
 HOST-SUFFIX,catsys.jp,Advertising
 HOST-SUFFIX,cattailpectinselected.com,Advertising
 HOST-SUFFIX,cattell.loanzify.app,Advertising
@@ -33119,7 +32971,6 @@ HOST-SUFFIX,cdkbehymuftsh.site,Advertising
 HOST-SUFFIX,cdkiiioannygv.site,Advertising
 HOST-SUFFIX,cdkoiilqus.exasrv.com,Advertising
 HOST-SUFFIX,cdkrwpwgucgbq.site,Advertising
-HOST-SUFFIX,cdl.booksy.com,Advertising
 HOST-SUFFIX,cdl.lvsafe.io,Advertising
 HOST-SUFFIX,cdl2.booksy.com,Advertising
 HOST-SUFFIX,cdlcli.sortmund.pl,Advertising
@@ -33411,6 +33262,7 @@ HOST-SUFFIX,cdn.meno-me.co.nz,Advertising
 HOST-SUFFIX,cdn.meno-me.com,Advertising
 HOST-SUFFIX,cdn.mequoda.com,Advertising
 HOST-SUFFIX,cdn.mgln.ai,Advertising
+HOST-SUFFIX,cdn.mircheigeshoa.com,Advertising
 HOST-SUFFIX,cdn.moengage.com,Advertising
 HOST-SUFFIX,cdn.moji002.com,Advertising
 HOST-SUFFIX,cdn.monlabubu.ch,Advertising
@@ -33573,6 +33425,7 @@ HOST-SUFFIX,cdn.webdelivery.biz,Advertising
 HOST-SUFFIX,cdn.webpushr.com,Advertising
 HOST-SUFFIX,cdn.wenzhangba.cn,Advertising
 HOST-SUFFIX,cdn.wg.uproxx.com,Advertising
+HOST-SUFFIX,cdn.wootric.com,Advertising
 HOST-SUFFIX,cdn.wusum.com,Advertising
 HOST-SUFFIX,cdn.wuyou.ca,Advertising
 HOST-SUFFIX,cdn.wwfx.xyz,Advertising
@@ -33818,6 +33671,7 @@ HOST-SUFFIX,cejykuxaxatele.com,Advertising
 HOST-SUFFIX,cek.to,Advertising
 HOST-SUFFIX,cekornapred.org,Advertising
 HOST-SUFFIX,cekvhkqq.uitgeverij-deviant.nl,Advertising
+HOST-SUFFIX,celbxjpbbkkpk.site,Advertising
 HOST-SUFFIX,celeb-ads.com,Advertising
 HOST-SUFFIX,celeb-trending.com,Advertising
 HOST-SUFFIX,celebnewsuggestions.com,Advertising
@@ -33951,7 +33805,6 @@ HOST-SUFFIX,ceriumsamative.cfd,Advertising
 HOST-SUFFIX,cerohj.loccitane.ru,Advertising
 HOST-SUFFIX,cerrivvskghhs.space,Advertising
 HOST-SUFFIX,cerrnjumycmez.site,Advertising
-HOST-SUFFIX,cert.org.cn,Advertising
 HOST-SUFFIX,certainacorn.com,Advertising
 HOST-SUFFIX,certainbagel.com,Advertising
 HOST-SUFFIX,certainband.com,Advertising
@@ -33969,7 +33822,6 @@ HOST-SUFFIX,certifica.com,Advertising
 HOST-SUFFIX,certifiedwinners.info,Advertising
 HOST-SUFFIX,certifiedwinners.today,Advertising
 HOST-SUFFIX,certify.nasm.org,Advertising
-HOST-SUFFIX,certlab.org,Advertising
 HOST-SUFFIX,certona.net,Advertising
 HOST-SUFFIX,certycymeseither.cfd,Advertising
 HOST-SUFFIX,cervell.io,Advertising
@@ -34574,7 +34426,6 @@ HOST-SUFFIX,chimaneamman.cyou,Advertising
 HOST-SUFFIX,chimerawitney.cfd,Advertising
 HOST-SUFFIX,chimneycowyardanoints.cfd,Advertising
 HOST-SUFFIX,chimpanzee.designerdailyreport.com,Advertising
-HOST-SUFFIX,china-bestmind.com,Advertising
 HOST-SUFFIX,china-caa.org,Advertising
 HOST-SUFFIX,china.pikomart.com,Advertising
 HOST-SUFFIX,chinaciaf.org,Advertising
@@ -35167,7 +35018,6 @@ HOST-SUFFIX,cl-eu3.k5a.io,Advertising
 HOST-SUFFIX,cl-eu4.k5a.io,Advertising
 HOST-SUFFIX,cl-eu5.k5a.io,Advertising
 HOST-SUFFIX,cl-eu6.k5a.io,Advertising
-HOST-SUFFIX,cl-pbr.cxr.skeepers.io,Advertising
 HOST-SUFFIX,cl.becominghealthy.site,Advertising
 HOST-SUFFIX,cl.brainhealthvita.site,Advertising
 HOST-SUFFIX,cl.cabaulifestyle.com,Advertising
@@ -35660,7 +35510,6 @@ HOST-SUFFIX,click.reclips.ai,Advertising
 HOST-SUFFIX,click.redditmail.com,Advertising
 HOST-SUFFIX,click.redtrk.hotusnews.com,Advertising
 HOST-SUFFIX,click.rollouki.com,Advertising
-HOST-SUFFIX,click.rypr.ru,Advertising
 HOST-SUFFIX,click.scour.com,Advertising
 HOST-SUFFIX,click.signaturemarket.co,Advertising
 HOST-SUFFIX,click.silvercash.com,Advertising
@@ -35706,7 +35555,6 @@ HOST-SUFFIX,click2.hd.sohu.com,Advertising
 HOST-SUFFIX,click2freemoney.com,Advertising
 HOST-SUFFIX,click2sell.eu,Advertising
 HOST-SUFFIX,click360.io,Advertising
-HOST-SUFFIX,click360v2-ingest.azurewebsites.net,Advertising
 HOST-SUFFIX,click4assistance.co.uk,Advertising
 HOST-SUFFIX,clicka1.co.il,Advertising
 HOST-SUFFIX,clickable.com,Advertising
@@ -36031,7 +35879,6 @@ HOST-SUFFIX,clk.glam-print.com,Advertising
 HOST-SUFFIX,clk.goldensavingsradar.com,Advertising
 HOST-SUFFIX,clk.healthyallowancecard.com,Advertising
 HOST-SUFFIX,clk.healthyspineinstitute.org,Advertising
-HOST-SUFFIX,clk.ingage.jp,Advertising
 HOST-SUFFIX,clk.insuranceforcars.org,Advertising
 HOST-SUFFIX,clk.karyshacosmetics.com,Advertising
 HOST-SUFFIX,clk.liberty-e.com,Advertising
@@ -36052,7 +35899,6 @@ HOST-SUFFIX,clk1011.com,Advertising
 HOST-SUFFIX,clk1015.com,Advertising
 HOST-SUFFIX,clka.bondagevalley.cc,Advertising
 HOST-SUFFIX,clkads.com,Advertising
-HOST-SUFFIX,clkcv.biglobehikari-kaisen.com,Advertising
 HOST-SUFFIX,clkcv.livede55.com,Advertising
 HOST-SUFFIX,clkepd.com,Advertising
 HOST-SUFFIX,clkio.sacredherbs.in,Advertising
@@ -36278,7 +36124,6 @@ HOST-SUFFIX,cloudconf.fengkongcloud.com,Advertising
 HOST-SUFFIX,cloudcrown.com,Advertising
 HOST-SUFFIX,clouderrorreporting.googleapis.com,Advertising
 HOST-SUFFIX,cloudfilt.com,Advertising
-HOST-SUFFIX,cloudflareinsights-cn.com,Advertising
 HOST-SUFFIX,cloudflareinsights.com,Advertising
 HOST-SUFFIX,cloudflrcdn.com,Advertising
 HOST-SUFFIX,cloudfrale.com,Advertising
@@ -36535,7 +36380,6 @@ HOST-SUFFIX,cmp.tek.no,Advertising
 HOST-SUFFIX,cmp.vdfin.be,Advertising
 HOST-SUFFIX,cmp.volkswagen.be,Advertising
 HOST-SUFFIX,cmp2.channelpartner.de,Advertising
-HOST-SUFFIX,cmpassport.com,Advertising
 HOST-SUFFIX,cmpgns.net,Advertising
 HOST-SUFFIX,cmps.mt50ad.com,Advertising
 HOST-SUFFIX,cmptch.com,Advertising
@@ -36710,7 +36554,6 @@ HOST-SUFFIX,cnsy8lwlyv.com,Advertising
 HOST-SUFFIX,cnsyczlxqxwbo.space,Advertising
 HOST-SUFFIX,cnsynt.thirdlove.com,Advertising
 HOST-SUFFIX,cnt-jrs.com,Advertising
-HOST-SUFFIX,cnt.3dmy.net,Advertising
 HOST-SUFFIX,cnt.affiliate.fc2.com,Advertising
 HOST-SUFFIX,cnt.alawar.com,Advertising
 HOST-SUFFIX,cnt.hd21.com,Advertising
@@ -36744,7 +36587,6 @@ HOST-SUFFIX,cntsmkfxhorvt.site,Advertising
 HOST-SUFFIX,cntuv.countrystorecatalog.com,Advertising
 HOST-SUFFIX,cntxtfl.com,Advertising
 HOST-SUFFIX,cnuhkohusuwsn.online,Advertising
-HOST-SUFFIX,cnvd.org.cn,Advertising
 HOST-SUFFIX,cnvgv.silverbackgymwear.com,Advertising
 HOST-SUFFIX,cnvietcombank.com,Advertising
 HOST-SUFFIX,cnvlink.com,Advertising
@@ -39151,7 +38993,6 @@ HOST-SUFFIX,cosignstue.click,Advertising
 HOST-SUFFIX,cosilywambugu.com,Advertising
 HOST-SUFFIX,cosinsremorid.com,Advertising
 HOST-SUFFIX,cosiskkm.com,Advertising
-HOST-SUFFIX,cosme.caseepo.jp,Advertising
 HOST-SUFFIX,cosmeticscentre.uk.com,Advertising
 HOST-SUFFIX,cosmi.io,Advertising
 HOST-SUFFIX,cosmicsculptor.com,Advertising
@@ -39591,7 +39432,6 @@ HOST-SUFFIX,cp.carloespositoofficial.it,Advertising
 HOST-SUFFIX,cp.carshield.com,Advertising
 HOST-SUFFIX,cp.centre-premier.com,Advertising
 HOST-SUFFIX,cp.checkoutpromo.com,Advertising
-HOST-SUFFIX,cp.cp.twendee.jp,Advertising
 HOST-SUFFIX,cp.deltadentalwa.com,Advertising
 HOST-SUFFIX,cp.edl.co.kr,Advertising
 HOST-SUFFIX,cp.filext.com,Advertising
@@ -40677,7 +40517,6 @@ HOST-SUFFIX,csykvhl.com,Advertising
 HOST-SUFFIX,csymey.lustra-style.com.ua,Advertising
 HOST-SUFFIX,csymrm.24mx.fr,Advertising
 HOST-SUFFIX,csymyphcoxlbg.site,Advertising
-HOST-SUFFIX,csyqts.tmon.co.kr,Advertising
 HOST-SUFFIX,cszfsb.uniquefabric.ru,Advertising
 HOST-SUFFIX,cszlks.com,Advertising
 HOST-SUFFIX,cszz.ru,Advertising
@@ -41447,24 +41286,19 @@ HOST-SUFFIX,cv.2jikaikun.com,Advertising
 HOST-SUFFIX,cv.a-cial.com,Advertising
 HOST-SUFFIX,cv.a-hikkoshi.com,Advertising
 HOST-SUFFIX,cv.ag.cybersecurity-jp.com,Advertising
-HOST-SUFFIX,cv.agent-sana.com,Advertising
 HOST-SUFFIX,cv.aqua-style.jp,Advertising
 HOST-SUFFIX,cv.atelier-shark.com,Advertising
 HOST-SUFFIX,cv.b2b.subscription-store.com,Advertising
 HOST-SUFFIX,cv.bc-force.com,Advertising
 HOST-SUFFIX,cv.belta-shop.jp,Advertising
 HOST-SUFFIX,cv.betrading.jp,Advertising
-HOST-SUFFIX,cv.bikoshaen.com,Advertising
 HOST-SUFFIX,cv.bloomeelife.com,Advertising
-HOST-SUFFIX,cv.cante-gym.com,Advertising
 HOST-SUFFIX,cv.cart.naturath.jp,Advertising
 HOST-SUFFIX,cv.classmall.jp,Advertising
 HOST-SUFFIX,cv.codecamp.jp,Advertising
 HOST-SUFFIX,cv.colleize.com,Advertising
 HOST-SUFFIX,cv.cp-c21.com,Advertising
 HOST-SUFFIX,cv.denkichoice.jp,Advertising
-HOST-SUFFIX,cv.drive-hikari.net,Advertising
-HOST-SUFFIX,cv.e-tukline.jp,Advertising
 HOST-SUFFIX,cv.fire-bird.jp,Advertising
 HOST-SUFFIX,cv.fruitfulenglish.com,Advertising
 HOST-SUFFIX,cv.gas-choice.net,Advertising
@@ -41477,7 +41311,6 @@ HOST-SUFFIX,cv.homepage-seisaku.jp,Advertising
 HOST-SUFFIX,cv.ignis.coach,Advertising
 HOST-SUFFIX,cv.infield-sports.com,Advertising
 HOST-SUFFIX,cv.it-kyujin.jp,Advertising
-HOST-SUFFIX,cv.japan-curtain.jp,Advertising
 HOST-SUFFIX,cv.jidoumail.com,Advertising
 HOST-SUFFIX,cv.joggo.jp,Advertising
 HOST-SUFFIX,cv.just-size.net,Advertising
@@ -41486,10 +41319,7 @@ HOST-SUFFIX,cv.leakbabes.com,Advertising
 HOST-SUFFIX,cv.liability.jp,Advertising
 HOST-SUFFIX,cv.loca-site.com,Advertising
 HOST-SUFFIX,cv.mamaikuko.jp,Advertising
-HOST-SUFFIX,cv.masteraxis.com,Advertising
 HOST-SUFFIX,cv.meo.tryhatch.co.jp,Advertising
-HOST-SUFFIX,cv.michiuru.jp,Advertising
-HOST-SUFFIX,cv.moena-eatstyle.net,Advertising
 HOST-SUFFIX,cv.mupla-ab3.com,Advertising
 HOST-SUFFIX,cv.my-lancul.com,Advertising
 HOST-SUFFIX,cv.nell.life,Advertising
@@ -41498,7 +41328,6 @@ HOST-SUFFIX,cv.online.ysroad.co.jp,Advertising
 HOST-SUFFIX,cv.optimo-slb.com,Advertising
 HOST-SUFFIX,cv.qracian.com,Advertising
 HOST-SUFFIX,cv.quocard.jp,Advertising
-HOST-SUFFIX,cv.rakuten-hikari.net,Advertising
 HOST-SUFFIX,cv.re-shop.jp,Advertising
 HOST-SUFFIX,cv.ryoutuki-kyujin.com,Advertising
 HOST-SUFFIX,cv.shiryoku1.com,Advertising
@@ -41510,19 +41339,16 @@ HOST-SUFFIX,cv.taskar.online,Advertising
 HOST-SUFFIX,cv.tenjin.cc,Advertising
 HOST-SUFFIX,cv.theatreacademy.info,Advertising
 HOST-SUFFIX,cv.ticketpay.jp,Advertising
-HOST-SUFFIX,cv.tokyowork.jp,Advertising
 HOST-SUFFIX,cv.top-management.co.jp,Advertising
 HOST-SUFFIX,cv.ui-chiho.clinic,Advertising
 HOST-SUFFIX,cv.virtualoffice-resonance.jp,Advertising
 HOST-SUFFIX,cv.web-sana.com,Advertising
 HOST-SUFFIX,cv.willbefit.jp,Advertising
-HOST-SUFFIX,cv.wp-avenue.com,Advertising
 HOST-SUFFIX,cv.www.jobcareer.jp,Advertising
 HOST-SUFFIX,cv.www.risetokyo.jp,Advertising
 HOST-SUFFIX,cv.www.rokuzan.net,Advertising
 HOST-SUFFIX,cv.xn--bcktcvdzde3c.biz,Advertising
 HOST-SUFFIX,cv.xn--zbs202g.com,Advertising
-HOST-SUFFIX,cv.zephylrin-x.net,Advertising
 HOST-SUFFIX,cv1-ecf.workers.dev,Advertising
 HOST-SUFFIX,cv1.start-eo.jp,Advertising
 HOST-SUFFIX,cv1.stefany.co.jp,Advertising
@@ -41792,6 +41618,7 @@ HOST-SUFFIX,cyezszhm.pammys.com,Advertising
 HOST-SUFFIX,cyf9.destinia.cl,Advertising
 HOST-SUFFIX,cyfe.fr,Advertising
 HOST-SUFFIX,cyfrmlahj.com,Advertising
+HOST-SUFFIX,cyftrqjpzjpbb.space,Advertising
 HOST-SUFFIX,cyfyxkqvqfvfm.space,Advertising
 HOST-SUFFIX,cygalwwkhhimv.space,Advertising
 HOST-SUFFIX,cygdnxyjmwdrl.online,Advertising
@@ -41846,6 +41673,7 @@ HOST-SUFFIX,cytose.xyz,Advertising
 HOST-SUFFIX,cyu6bl939o.com,Advertising
 HOST-SUFFIX,cyudkx.panafoto.com,Advertising
 HOST-SUFFIX,cyummh.df-sportspecialist.it,Advertising
+HOST-SUFFIX,cyushvqqchgcl.space,Advertising
 HOST-SUFFIX,cyutuwsoxyjju.online,Advertising
 HOST-SUFFIX,cyvcz.am-autoparts.com,Advertising
 HOST-SUFFIX,cyvxfq.jennikayne.com,Advertising
@@ -43056,6 +42884,7 @@ HOST-SUFFIX,d1vrcwxei1aj0g.cloudfront.net,Advertising
 HOST-SUFFIX,d1vy7td57198sq.cloudfront.net,Advertising
 HOST-SUFFIX,d1w24oanovvxvg.cloudfront.net,Advertising
 HOST-SUFFIX,d1w5452x8p71hs.cloudfront.net,Advertising
+HOST-SUFFIX,d1w62cjqn.com,Advertising
 HOST-SUFFIX,d1w9uux77ifu8k.cloudfront.net,Advertising
 HOST-SUFFIX,d1wbjksx0xxdn3.cloudfront.net,Advertising
 HOST-SUFFIX,d1wc0ojltqk24g.cloudfront.net,Advertising
@@ -46988,7 +46817,6 @@ HOST-SUFFIX,data.areavip.realmadrid.es,Advertising
 HOST-SUFFIX,data.armadiorack24.it,Advertising
 HOST-SUFFIX,data.armariorack24.es,Advertising
 HOST-SUFFIX,data.armexdef.uk,Advertising
-HOST-SUFFIX,data.armexfort.uk,Advertising
 HOST-SUFFIX,data.ars-salutaris.se,Advertising
 HOST-SUFFIX,data.artangels.net,Advertising
 HOST-SUFFIX,data.articles.ringcentral.com,Advertising
@@ -49217,7 +49045,6 @@ HOST-SUFFIX,data.metrix.fitness,Advertising
 HOST-SUFFIX,data.meubelen-jonckheere.be,Advertising
 HOST-SUFFIX,data.mhb-blue.de,Advertising
 HOST-SUFFIX,data.micronordic.com,Advertising
-HOST-SUFFIX,data.microsoft.com,Advertising
 HOST-SUFFIX,data.migration-test5.int.cjmadobe.com,Advertising
 HOST-SUFFIX,data.migration-test7.int.cjmadobe.com,Advertising
 HOST-SUFFIX,data.militarykit.com,Advertising
@@ -49228,7 +49055,6 @@ HOST-SUFFIX,data.mindtree-apac-mkt.adobesandbox.com,Advertising
 HOST-SUFFIX,data.minhafase.com,Advertising
 HOST-SUFFIX,data.minhaskills.io,Advertising
 HOST-SUFFIX,data.ministeroturismo.dev.cjmadobe.com,Advertising
-HOST-SUFFIX,data.minute.ly,Advertising
 HOST-SUFFIX,data.miperiodicodigital.com,Advertising
 HOST-SUFFIX,data.miracle-maker.academy,Advertising
 HOST-SUFFIX,data.miraclonutrition.cz,Advertising
@@ -50774,7 +50600,6 @@ HOST-SUFFIX,datamaster.com.cn,Advertising
 HOST-SUFFIX,datamind.ru,Advertising
 HOST-SUFFIX,datanexus.sosdividas.com.br,Advertising
 HOST-SUFFIX,datanoticias.prisasd.com,Advertising
-HOST-SUFFIX,dataofpages.com,Advertising
 HOST-SUFFIX,dataone.flavorinthejar.com,Advertising
 HOST-SUFFIX,datapaccanst.com,Advertising
 HOST-SUFFIX,dataperforma.com,Advertising
@@ -51070,14 +50895,8 @@ HOST-SUFFIX,dbzhotfyrsqtu.online,Advertising
 HOST-SUFFIX,dbzpek.nike.com,Advertising
 HOST-SUFFIX,dbzwgmwxnqiiy.website,Advertising
 HOST-SUFFIX,dc-cdp.credit-agricole.it,Advertising
-HOST-SUFFIX,dc-conf-o.api.leiniao.com,Advertising
-HOST-SUFFIX,dc-conf-t.api.leiniao.com,Advertising
-HOST-SUFFIX,dc-o.api.leiniao.com,Advertising
 HOST-SUFFIX,dc-storm.com,Advertising
-HOST-SUFFIX,dc-t.api.leiniao.com,Advertising
 HOST-SUFFIX,dc-tag.jp,Advertising
-HOST-SUFFIX,dc-uo.api.leiniao.com,Advertising
-HOST-SUFFIX,dc-ut.api.leiniao.com,Advertising
 HOST-SUFFIX,dc.5.p2l.info,Advertising
 HOST-SUFFIX,dc.adamvitalhospital.com,Advertising
 HOST-SUFFIX,dc.allianz-vertrieb.de,Advertising
@@ -51688,7 +51507,6 @@ HOST-SUFFIX,deeplink.tytod.com,Advertising
 HOST-SUFFIX,deeplink.wagr.ai,Advertising
 HOST-SUFFIX,deeplink.wbnc.99array.com,Advertising
 HOST-SUFFIX,deeplink.winespectator.com,Advertising
-HOST-SUFFIX,deeplink.xeropan.com,Advertising
 HOST-SUFFIX,deeplinkdev.upoker.net,Advertising
 HOST-SUFFIX,deeplinks.amex.dynamify.com,Advertising
 HOST-SUFFIX,deeplinks.breaz.dynamify.com,Advertising
@@ -52379,6 +52197,7 @@ HOST-SUFFIX,dew9ckzjyt2gn.cloudfront.net,Advertising
 HOST-SUFFIX,dewaxeyrir.cfd,Advertising
 HOST-SUFFIX,dewdroplagoon.com,Advertising
 HOST-SUFFIX,dewermedidii.qpon,Advertising
+HOST-SUFFIX,dewiapyzhggkk.site,Advertising
 HOST-SUFFIX,dewierwurley.cyou,Advertising
 HOST-SUFFIX,dewinci.fr,Advertising
 HOST-SUFFIX,dewtrymayhems.qpon,Advertising
@@ -52705,6 +52524,7 @@ HOST-SUFFIX,dhrhzii89gpwo.cloudfront.net,Advertising
 HOST-SUFFIX,dhrjqllxdotrf.space,Advertising
 HOST-SUFFIX,dhrubo.dhrubomart.bd,Advertising
 HOST-SUFFIX,dhrubo.dhrubomart.com,Advertising
+HOST-SUFFIX,dhrxpituxtsiu.online,Advertising
 HOST-SUFFIX,dhrzn.risefestival.com,Advertising
 HOST-SUFFIX,dhsjpz.bugaboo.com,Advertising
 HOST-SUFFIX,dhstr.hirschsprung.dk,Advertising
@@ -57836,7 +57656,6 @@ HOST-SUFFIX,ec.thredup.com,Advertising
 HOST-SUFFIX,ec.walkme.com,Advertising
 HOST-SUFFIX,ec.yachtisabela.com,Advertising
 HOST-SUFFIX,ec00t7oue1.com,Advertising
-HOST-SUFFIX,ec0bcbbb77.f908e9726e.com,Advertising
 HOST-SUFFIX,ec0d919893.com,Advertising
 HOST-SUFFIX,ec114.boutiqueantinuisibles.fr,Advertising
 HOST-SUFFIX,ec114.goedoporde.nl,Advertising
@@ -57895,6 +57714,7 @@ HOST-SUFFIX,ecidatasettlement.e.epiqnotification.com,Advertising
 HOST-SUFFIX,ecircle-ag.com,Advertising
 HOST-SUFFIX,ecirque.fr,Advertising
 HOST-SUFFIX,ecishh.info,Advertising
+HOST-SUFFIX,ecjhcywutefkn.site,Advertising
 HOST-SUFFIX,ecjhgxpqqpuzu.website,Advertising
 HOST-SUFFIX,ecjrzisfqedcu.space,Advertising
 HOST-SUFFIX,ecjsot.aosom.es,Advertising
@@ -60010,7 +59830,6 @@ HOST-SUFFIX,emails.tlc.com,Advertising
 HOST-SUFFIX,emails.travelchannel.com,Advertising
 HOST-SUFFIX,emails.verishop.com,Advertising
 HOST-SUFFIX,emails.watchown.tv,Advertising
-HOST-SUFFIX,emailsnow.info,Advertising
 HOST-SUFFIX,emamz.sunstrucktm.com,Advertising
 HOST-SUFFIX,emanateswellyunci.cfd,Advertising
 HOST-SUFFIX,emarbox.com,Advertising
@@ -61739,6 +61558,8 @@ HOST-SUFFIX,eu-adcenter.net,Advertising
 HOST-SUFFIX,eu-cdn.kgm-motors.co.uk,Advertising
 HOST-SUFFIX,eu-global-online.com,Advertising
 HOST-SUFFIX,eu-global.com,Advertising
+HOST-SUFFIX,eu-mobile.events.data.microsoft.com,Advertising
+HOST-SUFFIX,eu-office.events.data.microsoft.com,Advertising
 HOST-SUFFIX,eu-onrt-stsdk.vivoglobal.com,Advertising
 HOST-SUFFIX,eu-ort-stsdk.vivoglobal.com,Advertising
 HOST-SUFFIX,eu-stsdk.vivoglobal.com,Advertising
@@ -62858,6 +62679,7 @@ HOST-SUFFIX,excidekombu.com,Advertising
 HOST-SUFFIX,excitableminor.com,Advertising
 HOST-SUFFIX,excitead.com,Advertising
 HOST-SUFFIX,excitedazalea.com,Advertising
+HOST-SUFFIX,excitedcanoe.com,Advertising
 HOST-SUFFIX,excitedgleamingrefrigerate.com,Advertising
 HOST-SUFFIX,excitedlyhowlinch.com,Advertising
 HOST-SUFFIX,excitementeverybody.com,Advertising
@@ -63547,6 +63369,7 @@ HOST-SUFFIX,f8d24e6505.com,Advertising
 HOST-SUFFIX,f8gei4t89vvo84g3hu6toe.cfd,Advertising
 HOST-SUFFIX,f8phvntohv.tpetry.me,Advertising
 HOST-SUFFIX,f8uwo9ikbk2coh.cfd,Advertising
+HOST-SUFFIX,f908e9726e.com,Advertising
 HOST-SUFFIX,f921e4caa3.com,Advertising
 HOST-SUFFIX,f925caf3.eulerian.io,Advertising
 HOST-SUFFIX,f928.pandasuite.io,Advertising
@@ -63870,7 +63693,6 @@ HOST-SUFFIX,fanyi100.com.cn,Advertising
 HOST-SUFFIX,fanza.cc,Advertising
 HOST-SUFFIX,fanza.ftbucket.info,Advertising
 HOST-SUFFIX,fanza.yoshiclub.xyz,Advertising
-HOST-SUFFIX,fanzha.org.cn,Advertising
 HOST-SUFFIX,fanzhuang.net.cn,Advertising
 HOST-SUFFIX,faobdrpumevmc.website,Advertising
 HOST-SUFFIX,faocncakdnsao.site,Advertising
@@ -65044,7 +64866,6 @@ HOST-SUFFIX,fhrpqp.futfanatics.com.br,Advertising
 HOST-SUFFIX,fhscq.arneclo.com,Advertising
 HOST-SUFFIX,fhsgntrgjtioc.online,Advertising
 HOST-SUFFIX,fhslwakwmubsi.space,Advertising
-HOST-SUFFIX,fhss.com.cn,Advertising
 HOST-SUFFIX,fhsy5atr.xyz,Advertising
 HOST-SUFFIX,fhtmpftopdrllm.com,Advertising
 HOST-SUFFIX,fhu1vzay.xyz,Advertising
@@ -65111,6 +64932,7 @@ HOST-SUFFIX,fido-team.com,Advertising
 HOST-SUFFIX,fido.xhamster.com,Advertising
 HOST-SUFFIX,fidri.hireagogetter.com,Advertising
 HOST-SUFFIX,fidslkezbxudw.site,Advertising
+HOST-SUFFIX,fidsreef.com,Advertising
 HOST-SUFFIX,fie.alldent-zahnzentrum-dresden.de,Advertising
 HOST-SUFFIX,fieldconfig.com,Advertising
 HOST-SUFFIX,fieldtinypirate.com,Advertising
@@ -66043,6 +65865,7 @@ HOST-SUFFIX,fjtpqjyqhmepm.online,Advertising
 HOST-SUFFIX,fjtvobmsspten.online,Advertising
 HOST-SUFFIX,fjuccm.uktsc.com,Advertising
 HOST-SUFFIX,fjucj.livora.co,Advertising
+HOST-SUFFIX,fjvhwuttkphdj.site,Advertising
 HOST-SUFFIX,fjvmj.dilettoso.com,Advertising
 HOST-SUFFIX,fjwdygativowy.space,Advertising
 HOST-SUFFIX,fjxadi.maxi-pieces-50.fr,Advertising
@@ -66092,6 +65915,7 @@ HOST-SUFFIX,fkofc.dealeradmindirect.com,Advertising
 HOST-SUFFIX,fkohxtufsvffz.online,Advertising
 HOST-SUFFIX,fkpfgfjmbtacq.space,Advertising
 HOST-SUFFIX,fkpukywshsnob.space,Advertising
+HOST-SUFFIX,fkpyzrwoeveqe.online,Advertising
 HOST-SUFFIX,fkqfsenwhfhge.online,Advertising
 HOST-SUFFIX,fkqgtiebqzxaf.website,Advertising
 HOST-SUFFIX,fkqklnhkzmkmz.site,Advertising
@@ -67468,6 +67292,7 @@ HOST-SUFFIX,fposfzmqexyzw.online,Advertising
 HOST-SUFFIX,fpozepoxngmmn.site,Advertising
 HOST-SUFFIX,fppbin.arbowinkel.nl,Advertising
 HOST-SUFFIX,fpptmv.mrmarvis.co.uk,Advertising
+HOST-SUFFIX,fpqaaktkssgst.site,Advertising
 HOST-SUFFIX,fpqdhexikoire.online,Advertising
 HOST-SUFFIX,fpqguhajcermv.website,Advertising
 HOST-SUFFIX,fpqjvy.cosmeticsnow.com,Advertising
@@ -67499,7 +67324,6 @@ HOST-SUFFIX,fpt.commerce.adobe.com,Advertising
 HOST-SUFFIX,fpt.inxinternational.com,Advertising
 HOST-SUFFIX,fpt.justwood.dk,Advertising
 HOST-SUFFIX,fpt.kitchn.dk,Advertising
-HOST-SUFFIX,fpt.microsoft.com,Advertising
 HOST-SUFFIX,fpt.simplychocolate.dk,Advertising
 HOST-SUFFIX,fpt.simplychocolatecph.com,Advertising
 HOST-SUFFIX,fpt.simplychocolatecph.de,Advertising
@@ -67635,6 +67459,7 @@ HOST-SUFFIX,fraelaputback.com,Advertising
 HOST-SUFFIX,fraenumchaine.cyou,Advertising
 HOST-SUFFIX,fraesem.qpon,Advertising
 HOST-SUFFIX,fragrance.poshfragrance.shop,Advertising
+HOST-SUFFIX,fragrance96.com,Advertising
 HOST-SUFFIX,fragranceguardtrim.com,Advertising
 HOST-SUFFIX,fragrancenemesisprovolone.com,Advertising
 HOST-SUFFIX,fragrantanger.com,Advertising
@@ -67883,6 +67708,7 @@ HOST-SUFFIX,fresh.wonkybox.nz,Advertising
 HOST-SUFFIX,fresh8.co,Advertising
 HOST-SUFFIX,freshalpaca.com,Advertising
 HOST-SUFFIX,freshatl.azurewebsites.net,Advertising
+HOST-SUFFIX,freshcheese.mobi,Advertising
 HOST-SUFFIX,freshcheese.pro,Advertising
 HOST-SUFFIX,freshcoffee.info,Advertising
 HOST-SUFFIX,freshcoffee.pro,Advertising
@@ -68248,6 +68074,7 @@ HOST-SUFFIX,ftysya.aboutyou.de,Advertising
 HOST-SUFFIX,ftytib.sharebatake.com,Advertising
 HOST-SUFFIX,ftzblwbirevog.website,Advertising
 HOST-SUFFIX,ftzets.silkfred.com,Advertising
+HOST-SUFFIX,ftzfvbeopiwoi.site,Advertising
 HOST-SUFFIX,ftzgeyzkhae.com,Advertising
 HOST-SUFFIX,fu.golikeus.net,Advertising
 HOST-SUFFIX,fu.oc263j1v4i76i9l.cyou,Advertising
@@ -68670,6 +68497,7 @@ HOST-SUFFIX,fwuztm.sanarsaude.com,Advertising
 HOST-SUFFIX,fwvduofolpzzj.site,Advertising
 HOST-SUFFIX,fwvniroflozwd.website,Advertising
 HOST-SUFFIX,fwvonuigotkft.space,Advertising
+HOST-SUFFIX,fwvwikashzkyc.space,Advertising
 HOST-SUFFIX,fwvzx907rr.com,Advertising
 HOST-SUFFIX,fwwuqayxtvoii.site,Advertising
 HOST-SUFFIX,fwwznzzkzzhwo.website,Advertising
@@ -69739,6 +69567,7 @@ HOST-SUFFIX,gbf77po03m.com,Advertising
 HOST-SUFFIX,gbfhww.princesseboutique.com,Advertising
 HOST-SUFFIX,gbfkb.ktmroofs.com,Advertising
 HOST-SUFFIX,gbfty.gopoly.com,Advertising
+HOST-SUFFIX,gbgcxytrsatza.space,Advertising
 HOST-SUFFIX,gbgpaffsfayqz.site,Advertising
 HOST-SUFFIX,gbgr.hedgy-heckenpflanzen.ch,Advertising
 HOST-SUFFIX,gbguqrbokfdlz.space,Advertising
@@ -71462,6 +71291,7 @@ HOST-SUFFIX,gkbfrss.geekbuying.com,Advertising
 HOST-SUFFIX,gkbhuss.geekbuying.com,Advertising
 HOST-SUFFIX,gkbusss.geekbuying.com,Advertising
 HOST-SUFFIX,gkc5gh8wg7mve6zyp87nxb6p.cfd,Advertising
+HOST-SUFFIX,gkcjqhhdgkcee.site,Advertising
 HOST-SUFFIX,gkcmok.superx.co.kr,Advertising
 HOST-SUFFIX,gkcqyo.aquazzura.com,Advertising
 HOST-SUFFIX,gkdfqaetgjufu.site,Advertising
@@ -72682,6 +72512,7 @@ HOST-SUFFIX,go.palpita.net,Advertising
 HOST-SUFFIX,go.pamerchiropractic.com,Advertising
 HOST-SUFFIX,go.panda-click.com,Advertising
 HOST-SUFFIX,go.panda.sa,Advertising
+HOST-SUFFIX,go.pardot.com,Advertising
 HOST-SUFFIX,go.parents.mingle.com,Advertising
 HOST-SUFFIX,go.pasternack.com,Advertising
 HOST-SUFFIX,go.paze.com,Advertising
@@ -73137,14 +72968,12 @@ HOST-SUFFIX,goat.cx,Advertising
 HOST-SUFFIX,goat.dabric.xyz,Advertising
 HOST-SUFFIX,goat.dheinemann.com,Advertising
 HOST-SUFFIX,goat.fpmelb.org,Advertising
-HOST-SUFFIX,goat.hepicgamerz.com,Advertising
 HOST-SUFFIX,goat.invisibledragonltd.com,Advertising
 HOST-SUFFIX,goat.kunalslab.com,Advertising
 HOST-SUFFIX,goat.lymedocs.com,Advertising
 HOST-SUFFIX,goat.nallebeorn.se,Advertising
 HOST-SUFFIX,goat.neverhill.net,Advertising
 HOST-SUFFIX,goat.nhimmeo.cf,Advertising
-HOST-SUFFIX,goat.skeetstats.xyz,Advertising
 HOST-SUFFIX,goat.tailspace.net,Advertising
 HOST-SUFFIX,goat.tenseventyseven.xyz,Advertising
 HOST-SUFFIX,goat.twoistoomany.com,Advertising
@@ -80427,7 +80256,6 @@ HOST-SUFFIX,guibareffed.cfd,Advertising
 HOST-SUFFIX,guibspunk.cyou,Advertising
 HOST-SUFFIX,guid.tpns.sgp.tencent.com,Advertising
 HOST-SUFFIX,guidance.choosemylo.com,Advertising
-HOST-SUFFIX,guide-acs.taobao.com,Advertising
 HOST-SUFFIX,guide2poker.com,Advertising
 HOST-SUFFIX,guidecent.com,Advertising
 HOST-SUFFIX,guidehub.lol,Advertising
@@ -81165,7 +80993,6 @@ HOST-SUFFIX,haiduckrustics.rest,Advertising
 HOST-SUFFIX,haidukdallansert.cyou,Advertising
 HOST-SUFFIX,haikarerate.qpon,Advertising
 HOST-SUFFIX,haikusoap.com,Advertising
-HOST-SUFFIX,hailiangyun.cn,Advertising
 HOST-SUFFIX,hailiixvvazmt.site,Advertising
 HOST-SUFFIX,hailofficemeasure.com,Advertising
 HOST-SUFFIX,hainailoggy.com,Advertising
@@ -82124,7 +81951,6 @@ HOST-SUFFIX,hehewow.com,Advertising
 HOST-SUFFIX,hehfphznjarkd.online,Advertising
 HOST-SUFFIX,hehsnanmlquyx.space,Advertising
 HOST-SUFFIX,hehzekyxfhrkw.space,Advertising
-HOST-SUFFIX,hei-tong.com,Advertising
 HOST-SUFFIX,heidy.makeup,Advertising
 HOST-SUFFIX,heikumcocker.com,Advertising
 HOST-SUFFIX,heiledembiid.cyou,Advertising
@@ -82678,6 +82504,7 @@ HOST-SUFFIX,hhyasfwivol.in,Advertising
 HOST-SUFFIX,hhzkzyskjyqja.online,Advertising
 HOST-SUFFIX,hhznb.habrokathletics.com,Advertising
 HOST-SUFFIX,hhztfzqnmduga.space,Advertising
+HOST-SUFFIX,hhzvgrexqbzhry.com,Advertising
 HOST-SUFFIX,hi-go.shop,Advertising
 HOST-SUFFIX,hi.5.p2l.info,Advertising
 HOST-SUFFIX,hi.b8yvq45cv8x9oho9czqe51u6kv3q.cyou,Advertising
@@ -82721,7 +82548,6 @@ HOST-SUFFIX,hickory27.top,Advertising
 HOST-SUFFIX,hickykacharinatural.cyou,Advertising
 HOST-SUFFIX,hicnwrwfphkyz.website,Advertising
 HOST-SUFFIX,hiconversion.com,Advertising
-HOST-SUFFIX,hicore-auth.com,Advertising
 HOST-SUFFIX,hicrqskneechm.website,Advertising
 HOST-SUFFIX,hid24.com,Advertising
 HOST-SUFFIX,hidblnahtgbid.site,Advertising
@@ -82839,7 +82665,6 @@ HOST-SUFFIX,hilton.data.adobedc.net,Advertising
 HOST-SUFFIX,himalla-ss.olladeals.com,Advertising
 HOST-SUFFIX,himediads.com,Advertising
 HOST-SUFFIX,himicrosoft.com,Advertising
-HOST-SUFFIX,himindtech.com,Advertising
 HOST-SUFFIX,himosteg.xyz,Advertising
 HOST-SUFFIX,himum.trymagicbox.com,Advertising
 HOST-SUFFIX,hincedyigppqw.online,Advertising
@@ -83490,6 +83315,7 @@ HOST-SUFFIX,hodrefers.com,Advertising
 HOST-SUFFIX,hoebchzyhnrqy.space,Advertising
 HOST-SUFFIX,hoeinstitutionbye.com,Advertising
 HOST-SUFFIX,hoeishbniy.icu,Advertising
+HOST-SUFFIX,hoeishbniy.top,Advertising
 HOST-SUFFIX,hoelikeissuers.rest,Advertising
 HOST-SUFFIX,hoerenjs.b-cdn.net,Advertising
 HOST-SUFFIX,hoeshinkc.com,Advertising
@@ -83723,7 +83549,6 @@ HOST-SUFFIX,hordingasks.com,Advertising
 HOST-SUFFIX,hordinginfidel.rest,Advertising
 HOST-SUFFIX,horizon-track.globo.com,Advertising
 HOST-SUFFIX,horizon.globo.com,Advertising
-HOST-SUFFIX,horizoneurope.ukri.org,Advertising
 HOST-SUFFIX,horizontallypolluteembroider.com,Advertising
 HOST-SUFFIX,horizontallyresearchpolar.com,Advertising
 HOST-SUFFIX,horkeydeepish.click,Advertising
@@ -84659,6 +84484,7 @@ HOST-SUFFIX,hullinghyponym.com,Advertising
 HOST-SUFFIX,hulloedunregal.cfd,Advertising
 HOST-SUFFIX,hulverdrownds.click,Advertising
 HOST-SUFFIX,hulvertaluks.cyou,Advertising
+HOST-SUFFIX,hulxvruvkwcvu.site,Advertising
 HOST-SUFFIX,humanclick.com,Advertising
 HOST-SUFFIX,humanz.com,Advertising
 HOST-SUFFIX,humaun.optionxyz.com,Advertising
@@ -85007,7 +84833,6 @@ HOST-SUFFIX,hydra.alibaba.com,Advertising
 HOST-SUFFIX,hydraconcept.com,Advertising
 HOST-SUFFIX,hydramedia.com,Advertising
 HOST-SUFFIX,hydridspassage.qpon,Advertising
-HOST-SUFFIX,hydro-ma-proxy.akamaized.net,Advertising
 HOST-SUFFIX,hydrocarbon77.top,Advertising
 HOST-SUFFIX,hydrocodone-buy-online.blogspot.com,Advertising
 HOST-SUFFIX,hydrocodone.shengen.ru,Advertising
@@ -85199,7 +85024,6 @@ HOST-SUFFIX,hzypeiepdzlie.online,Advertising
 HOST-SUFFIX,hzzba.holeymoley.com,Advertising
 HOST-SUFFIX,hzzycu.captainhooks.co.kr,Advertising
 HOST-SUFFIX,hzzyhl.jobs.ch,Advertising
-HOST-SUFFIX,i-bestmind.com,Advertising
 HOST-SUFFIX,i-cmg-amlg-prod.appspot.com,Advertising
 HOST-SUFFIX,i-dev.villa.ge,Advertising
 HOST-SUFFIX,i-goda.shop,Advertising
@@ -85262,7 +85086,6 @@ HOST-SUFFIX,i.play.vividpicks.com,Advertising
 HOST-SUFFIX,i.poker2u.app,Advertising
 HOST-SUFFIX,i.pokerbros.net,Advertising
 HOST-SUFFIX,i.pokernews.com,Advertising
-HOST-SUFFIX,i.posthog.com,Advertising
 HOST-SUFFIX,i.qqgvlmik5xr9jtbior1m6h743l8ur5clpvvejqv.cyou,Advertising
 HOST-SUFFIX,i.raise.me,Advertising
 HOST-SUFFIX,i.replit.com,Advertising
@@ -85371,7 +85194,6 @@ HOST-SUFFIX,i9evkutlo1v1ezi88gfiqpc.cfd,Advertising
 HOST-SUFFIX,i9fle6ul2jmjcp29.cfd,Advertising
 HOST-SUFFIX,i9oyj14fq.com,Advertising
 HOST-SUFFIX,i9pyfcl6ouoljr.rest,Advertising
-HOST-SUFFIX,ia-dmp.com,Advertising
 HOST-SUFFIX,ia.5.p2l.info,Advertising
 HOST-SUFFIX,ia.ekstrabladet.dk,Advertising
 HOST-SUFFIX,ia.iinfo.cz,Advertising
@@ -85456,6 +85278,7 @@ HOST-SUFFIX,iarwhrkocyeku.site,Advertising
 HOST-SUFFIX,iarxfhusvjjfn.online,Advertising
 HOST-SUFFIX,iasbetaffiliates.com,Advertising
 HOST-SUFFIX,iasparing.cyou,Advertising
+HOST-SUFFIX,iasrxfmga.click,Advertising
 HOST-SUFFIX,iastrology.net,Advertising
 HOST-SUFFIX,iasveslyhtcir.site,Advertising
 HOST-SUFFIX,iatnhdrzpqrwv.online,Advertising
@@ -85696,7 +85519,6 @@ HOST-SUFFIX,icptrack.com,Advertising
 HOST-SUFFIX,icqdtgqukhtkb.site,Advertising
 HOST-SUFFIX,icqpgnbeifefi.website,Advertising
 HOST-SUFFIX,icrcworld.com,Advertising
-HOST-SUFFIX,ics-cert.org.cn,Advertising
 HOST-SUFFIX,icsavwuhhpwey.com,Advertising
 HOST-SUFFIX,icshmvzreesxi.website,Advertising
 HOST-SUFFIX,icsocthifkbge.online,Advertising
@@ -85965,9 +85787,6 @@ HOST-SUFFIX,ifawj9hvvl.com,Advertising
 HOST-SUFFIX,ifb33zuqc.com,Advertising
 HOST-SUFFIX,ifbmqi.dental-worker.com,Advertising
 HOST-SUFFIX,ifcartbwtzzwb.online,Advertising
-HOST-SUFFIX,ifcert.cn,Advertising
-HOST-SUFFIX,ifcert.com,Advertising
-HOST-SUFFIX,ifcert.org.cn,Advertising
 HOST-SUFFIX,ifcgh.lifestride.com,Advertising
 HOST-SUFFIX,ifcrnftxsbobg.online,Advertising
 HOST-SUFFIX,ifcscyvopxxbl.space,Advertising
@@ -87634,7 +87453,6 @@ HOST-SUFFIX,in-page-push.net,Advertising
 HOST-SUFFIX,in-pvuv.liangchenmei.com,Advertising
 HOST-SUFFIX,in-weather.com,Advertising
 HOST-SUFFIX,in.5.p2l.info,Advertising
-HOST-SUFFIX,in.applicationinsights.azure.com,Advertising
 HOST-SUFFIX,in.brilliant.org,Advertising
 HOST-SUFFIX,in.cuebiq.com,Advertising
 HOST-SUFFIX,in.fuckhardclips.com,Advertising
@@ -89322,6 +89140,7 @@ HOST-SUFFIX,insaoke-sacombank.com,Advertising
 HOST-SUFFIX,insatibivhwin.space,Advertising
 HOST-SUFFIX,inscribenaiveavoid.com,Advertising
 HOST-SUFFIX,inscriptionduchessbooks.com,Advertising
+HOST-SUFFIX,inseamknappedretaped.cfd,Advertising
 HOST-SUFFIX,insectmacros.com,Advertising
 HOST-SUFFIX,insectseasick.com,Advertising
 HOST-SUFFIX,insecure-brief.com,Advertising
@@ -89793,8 +89612,6 @@ HOST-SUFFIX,intern.oc-hairsystems.com,Advertising
 HOST-SUFFIX,intern.oc-womenshair.com,Advertising
 HOST-SUFFIX,internal-analytics.odoo.com,Advertising
 HOST-SUFFIX,internal-api.tbllreg.com,Advertising
-HOST-SUFFIX,internal-e.posthog.com,Advertising
-HOST-SUFFIX,internal-t.posthog.com,Advertising
 HOST-SUFFIX,internal.3m.com,Advertising
 HOST-SUFFIX,internal.adtalem.com,Advertising
 HOST-SUFFIX,internal.cofrim.com.br,Advertising
@@ -90183,7 +90000,6 @@ HOST-SUFFIX,ipcatch.com,Advertising
 HOST-SUFFIX,ipcc.vnpt.com.vn,Advertising
 HOST-SUFFIX,ipcd-ts.optimizate.com,Advertising
 HOST-SUFFIX,ipcfgw.pieces.com,Advertising
-HOST-SUFFIX,ipcheck.blogsys.jp,Advertising
 HOST-SUFFIX,ipclt.pleasershoes.com,Advertising
 HOST-SUFFIX,ipcount.net,Advertising
 HOST-SUFFIX,ipcounter.de,Advertising
@@ -90384,6 +90200,7 @@ HOST-SUFFIX,iqtest365.online,Advertising
 HOST-SUFFIX,iqtxpquo.seacastle.se,Advertising
 HOST-SUFFIX,iquafmthmludb.website,Advertising
 HOST-SUFFIX,iquirc.motionrc.com,Advertising
+HOST-SUFFIX,iqupakqypijgk.space,Advertising
 HOST-SUFFIX,iquvwcjntyfiw.site,Advertising
 HOST-SUFFIX,iqvhap.globalrose.com,Advertising
 HOST-SUFFIX,iqvjv.dillards.com,Advertising
@@ -91331,6 +91148,7 @@ HOST-SUFFIX,j8x5pmpwvcekv1w32mtp.rest,Advertising
 HOST-SUFFIX,j9.oz75ubxn4j6bq5tpgquyh1uc.cyou,Advertising
 HOST-SUFFIX,j927.statnews.com,Advertising
 HOST-SUFFIX,j93557g.com,Advertising
+HOST-SUFFIX,j95zoxihzc8hyrz.rest,Advertising
 HOST-SUFFIX,j98bl7jrcx5pz6rxv.cfd,Advertising
 HOST-SUFFIX,j9qz1ekpqtr9l59iq6iw6q.cfd,Advertising
 HOST-SUFFIX,ja-jp-a8.etudehouse.com,Advertising
@@ -91434,7 +91252,6 @@ HOST-SUFFIX,jamesamas.com,Advertising
 HOST-SUFFIX,jamexport.com,Advertising
 HOST-SUFFIX,jamony.xyz,Advertising
 HOST-SUFFIX,jampredestination.com,Advertising
-HOST-SUFFIX,jams.wiki,Advertising
 HOST-SUFFIX,jamsalon.com,Advertising
 HOST-SUFFIX,jamshidgytrash.rest,Advertising
 HOST-SUFFIX,janapaoozoid.cyou,Advertising
@@ -92764,6 +92581,7 @@ HOST-SUFFIX,jogkvi.majisports.com,Advertising
 HOST-SUFFIX,jogtestdrive.jeep.com,Advertising
 HOST-SUFFIX,jogylc.primalkitchen.com,Advertising
 HOST-SUFFIX,johannes.voith.com,Advertising
+HOST-SUFFIX,johannkoskaramu.cfd,Advertising
 HOST-SUFFIX,johdmaiovefmu.online,Advertising
 HOST-SUFFIX,johduqncmymvy.website,Advertising
 HOST-SUFFIX,johfzlcuzlzve.site,Advertising
@@ -92844,7 +92662,6 @@ HOST-SUFFIX,join.stratfor.com,Advertising
 HOST-SUFFIX,join.stuypend.com,Advertising
 HOST-SUFFIX,join.talker.network,Advertising
 HOST-SUFFIX,join.thekrishi.com,Advertising
-HOST-SUFFIX,join.tlon.io,Advertising
 HOST-SUFFIX,join.travelxp.com,Advertising
 HOST-SUFFIX,join.vibely.io,Advertising
 HOST-SUFFIX,join.vtail.co,Advertising
@@ -93213,6 +93030,7 @@ HOST-SUFFIX,jraum.highereducation.shop,Advertising
 HOST-SUFFIX,jrclick.jd.com,Advertising
 HOST-SUFFIX,jrcmlyfezriii.online,Advertising
 HOST-SUFFIX,jrconttxvpmsz.com,Advertising
+HOST-SUFFIX,jrcrdxpgaoqqq.space,Advertising
 HOST-SUFFIX,jrdxhaom.nveda.in,Advertising
 HOST-SUFFIX,jreiep.flamingoslife.com,Advertising
 HOST-SUFFIX,jreomcxavh.in,Advertising
@@ -94938,6 +94756,7 @@ HOST-SUFFIX,keygenwin.com,Advertising
 HOST-SUFFIX,keyhamates.com,Advertising
 HOST-SUFFIX,keyholedingy.com,Advertising
 HOST-SUFFIX,keyingcrueler.com,Advertising
+HOST-SUFFIX,keylesskeratol.rest,Advertising
 HOST-SUFFIX,keymetric.net,Advertising
 HOST-SUFFIX,keymono.net,Advertising
 HOST-SUFFIX,keyrun.cn,Advertising
@@ -95922,6 +95741,7 @@ HOST-SUFFIX,knfssst.knifestock.sk,Advertising
 HOST-SUFFIX,knga.kekanaturals.co.uk,Advertising
 HOST-SUFFIX,kngkxk.around101.com,Advertising
 HOST-SUFFIX,kngnfobo.wyldaway.de,Advertising
+HOST-SUFFIX,knguhcokhxpum.space,Advertising
 HOST-SUFFIX,knhccb.revivalanimal.com,Advertising
 HOST-SUFFIX,knhtqq.tpmn.kr,Advertising
 HOST-SUFFIX,knibdwdnrpupa.site,Advertising
@@ -97324,6 +97144,7 @@ HOST-SUFFIX,l7bcsnwc7nzr3uo.icu,Advertising
 HOST-SUFFIX,l7n5uc7at.com,Advertising
 HOST-SUFFIX,l7vbcj59r8ztxe.cfd,Advertising
 HOST-SUFFIX,l7xk21bftn2imgt.rest,Advertising
+HOST-SUFFIX,l83ag8vxw.com,Advertising
 HOST-SUFFIX,l855he4291rkrngfp63ul.cfd,Advertising
 HOST-SUFFIX,l8opsdgim.com,Advertising
 HOST-SUFFIX,l8rbwdji18.com,Advertising
@@ -98030,6 +97851,7 @@ HOST-SUFFIX,lbqoewlxbeydk.site,Advertising
 HOST-SUFFIX,lbr3rnhge.com,Advertising
 HOST-SUFFIX,lbrlp.mojosportswearcompany.com,Advertising
 HOST-SUFFIX,lbrmdbmwglyon.site,Advertising
+HOST-SUFFIX,lbrqpgwtxwwbu.space,Advertising
 HOST-SUFFIX,lbrsg.freepeople.com,Advertising
 HOST-SUFFIX,lbrtry.com,Advertising
 HOST-SUFFIX,lbsdj.tatebytm.com,Advertising
@@ -100376,7 +100198,6 @@ HOST-SUFFIX,links.teladoc.com,Advertising
 HOST-SUFFIX,links.thedyrt.com,Advertising
 HOST-SUFFIX,links.theinfatuation.com,Advertising
 HOST-SUFFIX,links.thephoenix.org,Advertising
-HOST-SUFFIX,links.thriveglobal.com,Advertising
 HOST-SUFFIX,links.tlc.com,Advertising
 HOST-SUFFIX,links.travelchannel.com,Advertising
 HOST-SUFFIX,links.tribe.fitness,Advertising
@@ -100671,6 +100492,7 @@ HOST-SUFFIX,ljbqfyfrafzla.space,Advertising
 HOST-SUFFIX,ljcns.casadiluce.ca,Advertising
 HOST-SUFFIX,ljcokxyweiqjc.site,Advertising
 HOST-SUFFIX,ljcpq.melissaanddoug.com,Advertising
+HOST-SUFFIX,ljdeqyapvotjo.online,Advertising
 HOST-SUFFIX,ljduh.nutriskin.co,Advertising
 HOST-SUFFIX,ljeczfbxwvthy.space,Advertising
 HOST-SUFFIX,ljevv.dermeleve.com,Advertising
@@ -101052,6 +100874,7 @@ HOST-SUFFIX,lnhsjob.com,Advertising
 HOST-SUFFIX,lnislr.artistshot.com,Advertising
 HOST-SUFFIX,lniuaurnyvixo.online,Advertising
 HOST-SUFFIX,lnjdyh.mydawa.com,Advertising
+HOST-SUFFIX,lnjexxhmgpuvs.online,Advertising
 HOST-SUFFIX,lnjiwo.manzara.sk,Advertising
 HOST-SUFFIX,lnjor.bjjsociety.net,Advertising
 HOST-SUFFIX,lnjsko.scrubbingtons.com,Advertising
@@ -108301,7 +108124,6 @@ HOST-SUFFIX,log.getadblock.com,Advertising
 HOST-SUFFIX,log.giacngo.vn,Advertising
 HOST-SUFFIX,log.giaoduc.net.vn,Advertising
 HOST-SUFFIX,log.giaoducthoidai.vn,Advertising
-HOST-SUFFIX,log.go.com,Advertising
 HOST-SUFFIX,log.gobankingrates.com,Advertising
 HOST-SUFFIX,log.gomlab.com,Advertising
 HOST-SUFFIX,log.goodnovel.com,Advertising
@@ -108360,7 +108182,6 @@ HOST-SUFFIX,log.ngaynay.vn,Advertising
 HOST-SUFFIX,log.nguoimuanha.vn,Advertising
 HOST-SUFFIX,log.nhandan.vn,Advertising
 HOST-SUFFIX,log.nhipcaudautu.vn,Advertising
-HOST-SUFFIX,log.nordot.jp,Advertising
 HOST-SUFFIX,log.nuomi.com,Advertising
 HOST-SUFFIX,log.oceanzz.xyz,Advertising
 HOST-SUFFIX,log.ohou.se,Advertising
@@ -108481,6 +108302,7 @@ HOST-SUFFIX,log002.commutil.kr,Advertising
 HOST-SUFFIX,log1.17173.com,Advertising
 HOST-SUFFIX,log1.24liveplus.com,Advertising
 HOST-SUFFIX,log1.apkomega.com,Advertising
+HOST-SUFFIX,log1.cmpassport.com,Advertising
 HOST-SUFFIX,log1.perfectworldgames.com,Advertising
 HOST-SUFFIX,log1.pwsdk.com,Advertising
 HOST-SUFFIX,log1.wanmei.com,Advertising
@@ -108536,7 +108358,6 @@ HOST-SUFFIX,logg9r.io,Advertising
 HOST-SUFFIX,logger-test.mno.link,Advertising
 HOST-SUFFIX,logger.applovefrom.com,Advertising
 HOST-SUFFIX,logger.baofeng.com,Advertising
-HOST-SUFFIX,logger.bzu.kr,Advertising
 HOST-SUFFIX,logger.co.kr,Advertising
 HOST-SUFFIX,logger.dailymotion.com,Advertising
 HOST-SUFFIX,logger.eigene.io,Advertising
@@ -108914,7 +108735,6 @@ HOST-SUFFIX,loomingdulbertpolony.cfd,Advertising
 HOST-SUFFIX,loon.analogjoe.com,Advertising
 HOST-SUFFIX,loon.davidalindahl.com,Advertising
 HOST-SUFFIX,loon.jrmyfranck.com,Advertising
-HOST-SUFFIX,loongteam.com,Advertising
 HOST-SUFFIX,loop.bengali-sex-video.com,Advertising
 HOST-SUFFIX,loop.movebeyond.com.au,Advertising
 HOST-SUFFIX,loopaautomate.com,Advertising
@@ -110198,6 +110018,7 @@ HOST-SUFFIX,lwnmgacf.bump-enabling-research.org,Advertising
 HOST-SUFFIX,lwnpj.youngla.com,Advertising
 HOST-SUFFIX,lwoffilapu.com,Advertising
 HOST-SUFFIX,lwonclbench.com,Advertising
+HOST-SUFFIX,lwoxhsmcfknev.online,Advertising
 HOST-SUFFIX,lwoxtlpudauka.site,Advertising
 HOST-SUFFIX,lwozzk.legacy.com,Advertising
 HOST-SUFFIX,lwpyptqrdgxdr.space,Advertising
@@ -110581,7 +110402,6 @@ HOST-SUFFIX,m.mywd.com,Advertising
 HOST-SUFFIX,m.natural.ai,Advertising
 HOST-SUFFIX,m.navi.com,Advertising
 HOST-SUFFIX,m.nbm65.com,Advertising
-HOST-SUFFIX,m.nc313wwmv2z816r5h2.cfd,Advertising
 HOST-SUFFIX,m.nealsyardremedies.ca,Advertising
 HOST-SUFFIX,m.nxtgn.us,Advertising
 HOST-SUFFIX,m.olympia.it,Advertising
@@ -113109,6 +112929,7 @@ HOST-SUFFIX,marketing.smartrg.com,Advertising
 HOST-SUFFIX,marketing.smartvault.com,Advertising
 HOST-SUFFIX,marketing.smithcarson.com,Advertising
 HOST-SUFFIX,marketing.soberlink.com,Advertising
+HOST-SUFFIX,marketing.socialbakers.com,Advertising
 HOST-SUFFIX,marketing.softwaresecure.com,Advertising
 HOST-SUFFIX,marketing.soha.io,Advertising
 HOST-SUFFIX,marketing.sojern.com,Advertising
@@ -116224,6 +116045,7 @@ HOST-SUFFIX,mbdlog.iqiyi.com,Advertising
 HOST-SUFFIX,mbeiax.lojarafarillo.com.br,Advertising
 HOST-SUFFIX,mbelia.underarmour.co.uk,Advertising
 HOST-SUFFIX,mbeoxt.perfumesclub.pt,Advertising
+HOST-SUFFIX,mbfhnidwvllysy.com,Advertising
 HOST-SUFFIX,mbfic-plus.com,Advertising
 HOST-SUFFIX,mbfkd.patricianashdesigns.com,Advertising
 HOST-SUFFIX,mbfn-fic.com,Advertising
@@ -116737,6 +116559,7 @@ HOST-SUFFIX,meander29.top,Advertising
 HOST-SUFFIX,meander32.com,Advertising
 HOST-SUFFIX,meaninglessaptly.com,Advertising
 HOST-SUFFIX,meanlytics.com,Advertising
+HOST-SUFFIX,meansfrisklespeels.cyou,Advertising
 HOST-SUFFIX,meantimenourishclothes.com,Advertising
 HOST-SUFFIX,meanwhilecalculateconsistent.com,Advertising
 HOST-SUFFIX,meanwhilelest.com,Advertising
@@ -118830,7 +118653,6 @@ HOST-SUFFIX,metrics.css.ch,Advertising
 HOST-SUFFIX,metrics.csu.edu.au,Advertising
 HOST-SUFFIX,metrics.ctshirts.com,Advertising
 HOST-SUFFIX,metrics.ctv.ca,Advertising
-HOST-SUFFIX,metrics.ctvdigital.net,Advertising
 HOST-SUFFIX,metrics.cua.com.au,Advertising
 HOST-SUFFIX,metrics.cuj.com,Advertising
 HOST-SUFFIX,metrics.cujloan.com,Advertising
@@ -120865,7 +120687,6 @@ HOST-SUFFIX,metrics.stgeorge.com.au,Advertising
 HOST-SUFFIX,metrics.stockhead.com.au,Advertising
 HOST-SUFFIX,metrics.store.irobot.com,Advertising
 HOST-SUFFIX,metrics.strategiccoach.com,Advertising
-HOST-SUFFIX,metrics.streaks.jp,Advertising
 HOST-SUFFIX,metrics.stretchmode.co,Advertising
 HOST-SUFFIX,metrics.striderite.com,Advertising
 HOST-SUFFIX,metrics.strokeawareness.com,Advertising
@@ -122174,7 +121995,6 @@ HOST-SUFFIX,mirandaguhr.rest,Advertising
 HOST-SUFFIX,mirando.de,Advertising
 HOST-SUFFIX,miravay.org,Advertising
 HOST-SUFFIX,miraz.mtbazzar.com,Advertising
-HOST-SUFFIX,mircheigeshoa.com,Advertising
 HOST-SUFFIX,mireapnvztyru.website,Advertising
 HOST-SUFFIX,mirec.ubmmexico.com,Advertising
 HOST-SUFFIX,mirhhzkosfqzh.website,Advertising
@@ -123680,7 +123500,6 @@ HOST-SUFFIX,morordermal.com,Advertising
 HOST-SUFFIX,morozovnya.link,Advertising
 HOST-SUFFIX,morphosreboot.rest,Advertising
 HOST-SUFFIX,morroslegato.click,Advertising
-HOST-SUFFIX,mors22.com,Advertising
 HOST-SUFFIX,morsn.repwearfitness.com,Advertising
 HOST-SUFFIX,morswkjmekhht.space,Advertising
 HOST-SUFFIX,mortgage-rates.now-cash.com,Advertising
@@ -124209,6 +124028,7 @@ HOST-SUFFIX,msbfhd.com,Advertising
 HOST-SUFFIX,msboul.gruenwelt.de,Advertising
 HOST-SUFFIX,msbzoz.gonguilsa.com,Advertising
 HOST-SUFFIX,msclick2.kuwo.cn,Advertising
+HOST-SUFFIX,msclqlpexeoll.space,Advertising
 HOST-SUFFIX,mscorkmjoxgwu.site,Advertising
 HOST-SUFFIX,msd.arenapixel.com.br,Advertising
 HOST-SUFFIX,msd.boutiqueconstrutora.app,Advertising
@@ -125007,6 +124827,7 @@ HOST-SUFFIX,mwhjmncborxmg.website,Advertising
 HOST-SUFFIX,mwi.luciaruiz.site,Advertising
 HOST-SUFFIX,mwiocaumywnwx.online,Advertising
 HOST-SUFFIX,mwiynfejuiwyv.space,Advertising
+HOST-SUFFIX,mwjfofhgckgrg.online,Advertising
 HOST-SUFFIX,mwjm.ejro4hzkmjcw1zj9p.cfd,Advertising
 HOST-SUFFIX,mwjnirzamspps.space,Advertising
 HOST-SUFFIX,mwkljcqfgyvmw.site,Advertising
@@ -126317,6 +126138,7 @@ HOST-SUFFIX,naxnet.or.jp,Advertising
 HOST-SUFFIX,naxos.lastampausa.com,Advertising
 HOST-SUFFIX,naxqhla.com,Advertising
 HOST-SUFFIX,naya.hightouchshop.com,Advertising
+HOST-SUFFIX,nayaiuzgxgirt.space,Advertising
 HOST-SUFFIX,nayaritshows.cyou,Advertising
 HOST-SUFFIX,nayeem.knsbizlab.com,Advertising
 HOST-SUFFIX,naytev.com,Advertising
@@ -126426,6 +126248,7 @@ HOST-SUFFIX,nc.newcyclereablp.com.br,Advertising
 HOST-SUFFIX,nc0.co,Advertising
 HOST-SUFFIX,nc004x.corp.youdao.com,Advertising
 HOST-SUFFIX,nc045x.corp.youdao.com,Advertising
+HOST-SUFFIX,nc313wwmv2z816r5h2.cfd,Advertising
 HOST-SUFFIX,ncafiparstwyw.space,Advertising
 HOST-SUFFIX,ncagwiubkrzij.space,Advertising
 HOST-SUFFIX,ncathpezbtokb.space,Advertising
@@ -128655,6 +128478,7 @@ HOST-SUFFIX,nostalgicknot.com,Advertising
 HOST-SUFFIX,nostalgicneed.com,Advertising
 HOST-SUFFIX,nostrilswallpaper.com,Advertising
 HOST-SUFFIX,nostrumclayed.cfd,Advertising
+HOST-SUFFIX,nostrumsnoozy.rest,Advertising
 HOST-SUFFIX,noswgsfpprsyh.online,Advertising
 HOST-SUFFIX,notabl8.com,Advertising
 HOST-SUFFIX,notableapple.com,Advertising
@@ -129556,6 +129380,7 @@ HOST-SUFFIX,nuvuhhjuqiuat.site,Advertising
 HOST-SUFFIX,nuwkpoivmddho.online,Advertising
 HOST-SUFFIX,nuwlgkoejgirn.online,Advertising
 HOST-SUFFIX,nuwnvjcqknklq.space,Advertising
+HOST-SUFFIX,nuwonwlrowm.in,Advertising
 HOST-SUFFIX,nuwoxw.incanto.eu,Advertising
 HOST-SUFFIX,nuwsufagfxt.in,Advertising
 HOST-SUFFIX,nuxmih.kamada.co.jp,Advertising
@@ -129920,6 +129745,7 @@ HOST-SUFFIX,nzexaxmpiqu.in,Advertising
 HOST-SUFFIX,nzezezqjwortv.website,Advertising
 HOST-SUFFIX,nzfbv.topline.com,Advertising
 HOST-SUFFIX,nzfhttwighvmr.online,Advertising
+HOST-SUFFIX,nzfqwyqnjxmik.site,Advertising
 HOST-SUFFIX,nzgtquhbfvhnp.site,Advertising
 HOST-SUFFIX,nzhgy.farrow-ball.com,Advertising
 HOST-SUFFIX,nzhmyq.beiam.co,Advertising
@@ -130254,6 +130080,7 @@ HOST-SUFFIX,oavgofyxwyryj.online,Advertising
 HOST-SUFFIX,oavqowdsenguy.online,Advertising
 HOST-SUFFIX,oavsgdmtbealk.website,Advertising
 HOST-SUFFIX,oavyctdvbrlpz.space,Advertising
+HOST-SUFFIX,oawlxdgjusakn.space,Advertising
 HOST-SUFFIX,oawzql.pursuefitness.co.uk,Advertising
 HOST-SUFFIX,oayagpeemifgu.online,Advertising
 HOST-SUFFIX,oayxuyvcihpqa.site,Advertising
@@ -134316,6 +134143,7 @@ HOST-SUFFIX,p6jz26hyq9m6wr466w4961.cfd,Advertising
 HOST-SUFFIX,p6kw8oizo.com,Advertising
 HOST-SUFFIX,p6n0g0ia.xyz,Advertising
 HOST-SUFFIX,p6p5.ej8ngv9zu2x7vb56bq.cyou,Advertising
+HOST-SUFFIX,p6p5ux6ki.com,Advertising
 HOST-SUFFIX,p6q6qpze3f.com,Advertising
 HOST-SUFFIX,p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd,Advertising
 HOST-SUFFIX,p6w5tqi4.rhqjre576jfjl1.cyou,Advertising
@@ -134953,7 +134781,6 @@ HOST-SUFFIX,pardesikhanumstovies.cyou,Advertising
 HOST-SUFFIX,pardigayer.cfd,Advertising
 HOST-SUFFIX,pardko.pricerunner.com,Advertising
 HOST-SUFFIX,pardonsslaking.cfd,Advertising
-HOST-SUFFIX,pardot.com,Advertising
 HOST-SUFFIX,parenenvine.cfd,Advertising
 HOST-SUFFIX,parentapp.byjus.com,Advertising
 HOST-SUFFIX,parentcomae.com,Advertising
@@ -135887,7 +135714,6 @@ HOST-SUFFIX,payments.americanexpress.co.uk,Advertising
 HOST-SUFFIX,paymentslink.dropp.cc,Advertising
 HOST-SUFFIX,payon-rutienmat5.com,Advertising
 HOST-SUFFIX,payon-ruttiennhanh5.com,Advertising
-HOST-SUFFIX,paypalbeacon.com,Advertising
 HOST-SUFFIX,payperpost.com,Advertising
 HOST-SUFFIX,payplintelverify3.site,Advertising
 HOST-SUFFIX,paypopup.com,Advertising
@@ -136501,6 +136327,7 @@ HOST-SUFFIX,perfectalmond.mobi,Advertising
 HOST-SUFFIX,perfectalto.com,Advertising
 HOST-SUFFIX,perfectaudience.com,Advertising
 HOST-SUFFIX,perfectfetch.com,Advertising
+HOST-SUFFIX,perfectlark.pro,Advertising
 HOST-SUFFIX,perfectmarket.com,Advertising
 HOST-SUFFIX,perfectmeten.doublelucky7game.de,Advertising
 HOST-SUFFIX,perfectmeten.doublelucky7game.nl,Advertising
@@ -137334,6 +137161,7 @@ HOST-SUFFIX,pijsrixbgcqqe.site,Advertising
 HOST-SUFFIX,pik.ad-zahnzentrum-dortmund.de,Advertising
 HOST-SUFFIX,pikbni.zoopers.pl,Advertising
 HOST-SUFFIX,pikeletherbletlard.cfd,Advertising
+HOST-SUFFIX,pikeletvaunts.com,Advertising
 HOST-SUFFIX,pikeshyenia.com,Advertising
 HOST-SUFFIX,pikleimbalms.com,Advertising
 HOST-SUFFIX,pikleluxe.com,Advertising
@@ -137447,6 +137275,7 @@ HOST-SUFFIX,pinkedanoxic.com,Advertising
 HOST-SUFFIX,pinklabel.com,Advertising
 HOST-SUFFIX,pinklion.io,Advertising
 HOST-SUFFIX,pinklycasinet.cyou,Advertising
+HOST-SUFFIX,pinkslalolative.cyou,Advertising
 HOST-SUFFIX,pinkyplayground.org,Advertising
 HOST-SUFFIX,pinlcfmlbeiev.site,Advertising
 HOST-SUFFIX,pinnetdor.cfd,Advertising
@@ -137536,6 +137365,7 @@ HOST-SUFFIX,piranhaclavolapewing.cfd,Advertising
 HOST-SUFFIX,pirateclan-alternate.kano.link,Advertising
 HOST-SUFFIX,pirateclan.kano.link,Advertising
 HOST-SUFFIX,pirategailycauldron.com,Advertising
+HOST-SUFFIX,piratekarma.com,Advertising
 HOST-SUFFIX,piratepc.net,Advertising
 HOST-SUFFIX,piratespc.net,Advertising
 HOST-SUFFIX,pircsytemxrht.space,Advertising
@@ -138294,7 +138124,6 @@ HOST-SUFFIX,plausible.f1laps.com,Advertising
 HOST-SUFFIX,plausible.factly.in,Advertising
 HOST-SUFFIX,plausible.fanfindernetwork.com,Advertising
 HOST-SUFFIX,plausible.featherflow.com,Advertising
-HOST-SUFFIX,plausible.flamekiller.org,Advertising
 HOST-SUFFIX,plausible.flowcv.io,Advertising
 HOST-SUFFIX,plausible.fradinhos.eu,Advertising
 HOST-SUFFIX,plausible.g-man.cc,Advertising
@@ -139872,7 +139701,6 @@ HOST-SUFFIX,predataclient.b-cdn.net,Advertising
 HOST-SUFFIX,predatorvernonforefather.com,Advertising
 HOST-SUFFIX,predestinationicebergpredicament.com,Advertising
 HOST-SUFFIX,predestineshack.com,Advertising
-HOST-SUFFIX,predic.io,Advertising
 HOST-SUFFIX,predicta.net,Advertising
 HOST-SUFFIX,predictad.com,Advertising
 HOST-SUFFIX,predictioncustom.com,Advertising
@@ -140638,7 +140466,6 @@ HOST-SUFFIX,proflashdata.com,Advertising
 HOST-SUFFIX,profnaivelyepulo.cfd,Advertising
 HOST-SUFFIX,profoundshaken.com,Advertising
 HOST-SUFFIX,profpteibpnqf.online,Advertising
-HOST-SUFFIX,proftrafficcounter.com,Advertising
 HOST-SUFFIX,profuse-wind.pro,Advertising
 HOST-SUFFIX,profusesupport.com,Advertising
 HOST-SUFFIX,progenybanquet.com,Advertising
@@ -141478,6 +141305,7 @@ HOST-SUFFIX,pufsxzwxam.com,Advertising
 HOST-SUFFIX,pufted.com,Advertising
 HOST-SUFFIX,pugbozkfpaoqh.online,Advertising
 HOST-SUFFIX,pugmarktagua.com,Advertising
+HOST-SUFFIX,pugreedrachma.click,Advertising
 HOST-SUFFIX,pugspress.com,Advertising
 HOST-SUFFIX,pugvm.durangoboots.com,Advertising
 HOST-SUFFIX,pugzutzi.com,Advertising
@@ -141881,7 +141709,6 @@ HOST-SUFFIX,pushtorm.net,Advertising
 HOST-SUFFIX,pushtrack.co,Advertising
 HOST-SUFFIX,pushtupanama.click,Advertising
 HOST-SUFFIX,pushub.net,Advertising
-HOST-SUFFIX,pushvisit.xyz,Advertising
 HOST-SUFFIX,pushwelcome.com,Advertising
 HOST-SUFFIX,pushy.ai,Advertising
 HOST-SUFFIX,pushyimmaculateinestimable.com,Advertising
@@ -142298,6 +142125,7 @@ HOST-SUFFIX,pzvbzsyayzqya.com,Advertising
 HOST-SUFFIX,pzvipx.jollyroom.dk,Advertising
 HOST-SUFFIX,pzvzx.cleanerpeptides.com,Advertising
 HOST-SUFFIX,pzxgsxgucrjuo.site,Advertising
+HOST-SUFFIX,pzxgxgpmeeitk.space,Advertising
 HOST-SUFFIX,pzxhyp.aeropostale.com,Advertising
 HOST-SUFFIX,pzxswuzjtfrqy.site,Advertising
 HOST-SUFFIX,pzyqwiojtd.in,Advertising
@@ -142343,7 +142171,6 @@ HOST-SUFFIX,q2i8kd5n.de,Advertising
 HOST-SUFFIX,q2pqohfbnvvvig7yf6phgvky17rqeqbf9qv3mt.cfd,Advertising
 HOST-SUFFIX,q2tqrsh02.com,Advertising
 HOST-SUFFIX,q31cwh.5l7kmfxje2933jb8pi1x1cz.cyou,Advertising
-HOST-SUFFIX,q359zeglcpjih2i.77l81wtfpj2wuj.cfd,Advertising
 HOST-SUFFIX,q35g17z5yvicu7.cfd,Advertising
 HOST-SUFFIX,q3b8j7.uthqnrwntwqxg8h8h1wgx5b.cyou,Advertising
 HOST-SUFFIX,q4.mesconnettori.it,Advertising
@@ -143283,8 +143110,6 @@ HOST-SUFFIX,qmoqruden.com,Advertising
 HOST-SUFFIX,qmoyfh.xcite.com.sa,Advertising
 HOST-SUFFIX,qmqmv.jacksonandperkins.com,Advertising
 HOST-SUFFIX,qmrhu.iheartraves.com,Advertising
-HOST-SUFFIX,qms-report-o.api.leiniao.com,Advertising
-HOST-SUFFIX,qms-report-t.api.leiniao.com,Advertising
 HOST-SUFFIX,qmswagnknctcv.online,Advertising
 HOST-SUFFIX,qmtjvq.kuoni.ch,Advertising
 HOST-SUFFIX,qmtmzhkwieuwi.website,Advertising
@@ -144199,6 +144024,7 @@ HOST-SUFFIX,quotient68.com,Advertising
 HOST-SUFFIX,quotient75.com,Advertising
 HOST-SUFFIX,qupatrick.click,Advertising
 HOST-SUFFIX,qupbkhnlqgw5vyti5.cfd,Advertising
+HOST-SUFFIX,qupclkzkfopgd.site,Advertising
 HOST-SUFFIX,qupnxsdvarzew.site,Advertising
 HOST-SUFFIX,quqowzakf.in,Advertising
 HOST-SUFFIX,qurtibenzolsosamine.cyou,Advertising
@@ -144726,7 +144552,6 @@ HOST-SUFFIX,ra.rockcontent.com,Advertising
 HOST-SUFFIX,ra0mpyy93.com,Advertising
 HOST-SUFFIX,ra1.xyz,Advertising
 HOST-SUFFIX,ra10.xyz,Advertising
-HOST-SUFFIX,raac33.net,Advertising
 HOST-SUFFIX,raaixzphxdfwko.com,Advertising
 HOST-SUFFIX,rabbetget.cfd,Advertising
 HOST-SUFFIX,rabbit.donald.cat,Advertising
@@ -145138,6 +144963,7 @@ HOST-SUFFIX,raw.vidyard.com,Advertising
 HOST-SUFFIX,rawasy.com,Advertising
 HOST-SUFFIX,rawbonebrim.cyou,Advertising
 HOST-SUFFIX,rawforcecooperation.com,Advertising
+HOST-SUFFIX,rawhideamputee.com,Advertising
 HOST-SUFFIX,rawoxhct.in,Advertising
 HOST-SUFFIX,raxesmutsje.click,Advertising
 HOST-SUFFIX,raxjzvenhzxqd.online,Advertising
@@ -146101,6 +145927,7 @@ HOST-SUFFIX,reg42.stape.dev,Advertising
 HOST-SUFFIX,regardingfourteenth.com,Advertising
 HOST-SUFFIX,regardlived.com,Advertising
 HOST-SUFFIX,regclassboard.com,Advertising
+HOST-SUFFIX,regearveteran.click,Advertising
 HOST-SUFFIX,regenergize.com,Advertising
 HOST-SUFFIX,regentbeleve.cyou,Advertising
 HOST-SUFFIX,regexmail.com,Advertising
@@ -146342,6 +146169,7 @@ HOST-SUFFIX,reliablecherry.com,Advertising
 HOST-SUFFIX,reliablecounter.com,Advertising
 HOST-SUFFIX,reliablecrown.com,Advertising
 HOST-SUFFIX,reliableguardianindifference.com,Advertising
+HOST-SUFFIX,reliablehelmet.com,Advertising
 HOST-SUFFIX,reliablelinen.com,Advertising
 HOST-SUFFIX,reliablemore.com,Advertising
 HOST-SUFFIX,reliablepapaya.com,Advertising
@@ -147300,7 +147128,6 @@ HOST-SUFFIX,rfxqu0v7.xyz,Advertising
 HOST-SUFFIX,rfymm.beautyfixmedspa.com,Advertising
 HOST-SUFFIX,rfzmu.genseebeauty.com,Advertising
 HOST-SUFFIX,rfzyhhqbcpgwm.online,Advertising
-HOST-SUFFIX,rg-3tn.pages.dev,Advertising
 HOST-SUFFIX,rg-be.ru,Advertising
 HOST-SUFFIX,rg.radgolf.com,Advertising
 HOST-SUFFIX,rg338ne0rt.com,Advertising
@@ -148090,7 +147917,6 @@ HOST-SUFFIX,rnenwctpstbsr.space,Advertising
 HOST-SUFFIX,rnet.plus,Advertising
 HOST-SUFFIX,rnfdcvpvjcfuc.space,Advertising
 HOST-SUFFIX,rnfdgfqnpnpmi.online,Advertising
-HOST-SUFFIX,rnffgv.wemakeprice.com,Advertising
 HOST-SUFFIX,rnfm7ovygtil9qqjm.rest,Advertising
 HOST-SUFFIX,rnfytdve.batteribyen.dk,Advertising
 HOST-SUFFIX,rnfytdve.batterionline.no,Advertising
@@ -148151,7 +147977,6 @@ HOST-SUFFIX,rnybul.gismeteo.ru,Advertising
 HOST-SUFFIX,rnyhid.pepperfry.com,Advertising
 HOST-SUFFIX,rnzmwexic.com,Advertising
 HOST-SUFFIX,ro-go.experian.com,Advertising
-HOST-SUFFIX,ro.aiwan4399.com,Advertising
 HOST-SUFFIX,ro.rogueraw.com.au,Advertising
 HOST-SUFFIX,ro.rogueroyalty.com.au,Advertising
 HOST-SUFFIX,ro.royalmaacaw.com,Advertising
@@ -153748,7 +153573,6 @@ HOST-SUFFIX,sdhnz.qualialife.com,Advertising
 HOST-SUFFIX,sdjmtziuarexc.online,Advertising
 HOST-SUFFIX,sdjof.nadinemerabi.com,Advertising
 HOST-SUFFIX,sdjthl.tvguide.dk,Advertising
-HOST-SUFFIX,sdk-analytics-web.cloud.itau.com.br,Advertising
 HOST-SUFFIX,sdk-api.kidoz.net,Advertising
 HOST-SUFFIX,sdk-cdn.optimove.net,Advertising
 HOST-SUFFIX,sdk-log-inter.youdao.com,Advertising
@@ -154762,7 +154586,6 @@ HOST-SUFFIX,seethepreservationeffects.com,Advertising
 HOST-SUFFIX,seethesslithy.click,Advertising
 HOST-SUFFIX,seethisinaction.com,Advertising
 HOST-SUFFIX,seetron.net,Advertising
-HOST-SUFFIX,seewhy.com,Advertising
 HOST-SUFFIX,seeya.calmkidz.in,Advertising
 HOST-SUFFIX,seezeit.fr,Advertising
 HOST-SUFFIX,seezfmslkkffz.space,Advertising
@@ -155062,7 +154885,6 @@ HOST-SUFFIX,sensualsheilas.com,Advertising
 HOST-SUFFIX,sentencecarry.com,Advertising
 HOST-SUFFIX,sentencegenerate.com,Advertising
 HOST-SUFFIX,senthg.prxperformance.com,Advertising
-HOST-SUFFIX,sentiance.com,Advertising
 HOST-SUFFIX,sentientfog.com,Advertising
 HOST-SUFFIX,sentifi.com,Advertising
 HOST-SUFFIX,sentiment.icis.com,Advertising
@@ -159369,7 +159191,6 @@ HOST-SUFFIX,service.rtdyo.com,Advertising
 HOST-SUFFIX,service.shanijacobi.co.il,Advertising
 HOST-SUFFIX,service.smart-life24.de,Advertising
 HOST-SUFFIX,service.techzine.eu,Advertising
-HOST-SUFFIX,service.trustpid.com,Advertising
 HOST-SUFFIX,service.utiq.com,Advertising
 HOST-SUFFIX,service.vita-guard.de,Advertising
 HOST-SUFFIX,service.vrp.com,Advertising
@@ -163572,6 +163393,7 @@ HOST-SUFFIX,shkxmeeweunguz.com,Advertising
 HOST-SUFFIX,shlilfelzoelt.space,Advertising
 HOST-SUFFIX,shluhstanzas.com,Advertising
 HOST-SUFFIX,shmagnabovcgh.site,Advertising
+HOST-SUFFIX,shmhdnjkaklgo.com,Advertising
 HOST-SUFFIX,shmomanor.com,Advertising
 HOST-SUFFIX,shmyrhub.stape.monster,Advertising
 HOST-SUFFIX,shn.badaea-albaraka.com,Advertising
@@ -163629,7 +163451,6 @@ HOST-SUFFIX,shop.ajwahglobal.com,Advertising
 HOST-SUFFIX,shop.almizy.com,Advertising
 HOST-SUFFIX,shop.amorakeepsakes.com,Advertising
 HOST-SUFFIX,shop.anikaslittleshop.com,Advertising
-HOST-SUFFIX,shop.anu-cosme.com,Advertising
 HOST-SUFFIX,shop.banglawaveclothing.com,Advertising
 HOST-SUFFIX,shop.bepositionless.com,Advertising
 HOST-SUFFIX,shop.biologist-mood.fr,Advertising
@@ -164294,7 +164115,6 @@ HOST-SUFFIX,shuiguo.com,Advertising
 HOST-SUFFIX,shukriya90.com,Advertising
 HOST-SUFFIX,shunremarkbuddy.com,Advertising
 HOST-SUFFIX,shunsthulia.com,Advertising
-HOST-SUFFIX,shuqistat.com,Advertising
 HOST-SUFFIX,shutdownprovince.com,Advertising
 HOST-SUFFIX,shutloneliness.com,Advertising
 HOST-SUFFIX,shuzilm.cn,Advertising
@@ -171119,6 +170939,7 @@ HOST-SUFFIX,snoje.tierliebhaber.de,Advertising
 HOST-SUFFIX,snonsfsrfeh.com,Advertising
 HOST-SUFFIX,snoobi.com,Advertising
 HOST-SUFFIX,snoodedhills.cfd,Advertising
+HOST-SUFFIX,snoolshrimpzihar.cfd,Advertising
 HOST-SUFFIX,snoop.minecraft.net,Advertising
 HOST-SUFFIX,snoozerpiperic.cfd,Advertising
 HOST-SUFFIX,snoozlesmokers.cyou,Advertising
@@ -171127,6 +170948,7 @@ HOST-SUFFIX,snoresmile.com,Advertising
 HOST-SUFFIX,snorkelzutugil.com,Advertising
 HOST-SUFFIX,snortedbingo.com,Advertising
 HOST-SUFFIX,snortsrasters.cyou,Advertising
+HOST-SUFFIX,snoufgbavcepf.online,Advertising
 HOST-SUFFIX,snout.yourdigitalanalyst.com,Advertising
 HOST-SUFFIX,snowdahlia.pro,Advertising
 HOST-SUFFIX,snowdayonline.xyz,Advertising
@@ -171278,9 +171100,7 @@ HOST-SUFFIX,social.insidelpl.com,Advertising
 HOST-SUFFIX,social.oomi.co.uk,Advertising
 HOST-SUFFIX,social.talenttitan.com,Advertising
 HOST-SUFFIX,social.tinyview.com,Advertising
-HOST-SUFFIX,socialannex.com,Advertising
 HOST-SUFFIX,socialbackyard.com,Advertising
-HOST-SUFFIX,socialbakers.com,Advertising
 HOST-SUFFIX,socialbars-web1.com,Advertising
 HOST-SUFFIX,socialcompletelydefrost.com,Advertising
 HOST-SUFFIX,socialdate.me,Advertising
@@ -172600,6 +172420,7 @@ HOST-SUFFIX,speedcount.de,Advertising
 HOST-SUFFIX,speedcounter.net,Advertising
 HOST-SUFFIX,speedcurve.com,Advertising
 HOST-SUFFIX,speederproshop-ss.checkoutera.com,Advertising
+HOST-SUFFIX,speedhelper.com,Advertising
 HOST-SUFFIX,speedingdeadlyplays.com,Advertising
 HOST-SUFFIX,speedingstale.com,Advertising
 HOST-SUFFIX,speedmethod.com,Advertising
@@ -173117,6 +172938,7 @@ HOST-SUFFIX,sql.onlyslq.lol,Advertising
 HOST-SUFFIX,sqlawhdaksulk.site,Advertising
 HOST-SUFFIX,sqlcbvoesbeut.online,Advertising
 HOST-SUFFIX,sqlhbcmfvtsrz.space,Advertising
+HOST-SUFFIX,sqm.telemetry.microsoft.com,Advertising
 HOST-SUFFIX,sqmazf.workamajig.com,Advertising
 HOST-SUFFIX,sqmn4wncty.com,Advertising
 HOST-SUFFIX,sqmtbdof.cocunat.com,Advertising
@@ -185892,7 +185714,6 @@ HOST-SUFFIX,staging-go.getsquire.com,Advertising
 HOST-SUFFIX,staging-link-ccontact.focuscura.com,Advertising
 HOST-SUFFIX,staging-link.docyt.com,Advertising
 HOST-SUFFIX,staging-link.kol.store,Advertising
-HOST-SUFFIX,staging-links.thriveglobal.com,Advertising
 HOST-SUFFIX,staging-pt.ispot.tv,Advertising
 HOST-SUFFIX,staging-refer.rooam.co,Advertising
 HOST-SUFFIX,staging-tneve.fastloanapp.com,Advertising
@@ -190168,7 +189989,6 @@ HOST-SUFFIX,statistiche.it,Advertising
 HOST-SUFFIX,statistiche.openzampa.it,Advertising
 HOST-SUFFIX,statistiche.segnaturni.it,Advertising
 HOST-SUFFIX,statistichegratis.net,Advertising
-HOST-SUFFIX,statisticplatform.com,Advertising
 HOST-SUFFIX,statisticresearch.com,Advertising
 HOST-SUFFIX,statistics-collector-api.listglobally.com,Advertising
 HOST-SUFFIX,statistics-vov2.vov.vn,Advertising
@@ -190335,7 +190155,6 @@ HOST-SUFFIX,stats-dc1.frz.io,Advertising
 HOST-SUFFIX,stats-dev.brid.tv,Advertising
 HOST-SUFFIX,stats-factory.digitregroup.io,Advertising
 HOST-SUFFIX,stats-iobit-com.us-east-1.elasticbeanstalk.com,Advertising
-HOST-SUFFIX,stats-locations.com,Advertising
 HOST-SUFFIX,stats-messages.gifs.com,Advertising
 HOST-SUFFIX,stats-newyork1.bloxcms.com,Advertising
 HOST-SUFFIX,stats-proto.pandora.com,Advertising
@@ -191619,7 +191438,6 @@ HOST-SUFFIX,stats.liumeihua.com,Advertising
 HOST-SUFFIX,stats.liveforeverasyouarenowwithalanresnick.com,Advertising
 HOST-SUFFIX,stats.llia.ms,Advertising
 HOST-SUFFIX,stats.lmdsp.com,Advertising
-HOST-SUFFIX,stats.lmofficial.to,Advertising
 HOST-SUFFIX,stats.locallabs.com,Advertising
 HOST-SUFFIX,stats.localmetravel.com,Advertising
 HOST-SUFFIX,stats.lockhart.me,Advertising
@@ -192217,7 +192035,6 @@ HOST-SUFFIX,stats.sattler.dev,Advertising
 HOST-SUFFIX,stats.saudadeisland.com,Advertising
 HOST-SUFFIX,stats.saverglass.com,Advertising
 HOST-SUFFIX,stats.savoirplus-risquermoins.net,Advertising
-HOST-SUFFIX,stats.sawlive.tv,Advertising
 HOST-SUFFIX,stats.sax.net,Advertising
 HOST-SUFFIX,stats.sca-tork.com,Advertising
 HOST-SUFFIX,stats.scailable.net,Advertising
@@ -192266,7 +192083,6 @@ HOST-SUFFIX,stats.selectam.io,Advertising
 HOST-SUFFIX,stats.self.com,Advertising
 HOST-SUFFIX,stats.selvstaendigguide.dk,Advertising
 HOST-SUFFIX,stats.semipol.de,Advertising
-HOST-SUFFIX,stats.sender.net,Advertising
 HOST-SUFFIX,stats.sendngnt.com,Advertising
 HOST-SUFFIX,stats.senty.com.au,Advertising
 HOST-SUFFIX,stats.seoescena.com,Advertising
@@ -192580,7 +192396,6 @@ HOST-SUFFIX,stats.tiffany.ie,Advertising
 HOST-SUFFIX,stats.tiffany.it,Advertising
 HOST-SUFFIX,stats.tiffany.kr,Advertising
 HOST-SUFFIX,stats.tijdschrift.zenleven.nl,Advertising
-HOST-SUFFIX,stats.tiktoker.win,Advertising
 HOST-SUFFIX,stats.time2unfold.com,Advertising
 HOST-SUFFIX,stats.timeback-consulting.com,Advertising
 HOST-SUFFIX,stats.timkhoury.com,Advertising
@@ -194097,7 +193912,6 @@ HOST-SUFFIX,stvrb.oakmontmortuary.com,Advertising
 HOST-SUFFIX,stvzuyoseftdw.site,Advertising
 HOST-SUFFIX,stw.annuaire-telechargement.gold,Advertising
 HOST-SUFFIX,stw.annuaire-telechargement.wine,Advertising
-HOST-SUFFIX,stw.extrem-down.zone,Advertising
 HOST-SUFFIX,stw.extreme-down.latino,Advertising
 HOST-SUFFIX,stw.tirexo.gold,Advertising
 HOST-SUFFIX,stwg.wishup.gifts,Advertising
@@ -194247,7 +194061,6 @@ HOST-SUFFIX,sub.thenap.se,Advertising
 HOST-SUFFIX,sub.trade.how,Advertising
 HOST-SUFFIX,sub.tradealgorithm.co.uk,Advertising
 HOST-SUFFIX,sub.trueevitamins.dk,Advertising
-HOST-SUFFIX,sub.turningpoint.work,Advertising
 HOST-SUFFIX,sub.tyxstudios.com,Advertising
 HOST-SUFFIX,sub.unichrom.hr,Advertising
 HOST-SUFFIX,sub.victoryacademy.be,Advertising
@@ -194288,6 +194101,7 @@ HOST-SUFFIX,subido.fontedodireito.com,Advertising
 HOST-SUFFIX,subido.machadodigital.com.br,Advertising
 HOST-SUFFIX,subido.vidaplast.com.br,Advertising
 HOST-SUFFIX,subito.openapp.link,Advertising
+HOST-SUFFIX,subiyaditties.rest,Advertising
 HOST-SUFFIX,subjectivepoint.com,Advertising
 HOST-SUFFIX,subjecttimberinspiration.com,Advertising
 HOST-SUFFIX,sublimequartz.com,Advertising
@@ -195745,9 +195559,6 @@ HOST-SUFFIX,sxytp.qplexity.com,Advertising
 HOST-SUFFIX,sxzl6x4k9p.com,Advertising
 HOST-SUFFIX,sxzosoollowvm.online,Advertising
 HOST-SUFFIX,sxzrwvidonkqe.space,Advertising
-HOST-SUFFIX,sy.ameba.jp,Advertising
-HOST-SUFFIX,sy.amebame.com,Advertising
-HOST-SUFFIX,sy.ameblo.jp,Advertising
 HOST-SUFFIX,sy57d8wi.com,Advertising
 HOST-SUFFIX,syadxgyixxqhh.space,Advertising
 HOST-SUFFIX,syagypntcerhx.space,Advertising
@@ -196034,7 +195845,6 @@ HOST-SUFFIX,szxnzntbkdds.com,Advertising
 HOST-SUFFIX,szznfxbxmgeuv.website,Advertising
 HOST-SUFFIX,szzrkszzyg.com,Advertising
 HOST-SUFFIX,t-ak.hulu.com,Advertising
-HOST-SUFFIX,t-bestmind.com,Advertising
 HOST-SUFFIX,t-dsp.pinduoduo.com,Advertising
 HOST-SUFFIX,t-e.flyme.cn,Advertising
 HOST-SUFFIX,t-flow.flyme.cn,Advertising
@@ -197240,7 +197050,6 @@ HOST-SUFFIX,t.vitaliasupplements.co,Advertising
 HOST-SUFFIX,t.vitori.de,Advertising
 HOST-SUFFIX,t.vlmai-5.com,Advertising
 HOST-SUFFIX,t.voyages-sncf.com,Advertising
-HOST-SUFFIX,t.vrbo.io,Advertising
 HOST-SUFFIX,t.vucommodores.com,Advertising
 HOST-SUFFIX,t.walkingpadscompared.com,Advertising
 HOST-SUFFIX,t.warlocksgym.com,Advertising
@@ -199100,6 +198909,7 @@ HOST-SUFFIX,taxytjotqvtlf.website,Advertising
 HOST-SUFFIX,tayassucrusily.rest,Advertising
 HOST-SUFFIX,tayiraglaosoose.cyou,Advertising
 HOST-SUFFIX,tayjdbgoarzoh.website,Advertising
+HOST-SUFFIX,tayjrnsxodozu.website,Advertising
 HOST-SUFFIX,taylor.gladspring.com,Advertising
 HOST-SUFFIX,taylorbrining.com,Advertising
 HOST-SUFFIX,tayraoughted.com,Advertising
@@ -199318,6 +199128,7 @@ HOST-SUFFIX,tcpgrb.ogic.fr,Advertising
 HOST-SUFFIX,tcpqpwuedappll.com,Advertising
 HOST-SUFFIX,tcpts.nutrafol.com,Advertising
 HOST-SUFFIX,tcq8w7nlwrjwrnji88b8lie7i686m2m.rest,Advertising
+HOST-SUFFIX,tcrispcefqwqo.site,Advertising
 HOST-SUFFIX,tcrk.brunaperipato.com.br,Advertising
 HOST-SUFFIX,tcrqjegxctbbe.space,Advertising
 HOST-SUFFIX,tcs-asp.net,Advertising
@@ -199841,7 +199652,6 @@ HOST-SUFFIX,telemetry.jivosite.com,Advertising
 HOST-SUFFIX,telemetry.jrny.com,Advertising
 HOST-SUFFIX,telemetry.malwarebytes.com,Advertising
 HOST-SUFFIX,telemetry.marketscope.com,Advertising
-HOST-SUFFIX,telemetry.microsoft.com,Advertising
 HOST-SUFFIX,telemetry.microsoft.us,Advertising
 HOST-SUFFIX,telemetry.moveworks.com,Advertising
 HOST-SUFFIX,telemetry.mushiii.com,Advertising
@@ -200157,7 +199967,6 @@ HOST-SUFFIX,test.scuee.com,Advertising
 HOST-SUFFIX,test.security.umbrella.com,Advertising
 HOST-SUFFIX,test.shigoto-web.com,Advertising
 HOST-SUFFIX,test.shop.stapeonline.com,Advertising
-HOST-SUFFIX,test.showvid.ws,Advertising
 HOST-SUFFIX,test.siriusdecisions.com,Advertising
 HOST-SUFFIX,test.smrtp.link,Advertising
 HOST-SUFFIX,test.spenn.com,Advertising
@@ -200172,7 +199981,6 @@ HOST-SUFFIX,test.thomsonreuters.com,Advertising
 HOST-SUFFIX,test.torrentfreak.com,Advertising
 HOST-SUFFIX,test.trk.easyautodiscounts.com,Advertising
 HOST-SUFFIX,test.trk.vetyouradvisor.com,Advertising
-HOST-SUFFIX,test.vast,Advertising
 HOST-SUFFIX,test.velpa.pl,Advertising
 HOST-SUFFIX,test.voyager.dev.cjmadobe.com,Advertising
 HOST-SUFFIX,test.yanbucement.com,Advertising
@@ -200544,7 +200352,6 @@ HOST-SUFFIX,thankfuldirection.com,Advertising
 HOST-SUFFIX,thankfulfalcon.com,Advertising
 HOST-SUFFIX,thankfulscarf.com,Advertising
 HOST-SUFFIX,thanks.heinemann.com,Advertising
-HOST-SUFFIX,thanks.hubspaces.jp,Advertising
 HOST-SUFFIX,thanks.is,Advertising
 HOST-SUFFIX,thanks.olivesitter.com,Advertising
 HOST-SUFFIX,thanks.tsubaki-musicschool.com,Advertising
@@ -200561,6 +200368,7 @@ HOST-SUFFIX,thasianwearily.cyou,Advertising
 HOST-SUFFIX,thassos.clicknplay.to,Advertising
 HOST-SUFFIX,thatdguavina.cfd,Advertising
 HOST-SUFFIX,thatmonkeybites3.com,Advertising
+HOST-SUFFIX,thatnsharger.com,Advertising
 HOST-SUFFIX,thatopenly.com,Advertising
 HOST-SUFFIX,thatsjustgay.com,Advertising
 HOST-SUFFIX,thatsphucked.com,Advertising
@@ -200835,6 +200643,7 @@ HOST-SUFFIX,thisiswaldo.com,Advertising
 HOST-SUFFIX,thislocalhost.com,Advertising
 HOST-SUFFIX,thisone.online,Advertising
 HOST-SUFFIX,thistlyangili.com,Advertising
+HOST-SUFFIX,thitsiyoghurt.cfd,Advertising
 HOST-SUFFIX,thj.astrakhan.ru,Advertising
 HOST-SUFFIX,thj.jagerhof.net,Advertising
 HOST-SUFFIX,thj36m3dm.com,Advertising
@@ -204903,7 +204712,6 @@ HOST-SUFFIX,track-na2.hubspot.com,Advertising
 HOST-SUFFIX,track-om.jaaeem.com,Advertising
 HOST-SUFFIX,track-resource.bidease.com,Advertising
 HOST-SUFFIX,track-s-f4c70430.everreal.co,Advertising
-HOST-SUFFIX,track-selectmedia.com,Advertising
 HOST-SUFFIX,track-srv.vietnamnet.vn,Advertising
 HOST-SUFFIX,track-test.workframe.com,Advertising
 HOST-SUFFIX,track-tvope2.xyz,Advertising
@@ -206084,7 +205892,6 @@ HOST-SUFFIX,track.shop.atleticodemadrid.com,Advertising
 HOST-SUFFIX,track.shop.avfc.co.uk,Advertising
 HOST-SUFFIX,track.shop.crowdgames.us,Advertising
 HOST-SUFFIX,track.shop.psg.fr,Advertising
-HOST-SUFFIX,track.shop2market.com,Advertising
 HOST-SUFFIX,track.shopfixacademy.com,Advertising
 HOST-SUFFIX,track.shopminnows.com,Advertising
 HOST-SUFFIX,track.shopridgewell.com,Advertising
@@ -206498,7 +206305,6 @@ HOST-SUFFIX,tracker.insurancenexus.com,Advertising
 HOST-SUFFIX,tracker.iplocation.net,Advertising
 HOST-SUFFIX,tracker.jabama.com,Advertising
 HOST-SUFFIX,tracker.jkplayers.com,Advertising
-HOST-SUFFIX,tracker.jkstremum.xyz,Advertising
 HOST-SUFFIX,tracker.joongang.co.kr,Advertising
 HOST-SUFFIX,tracker.joost.com,Advertising
 HOST-SUFFIX,tracker.kantan-access.com,Advertising
@@ -206522,7 +206328,6 @@ HOST-SUFFIX,tracker.mspy.com,Advertising
 HOST-SUFFIX,tracker.multisearch.io,Advertising
 HOST-SUFFIX,tracker.my.com,Advertising
 HOST-SUFFIX,tracker.myth.dev,Advertising
-HOST-SUFFIX,tracker.myyschool.xyz,Advertising
 HOST-SUFFIX,tracker.napconcursos.com.br,Advertising
 HOST-SUFFIX,tracker.nbcuas.com,Advertising
 HOST-SUFFIX,tracker.netklix.com,Advertising
@@ -206566,7 +206371,6 @@ HOST-SUFFIX,tracker.softcube.com,Advertising
 HOST-SUFFIX,tracker.sprawdzwrozbe.pl,Advertising
 HOST-SUFFIX,tracker.sqreemtech.com,Advertising
 HOST-SUFFIX,tracker.srta.spectrum.com,Advertising
-HOST-SUFFIX,tracker.ssl0d.com,Advertising
 HOST-SUFFIX,tracker.stileo.it,Advertising
 HOST-SUFFIX,tracker.str-nrg.com,Advertising
 HOST-SUFFIX,tracker.swedish.org,Advertising
@@ -206660,7 +206464,6 @@ HOST-SUFFIX,tracking-www.yourtourguidetours.com,Advertising
 HOST-SUFFIX,tracking-zy.com,Advertising
 HOST-SUFFIX,tracking.10e20.com,Advertising
 HOST-SUFFIX,tracking.10gb.vn,Advertising
-HOST-SUFFIX,tracking.196189.com,Advertising
 HOST-SUFFIX,tracking.1updigitalmarketing.com,Advertising
 HOST-SUFFIX,tracking.2048.com.hk,Advertising
 HOST-SUFFIX,tracking.2048.com.my,Advertising
@@ -207108,7 +206911,6 @@ HOST-SUFFIX,tracking.drreddys.com,Advertising
 HOST-SUFFIX,tracking.drs.de,Advertising
 HOST-SUFFIX,tracking.drsfostersmith.com,Advertising
 HOST-SUFFIX,tracking.drstefanopavani.com.br,Advertising
-HOST-SUFFIX,tracking.drum.io,Advertising
 HOST-SUFFIX,tracking.drysure.co.uk,Advertising
 HOST-SUFFIX,tracking.dshb.biology.uiowa.edu,Advertising
 HOST-SUFFIX,tracking.dubaishop.ro,Advertising
@@ -208508,7 +208310,6 @@ HOST-SUFFIX,trackingin.zingplay.com,Advertising
 HOST-SUFFIX,trackinginternal.hcltech.com,Advertising
 HOST-SUFFIX,trackinginternal.ti.com,Advertising
 HOST-SUFFIX,trackinginwtd.pro,Advertising
-HOST-SUFFIX,trackingio.com,Advertising
 HOST-SUFFIX,trackinglibrary.prodperfect.com,Advertising
 HOST-SUFFIX,trackinglrus.wolterskluwer.com,Advertising
 HOST-SUFFIX,trackingmembers.com,Advertising
@@ -208966,7 +208767,6 @@ HOST-SUFFIX,traking.muazzinbd.com,Advertising
 HOST-SUFFIX,trakio.trakiocolombia.shop,Advertising
 HOST-SUFFIX,trakken.de,Advertising
 HOST-SUFFIX,trakksocial.googlecode.com,Advertising
-HOST-SUFFIX,trakle01.online,Advertising
 HOST-SUFFIX,traktor.adventures.is,Advertising
 HOST-SUFFIX,traktor.lozkoholicy.pl,Advertising
 HOST-SUFFIX,traktorgraver.wee.no,Advertising
@@ -209139,7 +208939,6 @@ HOST-SUFFIX,trcbv.personality.co,Advertising
 HOST-SUFFIX,trcbv.realchecker.com,Advertising
 HOST-SUFFIX,trccmpnlnk.com,Advertising
 HOST-SUFFIX,trccvt.dhc.co.jp,Advertising
-HOST-SUFFIX,trck-a8.j-depo.com,Advertising
 HOST-SUFFIX,trck-connect.ais.arrow.com,Advertising
 HOST-SUFFIX,trck-connect.globalservices.arrow.com,Advertising
 HOST-SUFFIX,trck.academy.nuvia.media,Advertising
@@ -209154,7 +208953,6 @@ HOST-SUFFIX,trck.aripaevmeedia.ee,Advertising
 HOST-SUFFIX,trck.asset-protection.protective.com,Advertising
 HOST-SUFFIX,trck.asset.malcotools.com,Advertising
 HOST-SUFFIX,trck.ateliecerejinha.com.br,Advertising
-HOST-SUFFIX,trck.atnenga.com,Advertising
 HOST-SUFFIX,trck.auscomms.empoweringtech.com,Advertising
 HOST-SUFFIX,trck.autodo.dk,Advertising
 HOST-SUFFIX,trck.autoladekabel.de,Advertising
@@ -210589,6 +210387,7 @@ HOST-SUFFIX,trkweb.clinch.co,Advertising
 HOST-SUFFIX,trl.upperbooking.com,Advertising
 HOST-SUFFIX,trlcn.lindywell.com,Advertising
 HOST-SUFFIX,trldle.shikaku-square.com,Advertising
+HOST-SUFFIX,trljiexoryprn.site,Advertising
 HOST-SUFFIX,trljnk.frankandeileen.com,Advertising
 HOST-SUFFIX,trlpg.weliveconscious.com,Advertising
 HOST-SUFFIX,trlzqly.com,Advertising
@@ -211484,6 +211283,7 @@ HOST-SUFFIX,tunneldata2.livahoteis.com.br,Advertising
 HOST-SUFFIX,tunningcajun.com,Advertising
 HOST-SUFFIX,tunosxicehwpb.space,Advertising
 HOST-SUFFIX,tuo.useblink.app,Advertising
+HOST-SUFFIX,tuofnivizzmcd.online,Advertising
 HOST-SUFFIX,tuograbyxjwuv.space,Advertising
 HOST-SUFFIX,tuoitre24h.info,Advertising
 HOST-SUFFIX,tuoqmnovlprbz.space,Advertising
@@ -212696,7 +212496,6 @@ HOST-SUFFIX,udpvah.habitat.net,Advertising
 HOST-SUFFIX,udqkf.ogio.com,Advertising
 HOST-SUFFIX,udr.uol.com.br,Advertising
 HOST-SUFFIX,udr9.livera.nl,Advertising
-HOST-SUFFIX,udrig.com,Advertising
 HOST-SUFFIX,udrnks.vedder-vedder.com,Advertising
 HOST-SUFFIX,udrnrtbwaqdug.website,Advertising
 HOST-SUFFIX,udrnvsgcsjqiv.site,Advertising
@@ -213053,6 +212852,7 @@ HOST-SUFFIX,uifim.gurunanda.com,Advertising
 HOST-SUFFIX,uifjajryjsobf.space,Advertising
 HOST-SUFFIX,uifkmubjsznpb.site,Advertising
 HOST-SUFFIX,uifncgofildko.space,Advertising
+HOST-SUFFIX,uifvlyhkmhjbg.site,Advertising
 HOST-SUFFIX,uigsdahtttukm.site,Advertising
 HOST-SUFFIX,uigtjueucoksh.online,Advertising
 HOST-SUFFIX,uigwgn.france-abonnements.fr,Advertising
@@ -213149,6 +212949,7 @@ HOST-SUFFIX,ujraj.ghidfarmaceutic.com,Advertising
 HOST-SUFFIX,ujscdn.com,Advertising
 HOST-SUFFIX,ujth40hl4i.com,Advertising
 HOST-SUFFIX,ujtvxvmkmncua.online,Advertising
+HOST-SUFFIX,ujtz8m15vepr3igye.rest,Advertising
 HOST-SUFFIX,ujudr.rugtomize.co,Advertising
 HOST-SUFFIX,ujvh.pandasuite.io,Advertising
 HOST-SUFFIX,ujvilagtudat.blogspot.hu,Advertising
@@ -213429,12 +213230,10 @@ HOST-SUFFIX,umami.agentofgrowth.ai,Advertising
 HOST-SUFFIX,umami.agogoweb.com,Advertising
 HOST-SUFFIX,umami.ahkeeper.com,Advertising
 HOST-SUFFIX,umami.ahmednabik.com,Advertising
-HOST-SUFFIX,umami.aigenerations.net,Advertising
 HOST-SUFFIX,umami.ancestoria.fi,Advertising
 HOST-SUFFIX,umami.annuva.de,Advertising
 HOST-SUFFIX,umami.apixen-agency.com,Advertising
 HOST-SUFFIX,umami.apree-tech.com,Advertising
-HOST-SUFFIX,umami.askrella.de,Advertising
 HOST-SUFFIX,umami.backstage.prokom.no,Advertising
 HOST-SUFFIX,umami.bagihepi.com,Advertising
 HOST-SUFFIX,umami.basekvk.es,Advertising
@@ -213468,7 +213267,6 @@ HOST-SUFFIX,umami.glonntaler-cup.de,Advertising
 HOST-SUFFIX,umami.gogomito.com,Advertising
 HOST-SUFFIX,umami.growthhacking.pl,Advertising
 HOST-SUFFIX,umami.hausofmahl.com,Advertising
-HOST-SUFFIX,umami.heroku.uk,Advertising
 HOST-SUFFIX,umami.heycelia.app,Advertising
 HOST-SUFFIX,umami.hilmardigital.co.uk,Advertising
 HOST-SUFFIX,umami.hoshang.dev,Advertising
@@ -214307,6 +214105,7 @@ HOST-SUFFIX,uovhmbxrkndvd.site,Advertising
 HOST-SUFFIX,uovvobtfxeekw.site,Advertising
 HOST-SUFFIX,uowvyldgkonrx.site,Advertising
 HOST-SUFFIX,uoydzaom.xyz,Advertising
+HOST-SUFFIX,uoyxlaapqbdeq.website,Advertising
 HOST-SUFFIX,uozbwocqypahe.site,Advertising
 HOST-SUFFIX,up-banner.wavecdn.de,Advertising
 HOST-SUFFIX,up-hl.3g.qq.com,Advertising
@@ -215006,6 +214805,7 @@ HOST-SUFFIX,ut.upmc.com,Advertising
 HOST-SUFFIX,ut1-capitole.fr,Advertising
 HOST-SUFFIX,ut19suycy9vt.nowyformat.nofluffjobs.com,Advertising
 HOST-SUFFIX,ut1capitole.fr,Advertising
+HOST-SUFFIX,ut2.shuqistat.com,Advertising
 HOST-SUFFIX,ut5hnwzebu.com,Advertising
 HOST-SUFFIX,ut7j5ke5ycnkf3z29ptn68.cfd,Advertising
 HOST-SUFFIX,utagyernjwdnw.website,Advertising
@@ -215078,7 +214878,6 @@ HOST-SUFFIX,utiq.applesfera.com,Advertising
 HOST-SUFFIX,utiq.ariase.com,Advertising
 HOST-SUFFIX,utiq.ariva.de,Advertising
 HOST-SUFFIX,utiq.arquitecturaydiseno.es,Advertising
-HOST-SUFFIX,utiq.atf-tagmanager.de,Advertising
 HOST-SUFFIX,utiq.aufeminin.com,Advertising
 HOST-SUFFIX,utiq.autobild.de,Advertising
 HOST-SUFFIX,utiq.autofrage.net,Advertising
@@ -216366,6 +216165,7 @@ HOST-SUFFIX,valueendogen.com,Advertising
 HOST-SUFFIX,valuerportray.com,Advertising
 HOST-SUFFIX,valuesuffering.com,Advertising
 HOST-SUFFIX,valuethemarkets.info,Advertising
+HOST-SUFFIX,valvaunlimb.click,Advertising
 HOST-SUFFIX,valvyre.com,Advertising
 HOST-SUFFIX,valxutydijoem.online,Advertising
 HOST-SUFFIX,vamaker.com,Advertising
@@ -216839,6 +216639,7 @@ HOST-SUFFIX,vcmpilifksvdz.online,Advertising
 HOST-SUFFIX,vcndcazeifjzc.online,Advertising
 HOST-SUFFIX,vcnecasmrzrne.space,Advertising
 HOST-SUFFIX,vcnfxg.propertycloud.mu,Advertising
+HOST-SUFFIX,vcnkvaiszqtlp.space,Advertising
 HOST-SUFFIX,vcnliauiisazb.online,Advertising
 HOST-SUFFIX,vcommission.com,Advertising
 HOST-SUFFIX,vcoufi.as-1.co.jp,Advertising
@@ -216933,6 +216734,7 @@ HOST-SUFFIX,vdokgs.wheelup.it,Advertising
 HOST-SUFFIX,vdolytics.vdo-shop.com,Advertising
 HOST-SUFFIX,vdopia.com,Advertising
 HOST-SUFFIX,vdqkegutiwxez.website,Advertising
+HOST-SUFFIX,vdqzvmozuvkuv.site,Advertising
 HOST-SUFFIX,vdrebz.kathmandu.com.au,Advertising
 HOST-SUFFIX,vdrfga.deagoshop.ru,Advertising
 HOST-SUFFIX,vdrigb.8190.jp,Advertising
@@ -217220,6 +217022,7 @@ HOST-SUFFIX,veskmyjmoiovz.website,Advertising
 HOST-SUFFIX,vespinemudroom.cfd,Advertising
 HOST-SUFFIX,vespymedia.com,Advertising
 HOST-SUFFIX,vesseldoubts.com,Advertising
+HOST-SUFFIX,vesselposition.com,Advertising
 HOST-SUFFIX,vestigeholily.com,Advertising
 HOST-SUFFIX,vestralfoamers.rest,Advertising
 HOST-SUFFIX,vesuvinaqueity.top,Advertising
@@ -218092,6 +217895,7 @@ HOST-SUFFIX,vinacombank.com,Advertising
 HOST-SUFFIX,vinaconex.org,Advertising
 HOST-SUFFIX,vinanb.icu,Advertising
 HOST-SUFFIX,vince.superchannel12.com,Advertising
+HOST-SUFFIX,vinceclothy.com,Advertising
 HOST-SUFFIX,vincomonevip.net,Advertising
 HOST-SUFFIX,vindicosuite.com,Advertising
 HOST-SUFFIX,vindictivemopenthrone.com,Advertising
@@ -218456,7 +218260,6 @@ HOST-SUFFIX,visit.vrew.pro,Advertising
 HOST-SUFFIX,visit.wavespeed.art,Advertising
 HOST-SUFFIX,visit.webhosting.yahoo.com,Advertising
 HOST-SUFFIX,visit.weightsai.pro,Advertising
-HOST-SUFFIX,visit.xchina.pics,Advertising
 HOST-SUFFIX,visit.youtubeintro.online,Advertising
 HOST-SUFFIX,visit2visit.de,Advertising
 HOST-SUFFIX,visitanalytics.userreport.com,Advertising
@@ -218547,6 +218350,7 @@ HOST-SUFFIX,vitrine.sup.com,Advertising
 HOST-SUFFIX,vitritewhutter.com,Advertising
 HOST-SUFFIX,vittabatis.com,Advertising
 HOST-SUFFIX,vitting.org,Advertising
+HOST-SUFFIX,vitykuoxmoiti.online,Advertising
 HOST-SUFFIX,viu.viubyhub.com,Advertising
 HOST-SUFFIX,viuniabbfpy.com,Advertising
 HOST-SUFFIX,viuvwgrt.adamsvanlines.com,Advertising
@@ -219194,6 +218998,7 @@ HOST-SUFFIX,vofufghi.parforte.ro,Advertising
 HOST-SUFFIX,vogcv.libelulatequila.com,Advertising
 HOST-SUFFIX,vogozae.ru,Advertising
 HOST-SUFFIX,vogueoval.com,Advertising
+HOST-SUFFIX,vogwrtuvtpikx.online,Advertising
 HOST-SUFFIX,vohhkihneg.icu,Advertising
 HOST-SUFFIX,voice.thewealthadvisor.com,Advertising
 HOST-SUFFIX,voiceads.cn,Advertising
@@ -219358,6 +219163,7 @@ HOST-SUFFIX,vorogushka.link,Advertising
 HOST-SUFFIX,voroud.wine.com.br,Advertising
 HOST-SUFFIX,vorrei.ideaprofumi.it,Advertising
 HOST-SUFFIX,vortex-dual.hulu.com,Advertising
+HOST-SUFFIX,vortex.data.microsoft.com,Advertising
 HOST-SUFFIX,vortex.data.msn.com,Advertising
 HOST-SUFFIX,vortex.hulu.com,Advertising
 HOST-SUFFIX,vorzeevqtmhwm.site,Advertising
@@ -219902,6 +219708,7 @@ HOST-SUFFIX,vudto.kingsize.com,Advertising
 HOST-SUFFIX,vueffikzsjewx.online,Advertising
 HOST-SUFFIX,vuevem.xloshop.ro,Advertising
 HOST-SUFFIX,vuevgiavjbplr.space,Advertising
+HOST-SUFFIX,vufexkwyffyvs.space,Advertising
 HOST-SUFFIX,vufskqjnnhnjt.site,Advertising
 HOST-SUFFIX,vugevonkywhih.space,Advertising
 HOST-SUFFIX,vuh7cm4t6g1xt7eyx4k87ru6f.rest,Advertising
@@ -220022,6 +219829,7 @@ HOST-SUFFIX,vvqc95xhtx.com,Advertising
 HOST-SUFFIX,vvqizy.witt-weiden.de,Advertising
 HOST-SUFFIX,vvqpgzbwrzsuh.space,Advertising
 HOST-SUFFIX,vvqyzi.odisel.com,Advertising
+HOST-SUFFIX,vvqzhfqcppxbm.site,Advertising
 HOST-SUFFIX,vvrbtw.martinexshop.com,Advertising
 HOST-SUFFIX,vvrjm.drench.co.uk,Advertising
 HOST-SUFFIX,vvs0eu66z.com,Advertising
@@ -221266,7 +221074,6 @@ HOST-SUFFIX,wdonvembgqapo.site,Advertising
 HOST-SUFFIX,wdp5rczwlp.com,Advertising
 HOST-SUFFIX,wdqziz.sportrx.com,Advertising
 HOST-SUFFIX,wdrinqlklnvcb.space,Advertising
-HOST-SUFFIX,wds.weqs.me,Advertising
 HOST-SUFFIX,wdsakriogufgd.site,Advertising
 HOST-SUFFIX,wdsgpy.lekarna.cz,Advertising
 HOST-SUFFIX,wdspfkxiaenjf.website,Advertising
@@ -221439,7 +221246,6 @@ HOST-SUFFIX,web.care.uhssa.com,Advertising
 HOST-SUFFIX,web.care.wakemed.org,Advertising
 HOST-SUFFIX,web.caspars.dk,Advertising
 HOST-SUFFIX,web.cheekydenver.com,Advertising
-HOST-SUFFIX,web.collaboration-access.com,Advertising
 HOST-SUFFIX,web.collisionservices.com,Advertising
 HOST-SUFFIX,web.comms.hestapartners.com.au,Advertising
 HOST-SUFFIX,web.communications.amouage.com,Advertising
@@ -221509,8 +221315,6 @@ HOST-SUFFIX,web.health.memorialcare.org,Advertising
 HOST-SUFFIX,web.healthboostx.site,Advertising
 HOST-SUFFIX,web.healthcare.northbay.org,Advertising
 HOST-SUFFIX,web.healthnews.thechristhospital.com,Advertising
-HOST-SUFFIX,web.hikari-ocn.com,Advertising
-HOST-SUFFIX,web.hikari-softbank.com,Advertising
 HOST-SUFFIX,web.histoire.emailing.bnpparibas,Advertising
 HOST-SUFFIX,web.houstontexans.com,Advertising
 HOST-SUFFIX,web.houstontexansluxe.com,Advertising
@@ -221535,7 +221339,6 @@ HOST-SUFFIX,web.jana-shoes.com,Advertising
 HOST-SUFFIX,web.joutsen.com,Advertising
 HOST-SUFFIX,web.koa.live,Advertising
 HOST-SUFFIX,web.kofa.de,Advertising
-HOST-SUFFIX,web.life-cw.com,Advertising
 HOST-SUFFIX,web.lsse.net,Advertising
 HOST-SUFFIX,web.m.hurricanes.co.nz,Advertising
 HOST-SUFFIX,web.mail.koganpage.com,Advertising
@@ -222526,6 +222329,7 @@ HOST-SUFFIX,werl.waxkitty.ca,Advertising
 HOST-SUFFIX,werldj.mister-auto.se,Advertising
 HOST-SUFFIX,wernardcarper.click,Advertising
 HOST-SUFFIX,wervelalexis.cfd,Advertising
+HOST-SUFFIX,wes.df.telemetry.microsoft.com,Advertising
 HOST-SUFFIX,wes.marketing.wtinternal-sandbox.com,Advertising
 HOST-SUFFIX,wesbgz.travel.co.jp,Advertising
 HOST-SUFFIX,wesell.co.il,Advertising
@@ -223074,6 +222878,7 @@ HOST-SUFFIX,wifytd4tlq.com,Advertising
 HOST-SUFFIX,wigapvofjar.com,Advertising
 HOST-SUFFIX,wigetmedia.com,Advertising
 HOST-SUFFIX,wiggergossips.com,Advertising
+HOST-SUFFIX,wiggismknoweth.com,Advertising
 HOST-SUFFIX,wigglegloatshrill.com,Advertising
 HOST-SUFFIX,wigglylikin.com,Advertising
 HOST-SUFFIX,wigglyquit.pro,Advertising
@@ -223885,7 +223690,6 @@ HOST-SUFFIX,wooribank.info,Advertising
 HOST-SUFFIX,woorivn.online,Advertising
 HOST-SUFFIX,woosyt.portalesardegna.com,Advertising
 HOST-SUFFIX,wootmedia.net,Advertising
-HOST-SUFFIX,wootric.com,Advertising
 HOST-SUFFIX,wootwhenonly.com,Advertising
 HOST-SUFFIX,woowjy.desa.com.tr,Advertising
 HOST-SUFFIX,woozie.shop.liberatingwood.com,Advertising
@@ -228153,6 +227957,7 @@ HOST-SUFFIX,xjbxpx.supermenu.com.pl,Advertising
 HOST-SUFFIX,xjcaxizqgdgbv.online,Advertising
 HOST-SUFFIX,xjdfubwlgothk.site,Advertising
 HOST-SUFFIX,xjdpdhcajtvtk.online,Advertising
+HOST-SUFFIX,xjfdxjt.click,Advertising
 HOST-SUFFIX,xjffitcfbxaqg.space,Advertising
 HOST-SUFFIX,xjfjsqbyajuwg.space,Advertising
 HOST-SUFFIX,xjfult.rifle.com.co,Advertising
@@ -230775,6 +230580,7 @@ HOST-SUFFIX,ybzazyjbqgvsu.site,Advertising
 HOST-SUFFIX,ybzcmz.momoshop.com.tw,Advertising
 HOST-SUFFIX,ybzdctapkjfaj.website,Advertising
 HOST-SUFFIX,ybzeafuujc.com,Advertising
+HOST-SUFFIX,ybzvfyolfwkue.space,Advertising
 HOST-SUFFIX,yc-ads.s3.amazonaws.com,Advertising
 HOST-SUFFIX,yc2gn9ctbvweqn6qehp.rest,Advertising
 HOST-SUFFIX,yc2n4u7s.monsterbilligt.com,Advertising
@@ -231066,6 +230872,7 @@ HOST-SUFFIX,yfkbdckdvrjvm.space,Advertising
 HOST-SUFFIX,yfkclv.asianetnews.com,Advertising
 HOST-SUFFIX,yfldcanampeev.online,Advertising
 HOST-SUFFIX,yfmspbyxuljgs.site,Advertising
+HOST-SUFFIX,yfmuvqztbgbdf.site,Advertising
 HOST-SUFFIX,yfmwnkd1ti.com,Advertising
 HOST-SUFFIX,yfndvbod.docebo.com,Advertising
 HOST-SUFFIX,yfopaf.imwalking.de,Advertising
@@ -231478,6 +231285,7 @@ HOST-SUFFIX,ylakmr.expressionscatalog.com,Advertising
 HOST-SUFFIX,ylbcwkazxnmjp.online,Advertising
 HOST-SUFFIX,ylbikd.celefit.co.kr,Advertising
 HOST-SUFFIX,ylblrqhpurxxo.website,Advertising
+HOST-SUFFIX,yldcbiuwybuuf.online,Advertising
 HOST-SUFFIX,yldjcz.traditions-perigord.com,Advertising
 HOST-SUFFIX,yldmgrimg.net,Advertising
 HOST-SUFFIX,yldxtcgvchrck.site,Advertising
@@ -233284,6 +233092,7 @@ HOST-SUFFIX,zfhhzazoqzivz.website,Advertising
 HOST-SUFFIX,zfhjxm.annknitting.com,Advertising
 HOST-SUFFIX,zfhlsg.repassa.com.br,Advertising
 HOST-SUFFIX,zfhnf.sockshop.co.uk,Advertising
+HOST-SUFFIX,zficpuagkzcy.in,Advertising
 HOST-SUFFIX,zfiqxw.cotesushi.com,Advertising
 HOST-SUFFIX,zfklupupe.com,Advertising
 HOST-SUFFIX,zflbj.lowacidcoffee.com,Advertising
@@ -234138,6 +233947,7 @@ HOST-SUFFIX,zosdscrdnltbz.space,Advertising
 HOST-SUFFIX,zoseozbsytshe.space,Advertising
 HOST-SUFFIX,zosglszyxyylw.space,Advertising
 HOST-SUFFIX,zotdqyanon.icu,Advertising
+HOST-SUFFIX,zotduwunoc.icu,Advertising
 HOST-SUFFIX,zotifypvvjhyf.space,Advertising
 HOST-SUFFIX,zotqhsyqbetkg.online,Advertising
 HOST-SUFFIX,zottl.ellevetsciences.com,Advertising
@@ -234843,6 +234653,7 @@ HOST-SUFFIX,zyjcuzdaazwcj.website,Advertising
 HOST-SUFFIX,zyjfaihfffmdi.site,Advertising
 HOST-SUFFIX,zyjfjziavcdpnk.com,Advertising
 HOST-SUFFIX,zyjlsoofkpxrm.space,Advertising
+HOST-SUFFIX,zyjxpxtwuxwcb.online,Advertising
 HOST-SUFFIX,zykzopmllsteg.online,Advertising
 HOST-SUFFIX,zyme.fodzyme.com,Advertising
 HOST-SUFFIX,zymicweanie.com,Advertising
@@ -234961,6 +234772,10 @@ HOST-SUFFIX,zzzoraclecloudsupportp04e10-app-hs.eloquademos.com,Advertising
 HOST-SUFFIX,zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com,Advertising
 HOST-SUFFIX,zzzoraclecloudsupportp07e10-app-hs.eloquademos.com,Advertising
 HOST-SUFFIX,zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com,Advertising
+HOST-KEYWORD,-ad.sm.cn,Advertising
+HOST-KEYWORD,-ad.video.yximgs.com,Advertising
+HOST-KEYWORD,-ad.wtzw.com,Advertising
+HOST-KEYWORD,-be-pack-sign.pglstatp-toutiao.com,Advertising
 HOST-KEYWORD,admarvel,Advertising
 HOST-KEYWORD,admaster,Advertising
 HOST-KEYWORD,adsage,Advertising
@@ -234970,25 +234785,16 @@ HOST-KEYWORD,adsrvmedia,Advertising
 HOST-KEYWORD,adsserving,Advertising
 HOST-KEYWORD,adsystem,Advertising
 HOST-KEYWORD,adwords,Advertising
-HOST-KEYWORD,analytics.,Advertising
-HOST-KEYWORD,app-analytics,Advertising
-HOST-KEYWORD,app-log.,Advertising
-HOST-KEYWORD,applog.,Advertising
 HOST-KEYWORD,applovin,Advertising
 HOST-KEYWORD,appsflyer,Advertising
 HOST-KEYWORD,domob,Advertising
 HOST-KEYWORD,duomeng,Advertising
 HOST-KEYWORD,dwtrack,Advertising
-HOST-KEYWORD,fzlm,Advertising
 HOST-KEYWORD,guanggao,Advertising
-HOST-KEYWORD,ios-log.,Advertising
-HOST-KEYWORD,ioslog.,Advertising
 HOST-KEYWORD,omgmta,Advertising
 HOST-KEYWORD,omgmtaw,Advertising
 HOST-KEYWORD,omniture,Advertising
 HOST-KEYWORD,partnerad,Advertising
-HOST-KEYWORD,pc-log.,Advertising
-HOST-KEYWORD,pclog.,Advertising
 HOST-KEYWORD,pingfore,Advertising
 HOST-KEYWORD,socdm,Advertising
 HOST-KEYWORD,supersonicads,Advertising
@@ -235007,14 +234813,18 @@ IP-CIDR,106.75.231.48/32,Advertising
 IP-CIDR,109.123.233.251/32,Advertising
 IP-CIDR,111.175.220.163/32,Advertising
 IP-CIDR,111.175.220.164/32,Advertising
+IP-CIDR,111.20.26.186/32,Advertising
 IP-CIDR,112.64.218.119/32,Advertising
 IP-CIDR,112.65.200.117/32,Advertising
+IP-CIDR,112.84.130.73/32,Advertising
 IP-CIDR,114.116.215.110/32,Advertising
 IP-CIDR,114.119.160.0/21,Advertising
 IP-CIDR,114.247.28.96/32,Advertising
 IP-CIDR,115.182.16.79/32,Advertising
 IP-CIDR,115.236.121.195/32,Advertising
 IP-CIDR,115.236.121.51/32,Advertising
+IP-CIDR,116.142.251.100/32,Advertising
+IP-CIDR,116.177.251.215/32,Advertising
 IP-CIDR,116.63.10.135/32,Advertising
 IP-CIDR,116.63.10.31/32,Advertising
 IP-CIDR,117.144.238.29/32,Advertising
@@ -235030,6 +234840,7 @@ IP-CIDR,119.4.249.166/32,Advertising
 IP-CIDR,120.240.95.37/32,Advertising
 IP-CIDR,120.46.169.234/32,Advertising
 IP-CIDR,120.76.189.132/32,Advertising
+IP-CIDR,120.77.173.114/32,Advertising
 IP-CIDR,121.36.72.124/32,Advertising
 IP-CIDR,122.229.29.89/32,Advertising
 IP-CIDR,122.229.8.47/32,Advertising
@@ -235038,14 +234849,18 @@ IP-CIDR,122.9.15.129/32,Advertising
 IP-CIDR,122.9.7.134/32,Advertising
 IP-CIDR,123.151.54.50/32,Advertising
 IP-CIDR,123.56.152.96/32,Advertising
+IP-CIDR,123.56.23.22/32,Advertising
 IP-CIDR,124.14.21.147/32,Advertising
 IP-CIDR,124.14.21.151/32,Advertising
 IP-CIDR,124.192.153.42/32,Advertising
 IP-CIDR,124.232.160.178/32,Advertising
-IP-CIDR,157.148.47.204/32,Advertising
+IP-CIDR,14.29.101.160/32,Advertising
+IP-CIDR,14.29.101.168/32,Advertising
+IP-CIDR,14.29.101.169/32,Advertising
 IP-CIDR,175.6.223.15/32,Advertising
 IP-CIDR,180.166.52.24/32,Advertising
 IP-CIDR,180.76.76.200/32,Advertising
+IP-CIDR,182.254.116.116/32,Advertising
 IP-CIDR,182.254.116.117/32,Advertising
 IP-CIDR,182.254.118.119/32,Advertising
 IP-CIDR,183.59.53.237/32,Advertising
@@ -235053,10 +234868,11 @@ IP-CIDR,185.193.38.148/32,Advertising
 IP-CIDR,202.90.108.13/32,Advertising
 IP-CIDR,202.90.110.46/32,Advertising
 IP-CIDR,203.107.1.0/24,Advertising
+IP-CIDR,203.205.137.89/32,Advertising
 IP-CIDR,211.161.101.106/32,Advertising
 IP-CIDR,211.161.101.110/32,Advertising
+IP-CIDR,218.77.192.51/32,Advertising
 IP-CIDR,218.93.127.37/32,Advertising
-IP-CIDR,219.143.187.136/32,Advertising
 IP-CIDR,220.115.251.25/32,Advertising
 IP-CIDR,220.196.52.141/32,Advertising
 IP-CIDR,221.179.131.72/32,Advertising
@@ -235083,6 +234899,7 @@ IP-CIDR,223.87.182.52/32,Advertising
 IP-CIDR,34.215.155.61/32,Advertising
 IP-CIDR,35.194.26.233/32,Advertising
 IP-CIDR,35.239.57.233/32,Advertising
+IP-CIDR,38.190.225.166/32,Advertising
 IP-CIDR,39.107.15.115/32,Advertising
 IP-CIDR,39.97.128.148/32,Advertising
 IP-CIDR,39.97.130.51/32,Advertising

@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 27244
+# TOTAL: 27245
 
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
@@ -19913,6 +19913,7 @@ HOST-SUFFIX,regex101.com,Proxy
 HOST-SUFFIX,regiongold.com,Proxy
 HOST-SUFFIX,registerhulu.com,Proxy
 HOST-SUFFIX,registeridm.com,Proxy
+HOST-SUFFIX,regprivate.ru,Proxy
 HOST-SUFFIX,reimu.net,Proxy
 HOST-SUFFIX,reiporno.com,Proxy
 HOST-SUFFIX,relateiq.com,Proxy

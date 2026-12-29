@@ -1,5 +1,5 @@
 # NAME: Microsoft
-# TOTAL: 641
+# TOTAL: 642
 
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
@@ -643,3 +643,4 @@ payload:
   - DOMAIN-SUFFIX,xboxstudios.com
   - DOMAIN-SUFFIX,xbx.lv
   - DOMAIN-SUFFIX,yammer.com
+  - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$

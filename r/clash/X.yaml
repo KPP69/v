@@ -1,7 +1,8 @@
 # NAME: X
-# TOTAL: 48
+# TOTAL: 49
 
 payload:
+  - DOMAIN,o30969.ingest.us.sentry.io
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,cms-twdigitalassets.com
   - DOMAIN-SUFFIX,grok.com

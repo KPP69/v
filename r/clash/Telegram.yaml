@@ -1,5 +1,5 @@
 # NAME: Telegram
-# TOTAL: 33
+# TOTAL: 34
 
 payload:
   - DOMAIN-SUFFIX,cdn-telegram.org
@@ -8,6 +8,7 @@ payload:
   - DOMAIN-SUFFIX,fragment.com
   - DOMAIN-SUFFIX,graph.org
   - DOMAIN-SUFFIX,quiz.directory
+  - DOMAIN-SUFFIX,stel.com
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tdesktop.com
   - DOMAIN-SUFFIX,telega.one

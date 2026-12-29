@@ -1,5 +1,5 @@
 # NAME: Proxy
-# TOTAL: 27395
+# TOTAL: 27397
 
 payload:
   - DOMAIN,1password.drift.click
@@ -19914,6 +19914,7 @@ payload:
   - DOMAIN-SUFFIX,regiongold.com
   - DOMAIN-SUFFIX,registerhulu.com
   - DOMAIN-SUFFIX,registeridm.com
+  - DOMAIN-SUFFIX,regprivate.ru
   - DOMAIN-SUFFIX,reimu.net
   - DOMAIN-SUFFIX,reiporno.com
   - DOMAIN-SUFFIX,relateiq.com
@@ -27314,6 +27315,7 @@ payload:
   - DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
   - 'DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$'
   - 'DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$'
+  - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
   - IP-CIDR,1.201.0.0/24,no-resolve
   - IP-CIDR,103.2.28.0/24,no-resolve
   - IP-CIDR,103.2.30.0/23,no-resolve
