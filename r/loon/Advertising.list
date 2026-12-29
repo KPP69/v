@@ -1,5 +1,5 @@
 # NAME: Advertising
-# TOTAL: 291189
+# TOTAL: 291190
 
 DOMAIN,0.code.cotsta.ru
 DOMAIN,00-gov.cn
@@ -291190,3 +291190,4 @@ URL-REGEX,^https?:\/\/goblin\.hupu\.com/[^/]+/[^/]+\/interfaceAd\/
 URL-REGEX,^https?:\/\/sa\d\.tuisong\.baidu\.com
 URL-REGEX,^https?:\/\/sax\w?\.sina\.com\.cn
 URL-REGEX,^https?:\/\/update\.pan\.baidu\.com\/statistics
+AND,((USER-AGENT,Frodo*),(DOMAIN,119.29.29.29))
