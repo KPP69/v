@@ -6,6 +6,7 @@
 # 图标合集
 # https://raw.githubusercontent.com/KPP69/v/main/icon/icon.json
 
+
 [General]
 # IP协议
 ip-mode = v4-only
@@ -54,11 +55,14 @@ resource-parser = https://raw.githubusercontent.com/sub-store-org/Sub-Store/rele
 skip-proxy = 192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,localhost,*.local,e.crashlytics.com
 bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,192.0.0.0/24,192.0.2.0/24,192.88.99.0/24,192.168.0.0/16,198.51.100.0/24,203.0.113.0/24,224.0.0.0/4,255.255.255.255/32
 
+
 # 订阅
 [Proxy]
 
+
 # 远程订阅
 [Remote Proxy]
+
 
 # 节点筛选
 [Remote Filter]
@@ -69,6 +73,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 台湾节点 = NameRegex, FilterKey = "台湾|台|TW|🇹🇼|(?i)Taiwan"
 美国节点 = NameRegex, FilterKey = "美国|美|US|🇺🇸|(?i)States"
 常用节点 = NameRegex, FilterKey = "香港|港|HK|🇭🇰|(?i)Hong|新加坡|狮|SG|🇸🇬|(?i)Singapore|日本|日|JP|🇯🇵|(?i)Japan"
+
 
 # 代理策略
 [Proxy Group]
@@ -95,15 +100,18 @@ Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,im
 台湾 = url-test,台湾节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
 美国 = url-test,美国节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
 
+
 # 规则
 [Rule]
 FINAL,策略模式
+
 
 # 远程规则
 [Remote Rule]
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/APNs.list, policy=优选模式, tag=苹果推送, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Direct.list, policy=直连模式, tag=规则修正, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, policy=禁止模式, tag=禁止服务-简, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止服务-全, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/AI.list, policy=智能服务, tag=智能服务, enabled=true
@@ -121,8 +129,10 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/Lan.list, policy=直连模
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/China.list, policy=直连模式, tag=国内服务-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直连模式, tag=国内服务-全, enabled=false
 
+
 # 域名映射
 [Host]
+
 
 # 模块
 [Plugin]
@@ -147,17 +157,22 @@ https://hub.kelee.one/plugins/Dewu_remove_ads.lpx, enabled=true
 https://hub.kelee.one/plugins/12306_remove_ads.lpx, enabled=true
 https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx, enabled=true
 
+
 # 重写
 [Rewrite]
+
 
 # 远程重写
 [Remote Rewrite]
 
+
 # 脚本
 [Script]
 
+
 # 远程脚本
 [Remote Script]
+
 
 [Mitm]
 hostname =
