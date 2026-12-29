@@ -27,6 +27,8 @@ SOURCE_DIR = ROOT / "r" / "source"
 CLASH_DIR = ROOT / "r" / "clash"
 LOON_DIR = ROOT / "r" / "loon"
 QUANX_DIR = ROOT / "r" / "quanx"
+SHADOWROCKET_DIR = ROOT / "r" / "shadowrocket"
+SURGE_DIR = ROOT / "r" / "surge"
 ICON_DIR = ROOT / "icon"
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
@@ -174,7 +176,6 @@ LOON_MAP = {
     "SRC-PORT": "SRC-PORT",
     "PROTOCOL": "PROTOCOL",
     "PROCESS-NAME": "PROCESS-NAME",
-    "PROCESS-PATH": "PROCESS-NAME",
     "USER-AGENT": "USER-AGENT",
     "URL-REGEX": "URL-REGEX",
     "AND": "AND",
@@ -192,6 +193,41 @@ QUANX_MAP = {
     "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
     "USER-AGENT": "USER-AGENT",
+}
+
+
+SHADOWROCKET_MAP = {
+    "DOMAIN": "DOMAIN",
+    "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP-CIDR",
+    "GEOIP": "GEOIP",
+    "IP-ASN": "IP-ASN",
+    "DST-PORT": "DEST-PORT",
+    "PROTOCOL": "PROTOCOL",
+    "USER-AGENT": "USER-AGENT",
+    "URL-REGEX": "URL-REGEX",
+}
+
+SURGE_MAP = {
+    "DOMAIN": "DOMAIN",
+    "DOMAIN-SUFFIX": "DOMAIN-SUFFIX",
+    "DOMAIN-KEYWORD": "DOMAIN-KEYWORD",
+    "DOMAIN-WILDCARD": "DOMAIN-WILDCARD",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP-CIDR6",
+    "GEOIP": "GEOIP",
+    "IP-ASN": "IP-ASN",
+    "SRC-IP-CIDR": "SRC-IP",
+    "DST-PORT": "DEST-PORT",
+    "PROTOCOL": "PROTOCOL",
+    "PROCESS-NAME": "PROCESS-NAME",
+    "USER-AGENT": "USER-AGENT",
+    "URL-REGEX": "URL-REGEX",
+    "AND": "AND",
+    "OR": "OR",
+    "NOT": "NOT",
 }
 
 LOGIC_TYPES = frozenset(("AND", "OR", "NOT"))
@@ -212,11 +248,22 @@ NON_ROUTABLE_NETS = (
     ipaddress.ip_network("127.0.0.0/8"),
     ipaddress.ip_network("169.254.0.0/16"),
     ipaddress.ip_network("172.16.0.0/12"),
+    ipaddress.ip_network("192.0.0.0/24"),
+    ipaddress.ip_network("192.0.2.0/24"),
     ipaddress.ip_network("192.168.0.0/16"),
+    ipaddress.ip_network("198.18.0.0/15"),
+    ipaddress.ip_network("198.51.100.0/24"),
+    ipaddress.ip_network("203.0.113.0/24"),
+    ipaddress.ip_network("224.0.0.0/4"),
+    ipaddress.ip_network("240.0.0.0/4"),
+    ipaddress.ip_network("255.255.255.255/32"),
     ipaddress.ip_network("::/128"),
     ipaddress.ip_network("::1/128"),
+    ipaddress.ip_network("::ffff:0:0/96"),
+    ipaddress.ip_network("2001:db8::/32"),
     ipaddress.ip_network("fc00::/7"),
     ipaddress.ip_network("fe80::/10"),
+    ipaddress.ip_network("ff00::/8"),
 )
 
 
@@ -232,7 +279,7 @@ def fetch_url(url: str) -> str:
     raw = to_raw_url(url)
     if shutil.which("curl"):
         res = subprocess.run(
-            ["curl", "-fsSL", "--compressed", "--retry", "3", "--retry-delay", "2", "--max-time", "60", "-A", UA, raw],
+            ["curl", "-fsSL", "--compressed", "--retry", "3", "--retry-delay", "2", "--retry-connrefused", "--max-time", "60", "-A", UA, raw],
             capture_output=True,
             check=False,
         )
@@ -253,7 +300,8 @@ def fetch_url(url: str) -> str:
                 return data.decode("utf-8", errors="replace")
         except Exception as exc:
             last_err = exc
-            time.sleep(1.5 * (attempt + 1))
+            if attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"Failed after 3 retries: {last_err}")
 
 
@@ -471,7 +519,11 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
 
         if rtype in REGEX_TYPES:
             val = _parse_regex_value(rest)
-            return (rtype, val, "") if val else None
+            if not val:
+                return None
+            if rtype == "URL-REGEX" and val.startswith("/") and "://" not in val:
+                return None
+            return (rtype, val, "")
 
         if rtype in QUOTED_CSV_TYPES:
             parts = _split_csv_respecting_quotes(rest)
@@ -494,11 +546,14 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         val = parts[0]
         has_no_resolve = any(p.lower() == "no-resolve" for p in parts[1:])
 
-        if rtype == "DOMAIN":
+        if rtype in ("DOMAIN", "DOMAIN-SUFFIX"):
             val = val.lower().lstrip(".")
-            return (rtype, val, "") if _valid_domain(val, allow_single_label=True) else None
-        if rtype == "DOMAIN-SUFFIX":
-            val = val.lower().lstrip(".")
+            try:
+                ip = ipaddress.ip_address(val)
+                net = ipaddress.ip_network(f"{ip}/{ip.max_prefixlen}", strict=False)
+                return ("IP-CIDR6" if net.version == 6 else "IP-CIDR", str(net), "no-resolve")
+            except ValueError:
+                pass
             return (rtype, val, "") if _valid_domain(val, allow_single_label=True) else None
         if rtype == "DOMAIN-KEYWORD":
             val = val.lower()
@@ -533,8 +588,10 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         if rtype == "IN-PORT":
             pv = _valid_port_value(val, allow_cmp=False)
             return (rtype, pv, "") if pv else None
-        if rtype in ("UID", "DSCP"):
+        if rtype == "UID":
             return (rtype, val, "") if val.isdigit() else None
+        if rtype == "DSCP":
+            return (rtype, val, "") if (val.isdigit() and 0 <= int(val) <= 63) else None
         return (rtype, val, "")
 
     if "/" in s and " " not in s:
@@ -546,6 +603,12 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
             pass
 
     cand = s.lower()
+    try:
+        ip = ipaddress.ip_address(cand)
+        net = ipaddress.ip_network(f"{ip}/{ip.max_prefixlen}", strict=False)
+        return ("IP-CIDR6" if net.version == 6 else "IP-CIDR", str(net), "no-resolve")
+    except ValueError:
+        pass
     if cand.startswith("+."):
         dom = cand[2:]
         if _valid_domain(dom, allow_single_label=True):
@@ -576,17 +639,41 @@ def parse_document(text: str, is_sgmodule: bool = False) -> set[tuple[str, str, 
     return rules
 
 
+def _is_dirty_cidr(v: str) -> bool:
+    net = ipaddress.ip_network(v, strict=False)
+    if net.prefixlen == 0:
+        return True
+    return any(net.version == bad.version and net.subnet_of(bad) for bad in NON_ROUTABLE_NETS)
+
+
+def _logic_has_dirty_ip(expr: str) -> bool:
+    inner = expr.strip()
+    if inner.startswith("(") and inner.endswith(")"):
+        inner = inner[1:-1]
+    for raw_sub in _split_top_level_commas(inner):
+        sub = raw_sub.strip()
+        if sub.startswith("(") and sub.endswith(")"):
+            sub = sub[1:-1].strip()
+        parsed = parse_rule_line(sub)
+        if not parsed:
+            continue
+        st, sv, _ = parsed
+        if st in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR") and _is_dirty_cidr(sv):
+            return True
+        if st in LOGIC_TYPES and _logic_has_dirty_ip(sv):
+            return True
+    return False
+
+
 def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[str, str, str]]:
     if name.lower() == "lan":
         return rules
     cleaned: set[tuple[str, str, str]] = set()
     for t, v, extra in rules:
-        if t in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR"):
-            net = ipaddress.ip_network(v, strict=False)
-            if net.prefixlen == 0:
-                continue
-            if any(net.version == bad.version and net.subnet_of(bad) for bad in NON_ROUTABLE_NETS):
-                continue
+        if t in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR") and _is_dirty_cidr(v):
+            continue
+        if t in LOGIC_TYPES and _logic_has_dirty_ip(v):
+            continue
         cleaned.add((t, v, extra))
     return cleaned
 
@@ -594,7 +681,8 @@ def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[s
 def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str, str]]:
     suffixes = {v for t, v, _ in rules if t == "DOMAIN-SUFFIX"}
     result: set[tuple[str, str, str]] = set()
-    seen_proc_lower: set[tuple[str, str]] = set()
+    seen_ci: set[tuple[str, str]] = set()
+    cidr_buckets: dict[tuple[str, str], list[ipaddress.IPv4Network | ipaddress.IPv6Network]] = {}
 
     for t, v, extra in sorted(rules, key=lambda x: (TYPE_ORDER[x[0]], x[1])):
         if t == "DOMAIN":
@@ -605,12 +693,19 @@ def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str,
             parts = v.split(".")
             if any(".".join(parts[i:]) in suffixes for i in range(1, len(parts))):
                 continue
-        elif t in ("PROCESS-NAME", "PROCESS-PATH"):
+        elif t in ("PROCESS-NAME", "PROCESS-PATH", "USER-AGENT"):
             key = (t, v.lower())
-            if key in seen_proc_lower:
+            if key in seen_ci:
                 continue
-            seen_proc_lower.add(key)
+            seen_ci.add(key)
+        elif t in ("IP-CIDR", "IP-CIDR6"):
+            cidr_buckets.setdefault((t, extra), []).append(ipaddress.ip_network(v, strict=False))
+            continue
         result.add((t, v, extra))
+
+    for (t, extra), nets in cidr_buckets.items():
+        for collapsed in ipaddress.collapse_addresses(nets):
+            result.add((t, str(collapsed), extra))
     return result
 
 
@@ -635,6 +730,25 @@ def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str | Non
             return None
         return f"{qt},{v},{name}"
 
+    if target == "shadowrocket":
+        st = SHADOWROCKET_MAP.get(t)
+        if not st:
+            return None
+        if t == "DST-PORT" and (PORT_SLASH_RE.match(v) or PORT_CMP_RE.match(v)):
+            return None
+        return f"{st},{v},{extra}" if extra else f"{st},{v}"
+
+    if target == "surge":
+        st = SURGE_MAP.get(t)
+        if not st:
+            return None
+        if t == "DST-PORT" and (PORT_SLASH_RE.match(v) or PORT_CMP_RE.match(v)):
+            return None
+        if t in LOGIC_TYPES:
+            rendered = _format_logic_expr(v, "surge")
+            return f"{st},{rendered}" if rendered else None
+        return f"{st},{v},{extra}" if extra else f"{st},{v}"
+
     if target == "loon":
         lt = LOON_MAP.get(t)
         if not lt:
@@ -657,7 +771,14 @@ def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str | Non
     return f"{ct},{v},{extra}" if extra else f"{ct},{v}"
 
 
-def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[str, int]]:
+def atomic_write(path: Path, content: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(content, encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[str, int], dict[Path, str]]:
     name = source_file.stem
     urls: list[str] = []
     manual_includes: set[tuple[str, str, str]] = set()
@@ -680,7 +801,10 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
 
     merged: set[tuple[str, str, str]] = set(manual_includes)
     for u in urls:
-        merged |= parse_document(url_cache[u], is_sgmodule=u.lower().endswith(".sgmodule"))
+        parsed_u = parse_document(url_cache[u], is_sgmodule=u.lower().endswith(".sgmodule"))
+        if not parsed_u:
+            raise RuntimeError(f"{name}: upstream URL parsed 0 rules ({u})")
+        merged |= parsed_u
 
     if not merged:
         raise RuntimeError(f"{name}: parsed 0 rules (aborting to prevent empty overwrite)")
@@ -695,6 +819,8 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
     clash_lines: list[str] = []
     loon_lines: list[str] = []
     quanx_lines: list[str] = []
+    sr_lines: list[str] = []
+    surge_lines: list[str] = []
 
     for t, v, e in ordered:
         c_rule = format_rule(t, v, e, "clash", name)
@@ -706,25 +832,28 @@ def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[st
         q_rule = format_rule(t, v, e, "quanx", name)
         if q_rule:
             quanx_lines.append(q_rule)
+        sr_rule = format_rule(t, v, e, "shadowrocket", name)
+        if sr_rule:
+            sr_lines.append(sr_rule)
+        sg_rule = format_rule(t, v, e, "surge", name)
+        if sg_rule:
+            surge_lines.append(sg_rule)
 
-    CLASH_DIR.mkdir(parents=True, exist_ok=True)
-    LOON_DIR.mkdir(parents=True, exist_ok=True)
-    QUANX_DIR.mkdir(parents=True, exist_ok=True)
-
-    (CLASH_DIR / f"{name}.yaml").write_text(
-        f"# NAME: {name}\n# TOTAL: {len(clash_lines)}\n\npayload:\n" + "\n".join(clash_lines) + "\n",
-        encoding="utf-8",
-    )
-    (LOON_DIR / f"{name}.list").write_text(
-        f"# NAME: {name}\n# TOTAL: {len(loon_lines)}\n\n" + "\n".join(loon_lines) + "\n",
-        encoding="utf-8",
-    )
-    (QUANX_DIR / f"{name}.list").write_text(
-        f"# NAME: {name}\n# TOTAL: {len(quanx_lines)}\n\n" + "\n".join(quanx_lines) + "\n",
-        encoding="utf-8",
-    )
-
-    return name, {"clash": len(clash_lines), "loon": len(loon_lines), "quanx": len(quanx_lines)}
+    staged = {
+        CLASH_DIR / f"{name}.yaml": f"# NAME: {name}\n# TOTAL: {len(clash_lines)}\n\npayload:\n" + "\n".join(clash_lines) + "\n",
+        LOON_DIR / f"{name}.list": f"# NAME: {name}\n# TOTAL: {len(loon_lines)}\n\n" + "\n".join(loon_lines) + "\n",
+        QUANX_DIR / f"{name}.list": f"# NAME: {name}\n# TOTAL: {len(quanx_lines)}\n\n" + "\n".join(quanx_lines) + "\n",
+        SHADOWROCKET_DIR / f"{name}.list": f"# NAME: {name}\n# TOTAL: {len(sr_lines)}\n\n" + "\n".join(sr_lines) + "\n",
+        SURGE_DIR / f"{name}.list": f"# NAME: {name}\n# TOTAL: {len(surge_lines)}\n\n" + "\n".join(surge_lines) + "\n",
+    }
+    counts = {
+        "clash": len(clash_lines),
+        "loon": len(loon_lines),
+        "quanx": len(quanx_lines),
+        "shadowrocket": len(sr_lines),
+        "surge": len(surge_lines),
+    }
+    return name, counts, staged
 
 
 def sync_icons(repo: str, branch: str) -> int:
@@ -738,7 +867,7 @@ def sync_icons(repo: str, branch: str) -> int:
         "description": f"{repo_name} icons",
         "icons": [{"name": n, "url": base + quote(n)} for n in files],
     }
-    (ICON_DIR / "icon.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    atomic_write(ICON_DIR / "icon.json", json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     return len(files)
 
 
@@ -785,12 +914,30 @@ def main() -> int:
             print(e, file=sys.stderr)
         return 1
 
+    all_staged: dict[Path, str] = {}
+    summary_rows: list[tuple[str, dict[str, int]]] = []
     for sf in source_files:
-        name, counts = sync_one(sf, url_cache)
-        print(f"  {name:16s} -> clash={counts['clash']:6d} | loon={counts['loon']:6d} | quanx={counts['quanx']:6d}")
+        name, counts, staged = sync_one(sf, url_cache)
+        all_staged.update(staged)
+        summary_rows.append((name, counts))
+
+    for target_path, content in all_staged.items():
+        atomic_write(target_path, content)
+
+    for name, counts in summary_rows:
+        print(
+            f"  {name:16s} -> clash={counts['clash']:6d} | loon={counts['loon']:6d} | "
+            f"quanx={counts['quanx']:6d} | sr={counts['shadowrocket']:6d} | surge={counts['surge']:6d}"
+        )
 
     valid_names = {sf.stem for sf in source_files}
-    for out_dir, ext in ((CLASH_DIR, ".yaml"), (LOON_DIR, ".list"), (QUANX_DIR, ".list")):
+    for out_dir, ext in (
+        (CLASH_DIR, ".yaml"),
+        (LOON_DIR, ".list"),
+        (QUANX_DIR, ".list"),
+        (SHADOWROCKET_DIR, ".list"),
+        (SURGE_DIR, ".list"),
+    ):
         if out_dir.is_dir():
             for existing in out_dir.iterdir():
                 if existing.is_file() and existing.suffix == ext and existing.stem not in valid_names:
