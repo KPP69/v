@@ -1,5 +1,5 @@
 # NAME: AdvertisingLite
-# TOTAL: 77692
+# TOTAL: 77689
 
 HOST,00-gov.cn,AdvertisingLite
 HOST,0024aadd.com,AdvertisingLite
@@ -77478,8 +77478,6 @@ IP-CIDR,107.21.113.76/32,AdvertisingLite
 IP-CIDR,108.171.248.234/32,AdvertisingLite
 IP-CIDR,109.123.233.251/32,AdvertisingLite
 IP-CIDR,111.175.220.160/29,AdvertisingLite
-IP-CIDR,111.175.220.163/32,AdvertisingLite
-IP-CIDR,111.175.220.164/32,AdvertisingLite
 IP-CIDR,111.206.22.0/24,AdvertisingLite
 IP-CIDR,111.30.135.167/32,AdvertisingLite
 IP-CIDR,111.63.135.0/24,AdvertisingLite
@@ -77610,7 +77608,6 @@ IP-CIDR,220.115.251.25/32,AdvertisingLite
 IP-CIDR,220.196.52.141/32,AdvertisingLite
 IP-CIDR,221.179.131.72/32,AdvertisingLite
 IP-CIDR,221.179.140.0/24,AdvertisingLite
-IP-CIDR,221.179.140.145/32,AdvertisingLite
 IP-CIDR,221.179.183.0/24,AdvertisingLite
 IP-CIDR,221.179.191.0/24,AdvertisingLite
 IP-CIDR,221.204.213.222/32,AdvertisingLite

@@ -1,5 +1,5 @@
 # NAME: AdvertisingLite
-# TOTAL: 77692
+# TOTAL: 77689
 
 payload:
   - DOMAIN,00-gov.cn
@@ -77479,8 +77479,6 @@ payload:
   - IP-CIDR,108.171.248.234/32,no-resolve
   - IP-CIDR,109.123.233.251/32,no-resolve
   - IP-CIDR,111.175.220.160/29,no-resolve
-  - IP-CIDR,111.175.220.163/32,no-resolve
-  - IP-CIDR,111.175.220.164/32,no-resolve
   - IP-CIDR,111.206.22.0/24,no-resolve
   - IP-CIDR,111.30.135.167/32,no-resolve
   - IP-CIDR,111.63.135.0/24,no-resolve
@@ -77611,7 +77609,6 @@ payload:
   - IP-CIDR,220.196.52.141/32,no-resolve
   - IP-CIDR,221.179.131.72/32,no-resolve
   - IP-CIDR,221.179.140.0/24,no-resolve
-  - IP-CIDR,221.179.140.145/32,no-resolve
   - IP-CIDR,221.179.183.0/24,no-resolve
   - IP-CIDR,221.179.191.0/24,no-resolve
   - IP-CIDR,221.204.213.222/32,no-resolve
