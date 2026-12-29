@@ -41,7 +41,7 @@ disconnect-on-policy-change = true
 # 网络测速
 test-timeout = 5
 internet-test-url=http://connectivitycheck.platform.hicloud.com/generate_204
-proxy-test-url = http://cp.cloudflare.com/generate_204
+proxy-test-url = https://cp.cloudflare.com/generate_204
 # proxy-test-url=http://www.gstatic.com/generate_204
 
 # 地理数据
@@ -67,18 +67,18 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 # 节点筛选
 [Remote Filter]
 所有节点 = NameRegex, FilterKey = "^"
-香港节点 = NameRegex, FilterKey = "香港|港|HK|🇭🇰|(?i)Hong"
-狮城节点 = NameRegex, FilterKey = "新加坡|狮|SG|🇸🇬|(?i)Singapore"
-日本节点 = NameRegex, FilterKey = "日本|日|JP|🇯🇵|(?i)Japan"
-台湾节点 = NameRegex, FilterKey = "台湾|台|TW|🇹🇼|(?i)Taiwan"
-美国节点 = NameRegex, FilterKey = "美国|美|US|🇺🇸|(?i)States"
-常用节点 = NameRegex, FilterKey = "香港|港|HK|🇭🇰|(?i)Hong|新加坡|狮|SG|🇸🇬|(?i)Singapore|日本|日|JP|🇯🇵|(?i)Japan"
+香港节点 = NameRegex, FilterKey = "(?i)香港|港|HK|🇭🇰|Hong"
+狮城节点 = NameRegex, FilterKey = "(?i)新加坡|狮|SG|🇸🇬|Singapore"
+日本节点 = NameRegex, FilterKey = "(?i)日本|日|JP|🇯🇵|Japan"
+台湾节点 = NameRegex, FilterKey = "(?i)台湾|台|TW|🇹🇼|Taiwan"
+美国节点 = NameRegex, FilterKey = "(?i)美国|美|US|🇺🇸|States"
+常用节点 = NameRegex, FilterKey = "(?i)香港|港|HK|🇭🇰|Hong|新加坡|狮|SG|🇸🇬|Singapore|日本|日|JP|🇯🇵|Japan"
 
 
 # 代理策略
 [Proxy Group]
 策略模式 = select,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Loon.png
-优选模式 = url-test,常用节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
+优选模式 = url-test,常用节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
 苹果服务 = select,直连模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
 智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
@@ -94,11 +94,11 @@ Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,im
 直连模式 = select,DIRECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
 禁止模式 = select,REJECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
 
-香港 = url-test,香港节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
-狮城 = url-test,狮城节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
-日本 = url-test,日本节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
-台湾 = url-test,台湾节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
-美国 = url-test,美国节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
+香港 = url-test,香港节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
+狮城 = url-test,狮城节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
+日本 = url-test,日本节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
+台湾 = url-test,台湾节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
+美国 = url-test,美国节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
 
 
 # 规则

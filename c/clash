@@ -66,6 +66,8 @@ dns:
     - '+.msftncsi.com'
     - 'time.*.com'
     - 'ntp.*.com'
+    - '+.arpa'
+    - '+.stun.*.*'
 
 
 

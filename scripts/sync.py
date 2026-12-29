@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 Sync r/source/<Name> -> r/clash/<Name>.yaml, r/loon/<Name>.list, r/quanx/<Name>.list,
-and regenerate icon/icon.json for 1:1 repo portability.
-Supports the complete Clash (Mihomo, 33 types), Loon (17 types), and Quantumult X (9 types)
-rule-set matrices, including nested logic rules (AND/OR/NOT), comma-safe regex/quoted values,
+r/shadowrocket/<Name>.list, r/surge/<Name>.list, and regenerate icon/icon.json for 1:1 repo portability.
+Supports the complete Clash (Mihomo, 33 types), Loon (17 types), Quantumult X (9 types),
+Shadowrocket (11 types), and Surge (17 types) rule-set matrices, including nested logic rules (AND/OR/NOT), comma-safe regex/quoted values,
 RFC-1123 domain validation, private-IP filtering, and orphan output pruning.
 Zero third-party dependencies (Python 3.9+ stdlib only).
 """
@@ -33,7 +33,7 @@ ICON_DIR = ROOT / "icon"
 
 UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
-# Canonical internal rule types (36 canonical types covering all 3 clients)
+# Canonical internal rule types (36 canonical types covering all 5 clients)
 TYPE_NORMALIZE = {
     # Domain
     "DOMAIN": "DOMAIN",
@@ -235,11 +235,9 @@ REGEX_TYPES = frozenset(("DOMAIN-REGEX", "URL-REGEX", "PROCESS-NAME-REGEX", "PRO
 QUOTED_CSV_TYPES = frozenset(("PROCESS-NAME", "PROCESS-PATH", "PROCESS-NAME-WILDCARD", "PROCESS-PATH-WILDCARD", "IN-USER", "IN-NAME"))
 
 LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$")
-DOMAIN_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)+$")
 PORT_SIMPLE_RE = re.compile(r"^(\d+)(?:-(\d+))?$")
 PORT_SLASH_RE = re.compile(r"^\d+(?:-\d+)?(?:/\d+(?:-\d+)?)+$")
 PORT_CMP_RE = re.compile(r"^(>=|<=|>|<|=)\s*(\d+)$")
-TRAILING_POLICY_RE = re.compile(r"^(.+),\s*([A-Za-z][A-Za-z0-9_-]*)$")
 
 NON_ROUTABLE_NETS = (
     ipaddress.ip_network("0.0.0.0/8"),
@@ -279,7 +277,7 @@ def fetch_url(url: str) -> str:
     raw = to_raw_url(url)
     if shutil.which("curl"):
         res = subprocess.run(
-            ["curl", "-fsSL", "--compressed", "--retry", "3", "--retry-delay", "2", "--retry-connrefused", "--max-time", "60", "-A", UA, raw],
+            ["curl", "-fsSL", "--compressed", "--connect-timeout", "10", "--retry", "3", "--retry-delay", "2", "--retry-connrefused", "--max-time", "60", "-A", UA, raw],
             capture_output=True,
             check=False,
         )
@@ -425,7 +423,7 @@ def _valid_domain(val: str, allow_single_label: bool = False) -> bool:
     labels = val.split(".")
     if not allow_single_label and len(labels) < 2:
         return False
-    return all(LABEL_RE.match(lbl) for lbl in labels)
+    return all(len(lbl) <= 63 and LABEL_RE.match(lbl) for lbl in labels)
 
 
 def _parse_regex_value(rest: str) -> str | None:
@@ -445,8 +443,12 @@ def _parse_regex_value(rest: str) -> str | None:
 
 
 def _parse_logic_rule(rtype: str, rest: str) -> tuple[str, str, str] | None:
-    outer = _extract_balanced_parens(rest)
+    stripped_rest = rest.strip()
+    outer = _extract_balanced_parens(stripped_rest)
     if not outer or len(outer) < 4:
+        return None
+    trailing = stripped_rest[len(outer):].strip()
+    if trailing and not re.match(r"^,\s*(?:no-resolve|DIRECT|PROXY|REJECT(?:-[A-Za-z0-9]+)?)$", trailing, re.I):
         return None
     inner = outer[1:-1].strip()
     raw_subs = _split_top_level_commas(inner)
@@ -643,7 +645,7 @@ def _is_dirty_cidr(v: str) -> bool:
     net = ipaddress.ip_network(v, strict=False)
     if net.prefixlen == 0:
         return True
-    return any(net.version == bad.version and net.subnet_of(bad) for bad in NON_ROUTABLE_NETS)
+    return any(net.version == bad.version and net.overlaps(bad) for bad in NON_ROUTABLE_NETS)
 
 
 def _logic_has_dirty_ip(expr: str) -> bool:
@@ -658,7 +660,7 @@ def _logic_has_dirty_ip(expr: str) -> bool:
         if not parsed:
             continue
         st, sv, _ = parsed
-        if st in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR") and _is_dirty_cidr(sv):
+        if st in ("IP-CIDR", "IP-CIDR6") and _is_dirty_cidr(sv):
             return True
         if st in LOGIC_TYPES and _logic_has_dirty_ip(sv):
             return True
@@ -670,7 +672,7 @@ def filter_dirty_ips(rules: set[tuple[str, str, str]], name: str) -> set[tuple[s
         return rules
     cleaned: set[tuple[str, str, str]] = set()
     for t, v, extra in rules:
-        if t in ("IP-CIDR", "IP-CIDR6", "SRC-IP-CIDR") and _is_dirty_cidr(v):
+        if t in ("IP-CIDR", "IP-CIDR6") and _is_dirty_cidr(v):
             continue
         if t in LOGIC_TYPES and _logic_has_dirty_ip(v):
             continue
@@ -774,8 +776,12 @@ def format_rule(t: str, v: str, extra: str, target: str, name: str) -> str | Non
 def atomic_write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(content, encoding="utf-8")
-    os.replace(tmp, path)
+    try:
+        tmp.write_text(content, encoding="utf-8")
+        os.replace(tmp, path)
+    except BaseException:
+        tmp.unlink(missing_ok=True)
+        raise
 
 
 def sync_one(source_file: Path, url_cache: dict[str, str]) -> tuple[str, dict[str, int], dict[Path, str]]:
@@ -882,6 +888,13 @@ def main() -> int:
     if not source_files:
         print("No files in r/source/", file=sys.stderr)
         return 1
+
+    seen_stems: dict[str, Path] = {}
+    for sf in source_files:
+        if sf.stem in seen_stems:
+            print(f"Duplicate source stem {sf.stem!r}: {seen_stems[sf.stem].name} vs {sf.name}", file=sys.stderr)
+            return 1
+        seen_stems[sf.stem] = sf
 
     all_urls: list[str] = []
     seen: set[str] = set()
