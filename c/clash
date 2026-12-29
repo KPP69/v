@@ -42,7 +42,7 @@ tun:
 
 dns:
   enable: true
-  listen: 0.0.0.0:1053
+  listen: 127.0.0.1:1053
   ipv6: false
   respect-rules: true
   enhanced-mode: fake-ip
@@ -286,24 +286,18 @@ rule-providers:
     interval: 86400
     url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Direct.yaml
 
-  游戏下载1:
+  游戏下载:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/GameDownloadCN/GameDownloadCN.yaml
-  游戏下载2:
-    type: http
-    behavior: classical
-    format: yaml
-    interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/GameDownload/GameDownload.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/GameDownload.yaml
   游戏服务:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Game.yaml
 
   禁止服务:
     type: http
@@ -410,8 +404,7 @@ rules:
 
 - RULE-SET,规则修正,直连模式
 
-- RULE-SET,游戏下载1,直连模式
-- RULE-SET,游戏下载2,直连模式
+- RULE-SET,游戏下载,直连模式
 - RULE-SET,游戏服务,游戏服务
 
 - RULE-SET,禁止服务,禁止模式
