@@ -1,7 +1,6 @@
 # NAME: APNs
-# TOTAL: 8
+# TOTAL: 7
 
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,push.apple.com
 DOMAIN-KEYWORD,apple.com.edgekey.net
 IP-CIDR,17.188.128.0/18,no-resolve

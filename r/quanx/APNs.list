@@ -1,7 +1,6 @@
 # NAME: APNs
-# TOTAL: 8
+# TOTAL: 7
 
-HOST-SUFFIX,akadns.net,APNs
 HOST-SUFFIX,push.apple.com,APNs
 HOST-KEYWORD,apple.com.edgekey.net,APNs
 IP-CIDR,17.188.128.0/18,APNs
