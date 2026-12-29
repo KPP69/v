@@ -75,8 +75,8 @@ url-latency-benchmark = 美国, server-tag-regex=(?i)美国|美|🇺🇸|US|Stat
 [filter_remote]
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/APNs.list, tag=苹果推送, force-policy=优选模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Direct.list, tag=规则修正, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, tag=禁止服务-简, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, tag=禁止服务-全, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=false
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AdvertisingLite.list, tag=禁止服务-简, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务-全, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=false
 
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AI.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=false, enabled=true

@@ -16,6 +16,7 @@ import os
 import re
 import shutil
 import subprocess
+import tempfile
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -54,6 +55,7 @@ TYPE_NORMALIZE = {
     "GEOIP": "GEOIP",
     "IP-ASN": "IP-ASN",
     # Source IP / Geo / ASN
+    "SRC-IP": "SRC-IP-CIDR",
     "SRC-IP-CIDR": "SRC-IP-CIDR",
     "SRC-IP-SUFFIX": "SRC-IP-SUFFIX",
     "SRC-GEOIP": "SRC-GEOIP",
@@ -234,7 +236,7 @@ LOGIC_TYPES = frozenset(("AND", "OR", "NOT"))
 REGEX_TYPES = frozenset(("DOMAIN-REGEX", "URL-REGEX", "PROCESS-NAME-REGEX", "PROCESS-PATH-REGEX"))
 QUOTED_CSV_TYPES = frozenset(("PROCESS-NAME", "PROCESS-PATH", "PROCESS-NAME-WILDCARD", "PROCESS-PATH-WILDCARD", "IN-USER", "IN-NAME"))
 
-LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$")
+LABEL_RE = re.compile(r"^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\Z")
 PORT_SIMPLE_RE = re.compile(r"^(\d+)(?:-(\d+))?$")
 PORT_SLASH_RE = re.compile(r"^\d+(?:-\d+)?(?:/\d+(?:-\d+)?)+$")
 PORT_CMP_RE = re.compile(r"^(>=|<=|>|<|=)\s*(\d+)$")
@@ -276,14 +278,28 @@ def to_raw_url(url: str) -> str:
 def fetch_url(url: str) -> str:
     raw = to_raw_url(url)
     if shutil.which("curl"):
-        res = subprocess.run(
-            ["curl", "-fsSL", "--compressed", "--connect-timeout", "10", "--retry", "3", "--retry-delay", "2", "--retry-connrefused", "--max-time", "60", "-A", UA, raw],
-            capture_output=True,
-            check=False,
-        )
-        if res.returncode != 0:
-            raise RuntimeError(f"curl exit {res.returncode}: {res.stderr.decode('utf-8', 'replace').strip()}")
-        return res.stdout.decode("utf-8", errors="replace")
+        fd, tmp_path = tempfile.mkstemp(prefix="sync_fetch_", suffix=".tmp")
+        os.close(fd)
+        try:
+            res = subprocess.run(
+                [
+                    "curl", "-fsSL", "--compressed",
+                    "--proto", "=http,https", "--proto-redir", "=http,https",
+                    "--connect-timeout", "10", "--retry", "3", "--retry-delay", "2",
+                    "--retry-connrefused", "--retry-max-time", "90", "--max-time", "60",
+                    "-A", UA, "-o", tmp_path, "--", raw,
+                ],
+                capture_output=True,
+                check=False,
+            )
+            if res.returncode != 0:
+                raise RuntimeError(f"curl exit {res.returncode}: {res.stderr.decode('utf-8', 'replace').strip()}")
+            return Path(tmp_path).read_text(encoding="utf-8", errors="replace")
+        finally:
+            try:
+                os.unlink(tmp_path)
+            except OSError:
+                pass
     import gzip
     import time
 
@@ -581,7 +597,7 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
         if rtype in ("GEOIP", "SRC-GEOIP"):
             return (rtype, val.upper(), "no-resolve" if (rtype == "GEOIP" and has_no_resolve) else "")
         if rtype in ("IP-ASN", "SRC-IP-ASN"):
-            if not val.isdigit():
+            if not (val.isascii() and val.isdigit()):
                 return None
             return (rtype, val, "no-resolve" if rtype == "IP-ASN" else "")
         if rtype in ("DST-PORT", "SRC-PORT"):
@@ -591,9 +607,9 @@ def parse_rule_line(line: str) -> tuple[str, str, str] | None:
             pv = _valid_port_value(val, allow_cmp=False)
             return (rtype, pv, "") if pv else None
         if rtype == "UID":
-            return (rtype, val, "") if val.isdigit() else None
+            return (rtype, val, "") if (val.isascii() and val.isdigit()) else None
         if rtype == "DSCP":
-            return (rtype, val, "") if (val.isdigit() and 0 <= int(val) <= 63) else None
+            return (rtype, val, "") if (val.isascii() and val.isdigit() and 0 <= int(val) <= 63) else None
         return (rtype, val, "")
 
     if "/" in s and " " not in s:
@@ -712,6 +728,8 @@ def converge_subdomains(rules: set[tuple[str, str, str]]) -> set[tuple[str, str,
 
 
 def format_yaml_item(rule: str) -> str:
+    if not rule:
+        return "  - ''"
     if "\t" in rule:
         escaped = rule.replace("\\", "\\\\").replace('"', '\\"').replace("\t", "\\t")
         return f'  - "{escaped}"'
