@@ -73,7 +73,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 # 代理策略
 [Proxy Group]
 策略模式 = select,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Loon.png
-优选模式 = url-test,常用节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TSET.png
+优选模式 = url-test,常用节点,url = http://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
 苹果服务 = select,直连模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
 智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
