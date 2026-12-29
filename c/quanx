@@ -44,7 +44,7 @@ doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
 # 代理策略
 [policy]
 static = 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Quantumult_X.png
-url-latency-benchmark = 优选模式, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong|新加坡|新|🇸🇬|SG|Singapore|日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Speedtest.png
+url-latency-benchmark = 优选模式, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong|新加坡|新|🇸🇬|SG|Singapore|日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
 static = 苹果服务, 直连模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
 static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
@@ -75,7 +75,8 @@ url-latency-benchmark = 美国, server-tag-regex=(?i)美国|美|🇺🇸|US|Stat
 [filter_remote]
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/APNs.list, tag=苹果推送, force-policy=优选模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Direct.list, tag=规则修正, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, tag=禁止服务-简, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, tag=禁止服务-全, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=false
 
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AI.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=false, enabled=true
