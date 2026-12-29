@@ -126,24 +126,26 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直�
 
 # 模块
 [Plugin]
-https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, enabled=true
-https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx, policy=直连模式, enabled=false
-https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Weibo_intl_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx, enabled=false
-https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx, enabled=false
+https://hub.kelee.one/plugins/Block_HTTPDNS.lpx, enabled=true
+https://hub.kelee.one/plugins/BlockAdvertisers.lpx, enabled=true
+https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Bilibili_remove_ads.lpx, policy=直连模式, enabled=true
+https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/QiDian_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Spotify_remove_ads.lpx, enabled=true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx, enabled=false
+https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/YouTube_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/YouTubeSubtitlesTranslation.lpx, enabled=true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/YouTube.lpx, enabled=false
+https://hub.kelee.one/plugins/Weibo_intl_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Taobao_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/JD_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/DiDi_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/Dewu_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/12306_remove_ads.lpx, enabled=true
+https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx, enabled=true
 
 # 重写
 [Rewrite]
