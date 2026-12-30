@@ -80,16 +80,17 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 策略模式 = select,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Loon.png
 优选模式 = url-test,常用节点,url = https://www.gstatic.com/generate_204,interval = 120,tolerance = 50,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
+智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Gemini.png
 苹果服务 = select,直连模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
-智能服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
 谷歌服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png
 推特服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/X.png
 飞机服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png
-加密服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/OKX.png
+加密服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
 抖音服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
-微软服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Windows.png
+微软服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
 Ins Ins = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
 Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
+国际服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
 
 直连模式 = select,DIRECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
 禁止模式 = select,REJECT,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
@@ -113,8 +114,8 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/Direct.list, policy=直连
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/AdvertisingLite.list, policy=禁止模式, tag=禁止服务-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Advertising.list, policy=禁止模式, tag=禁止服务-全, enabled=false
 
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/AI.list, policy=智能服务, tag=智能服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Apple.list, policy=苹果服务, tag=苹果服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Google.list, policy=谷歌服务, tag=谷歌服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/X.list, policy=推特服务, tag=推特服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Telegram.list, policy=飞机服务, tag=飞机服务, enabled=true
@@ -124,7 +125,7 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/Microsoft.list, policy=微
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Instagram.list, policy=Ins Ins, tag=Ins Ins, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
 
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Proxy.list, policy=策略模式, tag=国际服务, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Proxy.list, policy=国际服务, tag=国际服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Lan.list, policy=直连模式, tag=局域网络, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/China.list, policy=直连模式, tag=国内服务-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直连模式, tag=国内服务-全, enabled=false

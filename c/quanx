@@ -46,16 +46,17 @@ doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
 static = 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Quantumult_X.png
 url-latency-benchmark = 优选模式, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong|新加坡|新|🇸🇬|SG|Singapore|日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
+static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Gemini.png
 static = 苹果服务, 直连模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
-static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/ChatGPT.png
 static = 谷歌服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png
 static = 推特服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/X.png
 static = 飞机服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png
-static = 加密服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/OKX.png
+static = 加密服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
 static = 抖音服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
-static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Windows.png
-static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
+static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
 static = Ins Ins, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
+static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
+static = 国际服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
 
 static = 直连模式, direct, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
 static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
@@ -78,8 +79,8 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Direct.list, tag=规则�
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AdvertisingLite.list, tag=禁止服务-简, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务-全, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=false
 
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AI.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Google.list, tag=谷歌服务, force-policy=谷歌服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/X.list, tag=推特服务, force-policy=推特服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Telegram.list, tag=飞机服务, force-policy=飞机服务, update-interval=86400, opt-parser=false, enabled=true
@@ -89,7 +90,7 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微�
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Instagram.list, tag=Ins Ins, force-policy=Ins Ins, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
 
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=策略模式, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=国际服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/China.list, tag=国内服务-简, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list, tag=国内服务-全, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=false
