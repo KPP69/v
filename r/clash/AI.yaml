@@ -1,5 +1,5 @@
 # NAME: AI
-# TOTAL: 418
+# TOTAL: 419
 
 payload:
   - DOMAIN,aicode.clients.google.com
@@ -158,6 +158,7 @@ payload:
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,grok.com

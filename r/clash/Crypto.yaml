@@ -1,5 +1,5 @@
 # NAME: Crypto
-# TOTAL: 248
+# TOTAL: 249
 
 payload:
   - DOMAIN,bybit-exchange.github.io
@@ -180,6 +180,7 @@ payload:
   - DOMAIN-SUFFIX,mexc.com
   - DOMAIN-SUFFIX,mexcsensors.com
   - DOMAIN-SUFFIX,mytokenapi.com
+  - DOMAIN-SUFFIX,nano.org
   - DOMAIN-SUFFIX,nexo.com
   - DOMAIN-SUFFIX,nexo.io
   - DOMAIN-SUFFIX,nftstatic.com
