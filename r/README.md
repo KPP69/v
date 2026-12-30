@@ -91,6 +91,14 @@
 - **Shadowrocket**: https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/TikTok.list
 - **Surge**: https://raw.githubusercontent.com/KPP69/v/main/r/surge/TikTok.list
 
+## Meta
+
+- **Clash**: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Meta.yaml
+- **Loon**: https://raw.githubusercontent.com/KPP69/v/main/r/loon/Meta.list
+- **Quantumult X**: https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Meta.list
+- **Shadowrocket**: https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/Meta.list
+- **Surge**: https://raw.githubusercontent.com/KPP69/v/main/r/surge/Meta.list
+
 ## Microsoft
 
 - **Clash**: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Microsoft.yaml
@@ -98,14 +106,6 @@
 - **Quantumult X**: https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list
 - **Shadowrocket**: https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/Microsoft.list
 - **Surge**: https://raw.githubusercontent.com/KPP69/v/main/r/surge/Microsoft.list
-
-## Instagram
-
-- **Clash**: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Instagram.yaml
-- **Loon**: https://raw.githubusercontent.com/KPP69/v/main/r/loon/Instagram.list
-- **Quantumult X**: https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Instagram.list
-- **Shadowrocket**: https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/Instagram.list
-- **Surge**: https://raw.githubusercontent.com/KPP69/v/main/r/surge/Instagram.list
 
 ## Spotify
 

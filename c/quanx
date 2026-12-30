@@ -54,7 +54,7 @@ static = 飞机服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台�
 static = 加密服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
 static = 抖音服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
 static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
-static = Ins Ins, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
+static = Meta, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Meta.png
 static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
 static = 国际服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
 
@@ -87,7 +87,7 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Telegram.list, tag=飞机
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/TikTok.list, tag=抖音服务, force-policy=抖音服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Instagram.list, tag=Ins Ins, force-policy=Ins Ins, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Meta.list, tag=Meta, force-policy=Meta, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=国际服务, update-interval=86400, opt-parser=false, enabled=true

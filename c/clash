@@ -198,7 +198,7 @@ proxy-groups:
       - 台湾
       - 美国
 
-  - name: Ins Ins
+  - name: Meta
     type: select
     proxies:
       - 策略模式
@@ -377,12 +377,12 @@ rule-providers:
     interval: 86400
     url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Microsoft.yaml
 
-  Ins Ins:
+  Meta:
     type: http
     behavior: classical
     format: yaml
     interval: 86400
-    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Instagram.yaml
+    url: https://raw.githubusercontent.com/KPP69/v/main/r/clash/Meta.yaml
 
   Spotify:
     type: http
@@ -431,7 +431,7 @@ rules:
 - RULE-SET,加密服务,加密服务
 - RULE-SET,抖音服务,抖音服务
 - RULE-SET,微软服务,微软服务
-- RULE-SET,Ins Ins,Ins Ins
+- RULE-SET,Meta,Meta
 - RULE-SET,Spotify,Spotify
 
 - RULE-SET,国际服务,国际服务

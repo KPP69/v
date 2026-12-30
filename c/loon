@@ -88,7 +88,7 @@ bypass-tun = 10.0.0.0/8,100.64.0.0/10,127.0.0.0/8,169.254.0.0/16,172.16.0.0/12,1
 加密服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
 抖音服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
 微软服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
-Ins Ins = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Instagram.png
+Meta = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Meta.png
 Spotify = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
 国际服务 = select,策略模式,优选模式,香港,狮城,日本,台湾,美国,img-url = https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
 
@@ -122,7 +122,7 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/Telegram.list, policy=飞�
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Crypto.list, policy=加密服务, tag=加密服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/TikTok.list, policy=抖音服务, tag=抖音服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Microsoft.list, policy=微软服务, tag=微软服务, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/loon/Instagram.list, policy=Ins Ins, tag=Ins Ins, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/loon/Meta.list, policy=Meta, tag=Meta, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Proxy.list, policy=国际服务, tag=国际服务, enabled=true
