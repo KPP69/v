@@ -124,8 +124,8 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/TikTok.list, policy=抖音
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Microsoft.list, policy=微软服务, tag=微软服务, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Meta.list, policy=Meta, tag=Meta, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Spotify.list, policy=Spotify, tag=Spotify, enabled=true
-
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Proxy.list, policy=国际服务, tag=国际服务, enabled=true
+
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/Lan.list, policy=直连模式, tag=局域网络, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/China.list, policy=直连模式, tag=国内服务-简, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直连模式, tag=国内服务-全, enabled=false
@@ -137,26 +137,6 @@ https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list, policy=直�
 
 # 模块
 [Plugin]
-https://hub.kelee.one/plugins/Block_HTTPDNS.lpx, enabled=true
-https://hub.kelee.one/plugins/BlockAdvertisers.lpx, enabled=true
-https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/Bilibili_remove_ads.lpx, policy=直连模式, enabled=true
-https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/QiDian_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/Spotify_remove_ads.lpx, enabled=true
-https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx, enabled=false
-https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/YouTube_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/YouTubeSubtitlesTranslation.lpx, enabled=true
-https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/YouTube.lpx, enabled=false
-https://hub.kelee.one/plugins/Weibo_intl_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/Taobao_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/JD_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/DiDi_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/Dewu_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/12306_remove_ads.lpx, enabled=true
-https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx, enabled=true
 
 
 # 重写
