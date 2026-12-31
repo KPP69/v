@@ -432,8 +432,8 @@ rules:
 - RULE-SET,元系服务,元系服务
 - RULE-SET,抖音服务,抖音服务
 - RULE-SET,音乐服务,音乐服务
-
 - RULE-SET,国际服务,国际服务
+
 - RULE-SET,局域网络,直连模式
 - RULE-SET,国内服务,直连模式
 - GEOIP,CN,直连模式

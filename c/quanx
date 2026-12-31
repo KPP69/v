@@ -1,6 +1,6 @@
 # 在「其他设置」里「GeoLite2」的「来源」使用下面链接，并开启「自动更新」
-# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
-# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+# 简 = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
+# 全 = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
 # 规则库
 # https://github.com/KPP69/v/tree/main/r
 # 图标合集
@@ -61,7 +61,7 @@ static = 直连模式, direct, img-url=https://raw.githubusercontent.com/KPP69/v
 static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
 
 url-latency-benchmark = 香港节点, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
-url-latency-benchmark = 狮城节点, server-tag-regex=(?i)新加坡|新|🇸🇬|SG|Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
+url-latency-benchmark = 狮城节点, server-tag-regex=(?i)新加坡|狮|🇸🇬|SG|Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
 url-latency-benchmark = 日本节点, server-tag-regex=(?i)日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
 url-latency-benchmark = 台湾节点, server-tag-regex=(?i)台湾|台|🇹🇼|TW|taipei|Taiwan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
 url-latency-benchmark = 美国节点, server-tag-regex=(?i)美国|美|🇺🇸|US|States, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
