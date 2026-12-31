@@ -44,7 +44,7 @@ doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
 # 代理策略
 [policy]
 static = 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Quanx.png
-url-latency-benchmark = 优选模式, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong|新加坡|新|🇸🇬|SG|Singapore|日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
+url-latency-benchmark = 优选模式, server-tag-regex=.*, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
 static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Gemini.png
 static = 苹果服务, 直连模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
