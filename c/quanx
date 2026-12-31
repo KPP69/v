@@ -37,6 +37,7 @@ no-ipv6
 # 常规 DNS 服务器
 server = 223.5.5.5
 server = 119.29.29.29
+
 # 加密 DNS 服务器
 doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
 
@@ -89,8 +90,8 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/TikTok.list, tag=抖音�
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Meta.list, tag=Meta, force-policy=Meta, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
-
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=国际服务, update-interval=86400, opt-parser=false, enabled=true
+
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/China.list, tag=国内服务-简, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list, tag=国内服务-全, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=false
@@ -122,7 +123,7 @@ final, 策略模式
 
 
 [mitm]
-passphrase = 
-p12 = 
+passphrase =
+p12 =
 skip_validating_cert = false
 hostname =
