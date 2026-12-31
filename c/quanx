@@ -1,6 +1,6 @@
 # 在「其他设置」里「GeoLite2」的「来源」使用下面链接，并开启「自动更新」
-# 简 = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
-# 全 = https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
+# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country-only-cn-private.mmdb
+# https://raw.githubusercontent.com/Loyalsoldier/geoip/release/Country.mmdb
 # 规则库
 # https://github.com/KPP69/v/tree/main/r
 # 图标合集
@@ -42,29 +42,29 @@ doh-server = https://doh.pub/dns-query, https://dns.alidns.com/dns-query
 
 # 代理策略
 [policy]
-static = 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Quanx.png
+static = 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Quanx.png
 url-latency-benchmark = 优选模式, server-tag-regex=.*, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TEST.png
 
-static = 智能服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Gemini.png
-static = 苹果服务, 直连模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
-static = 谷歌服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png
-static = 推特服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/X.png
-static = 飞机服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png
-static = 加密服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
-static = 抖音服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
-static = 微软服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
-static = Meta, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Meta.png
-static = Spotify, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
-static = 国际服务, 策略模式, 优选模式, 香港, 狮城, 日本, 台湾, 美国, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
+static = 智能服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Gemini.png
+static = 加密服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Binance.png
+static = 苹果服务, 直连模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Apple.png
+static = 谷歌服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Google.png
+static = 微软服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Microsoft.png
+static = 推特服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/X.png
+static = 飞机服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Telegram.png
+static = 元系服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Meta.png
+static = 抖音服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/TikTok.png
+static = 音乐服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Spotify.png
+static = 国际服务, 策略模式, 优选模式, 香港节点, 狮城节点, 日本节点, 台湾节点, 美国节点, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/Proxy.png
 
 static = 直连模式, direct, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/D.png
 static = 禁止模式, reject, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/R.png
 
-url-latency-benchmark = 香港, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
-url-latency-benchmark = 狮城, server-tag-regex=(?i)新加坡|新|🇸🇬|SG|Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
-url-latency-benchmark = 日本, server-tag-regex=(?i)日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
-url-latency-benchmark = 台湾, server-tag-regex=(?i)台湾|台|🇹🇼|TW|taipei|Taiwan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
-url-latency-benchmark = 美国, server-tag-regex=(?i)美国|美|🇺🇸|US|States, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
+url-latency-benchmark = 香港节点, server-tag-regex=(?i)香港|港|🇭🇰|HK|Hong, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/HK.png
+url-latency-benchmark = 狮城节点, server-tag-regex=(?i)新加坡|新|🇸🇬|SG|Singapore, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/SG.png
+url-latency-benchmark = 日本节点, server-tag-regex=(?i)日本|日|🇯🇵|JP|Japan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/JP.png
+url-latency-benchmark = 台湾节点, server-tag-regex=(?i)台湾|台|🇹🇼|TW|taipei|Taiwan, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/CN.png
+url-latency-benchmark = 美国节点, server-tag-regex=(?i)美国|美|🇺🇸|US|States, check-interval=120, tolerance=60, alive-checking=false, img-url=https://raw.githubusercontent.com/KPP69/v/main/icon/US.png
 
 
 # 远程订阅
@@ -79,15 +79,15 @@ https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AdvertisingLite.list, tag
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Advertising.list, tag=禁止服务-全, force-policy=禁止模式, update-interval=86400, opt-parser=false, enabled=false
 
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/AI.list, tag=智能服务, force-policy=智能服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Apple.list, tag=苹果服务, force-policy=苹果服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Google.list, tag=谷歌服务, force-policy=谷歌服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/X.list, tag=推特服务, force-policy=推特服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Telegram.list, tag=飞机服务, force-policy=飞机服务, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Crypto.list, tag=加密服务, force-policy=加密服务, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Meta.list, tag=元系服务, force-policy=元系服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/TikTok.list, tag=抖音服务, force-policy=抖音服务, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Microsoft.list, tag=微软服务, force-policy=微软服务, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Meta.list, tag=Meta, force-policy=Meta, update-interval=86400, opt-parser=false, enabled=true
-https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=Spotify, force-policy=Spotify, update-interval=86400, opt-parser=false, enabled=true
+https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Spotify.list, tag=音乐服务, force-policy=音乐服务, update-interval=86400, opt-parser=false, enabled=true
 
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Proxy.list, tag=国际服务, force-policy=国际服务, update-interval=86400, opt-parser=false, enabled=true
 https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list, tag=局域网络, force-policy=直连模式, update-interval=86400, opt-parser=false, enabled=true
