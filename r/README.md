@@ -25,3 +25,9 @@
 | **Lan** · 局域网络 | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/clash/Lan.yaml) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/loon/Lan.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/quanx/Lan.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/Lan.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/surge/Lan.list) |
 | **China** · 国内服务-简 | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/clash/China.yaml) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/loon/China.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/quanx/China.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/China.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/surge/China.list) |
 | **ChinaMax** · 国内服务-全 | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/clash/ChinaMax.yaml) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/loon/ChinaMax.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/quanx/ChinaMax.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/shadowrocket/ChinaMax.list) | [链接](https://raw.githubusercontent.com/KPP69/v/main/r/surge/ChinaMax.list) |
+
+## 致谢
+
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
+- [ACL4SSR/ACL4SSR](https://github.com/ACL4SSR/ACL4SSR)
