@@ -121,7 +121,7 @@ final, 策略模式
 
 
 [mitm]
-passphrase = 
-p12 = 
+passphrase =
+p12 =
 skip_validating_cert = false
 hostname =
