@@ -1,5 +1,5 @@
 # NAME: AI
-# TOTAL: 419
+# TOTAL: 420
 
 payload:
   - DOMAIN,aicode.clients.google.com
@@ -264,6 +264,7 @@ payload:
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,youmind.ai
   - DOMAIN-SUFFIX,youmind.com
